@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
 <title>Chrisi's Kulturradar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -66,9 +68,6 @@ footer p{margin:0 0 6px}
 @media (max-width:480px){.zeile{grid-template-columns:44px minmax(0,1fr) auto}.label{min-width:100%}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
-</head>
-<body>
-
 
 <header><div class="spalte">
   <div class="kicker" id="kicker">Alle Termine · Graz und eine Stunde rundum</div>
@@ -96,12 +95,12 @@ footer p{margin:0 0 6px}
 <footer><div class="spalte">
   <p id="stand">Zusammengestellt von Chrisi mit Claude.</p>
   <p>Aktualisiert sich mit jeder Ausgabe (Mo, Mi, Fr und Sonntag). Die Merkliste ☆ bleibt nur in deinem Browser gespeichert.</p>
-  <p>Feedback oder eine Spielstätte vorschlagen: <a href="mailto:kulturkalender.chrisi26@outlook.com?subject=FEEDBACK%20Website" style="color:inherit">kulturkalender.chrisi26@outlook.com</a></p>
+  <p>Feedback oder eine Spielstätte vorschlagen: kulturkalender.chrisi26@outlook.com</p>
 </div></footer>
 
 <script>
 (function(){
-const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Festivals','Tanzen','Feste & Partys','Ausstellungen'];
+const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Philosophie','Festivals','Tanzen','Feste & Partys','Ausstellungen'];
 const ZEITRAUM=[['heute','Heute'],['morgen','Morgen'],['wochenende','Wochenende'],['7','7 Tage'],['28','4 Wochen'],['alle','Alles']];
 const REGION=[['alle','Überall'],['graz','Graz'],['umland','Umland']];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
@@ -109,7 +108,7 @@ const MONATE=['Jänner','Februar','März','April','Mai','Juni','Juli','August','
 let daten=[], f={zeit:'7', sparten:new Set(), region:'alle', q:'', ohneAus:false, nurMerk:false, nurNeu:false};
 let merk=new Set();
 try{merk=new Set(JSON.parse(localStorage.getItem('kk_merk')||'[]'))}catch(e){}
-try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=s.region||f.region; f.sparten=new Set(s.sparten||[]);}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=s.region||f.region; f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));}}catch(e){}
 const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,region:f.region,sparten:[...f.sparten]}))}catch(e){}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const ausIso=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -199,7 +198,7 @@ function chips(boxId,liste,aktiv,klick){
     b.setAttribute('aria-pressed',aktiv(wert));b.onclick=()=>{klick(wert);box.querySelectorAll('.chip').forEach((c,i)=>c.setAttribute('aria-pressed',aktiv(liste[i][0])));speichern();zeichnen()};box.appendChild(b)});
 }
 chips('zeitraum',ZEITRAUM,w=>f.zeit===w,w=>f.zeit=w);
-chips('sparten',[['alle','Alle']].concat(SPARTEN.map(s=>[s,s])),w=>w==='alle'?f.sparten.size===0:f.sparten.has(w),
+chips('sparten',[['alle','Alle']].concat(SPARTEN.map(s=>[s,s==='Philosophie'?'🤔 Philosophie':s])),w=>w==='alle'?f.sparten.size===0:f.sparten.has(w),
   w=>{if(w==='alle')f.sparten.clear();else f.sparten.has(w)?f.sparten.delete(w):f.sparten.add(w)});
 chips('region',REGION,w=>f.region===w,w=>f.region=w);
 document.getElementById('suche').addEventListener('input',e=>{f.q=e.target.value.trim().toLowerCase();zeichnen()});
