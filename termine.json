@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-09",
+"stand": "2026-12-10",
 "termine": [
 {
 "d": "2026-12-03",
@@ -50,27 +50,6 @@
 },
 {
 "d": "2026-12-09",
-"t": "14:00",
-"ti": "Gastvortrag „Singing beyond gender“ (Ilaria Meloni)",
-"o": "KUG Reiterkaserne",
-"u": "https://www.kug.ac.at/",
-"m": [
-"NEU"
-],
-"k": "Lesungen & Vorträge",
-"art": "Lesung/Vortrag"
-},
-{
-"d": "2026-12-09",
-"t": "15:00",
-"ti": "Tanzcafé / ChaChaCha",
-"o": "Café Wolf",
-"k": "Tanzen",
-"u": "https://www.facebook.com/cafewolfgraz/events",
-"art": "Tanznachmittag"
-},
-{
-"d": "2026-12-09",
 "t": "17:00",
 "ti": "Musik am Mittwoch",
 "o": "Salon Stolz",
@@ -89,229 +68,6 @@
 },
 {
 "d": "2026-12-09",
-"t": "17:45",
-"ti": "Adventlesung im Alpengarten Rannach",
-"o": "Stattegg",
-"k": "Lesungen & Vorträge",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen/Adventlesung-im-Alpengarten-Rannach_ed_95572123",
-"art": "Adventlesung",
-"um": true
-},
-{
-"d": "2026-12-09",
-"t": "18:00",
-"ti": "Vernissage „150 Jahre Ortweinschule“",
-"o": "Graz Museum",
-"k": "Ausstellungen",
-"u": "https://www.grazmuseum.at/",
-"art": "Jubiläumsausstellung"
-},
-{
-"d": "2026-12-09",
-"t": "18:30",
-"ti": "Abdelaziz Baraka Sakin",
-"o": "Stadtbibliothek Zanklhof",
-"u": "https://stadtbibliothek.graz.at/Veranstaltungen/details/43101/mid/1279/dateId/43102/abdelaziz-baraka-sakin-liest-aus-der-rabe-der-mich-liebte",
-"k": "Lesungen & Vorträge",
-"art": "Sudan. Autor liest"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "Chuck Ragan",
-"o": "PPC",
-"u": "https://www.oeticket.com/event/chuck-ragan-ppc-21671039/",
-"k": "Konzerte",
-"art": "US-Folk-Punk"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "The Magical Misery Tour",
-"o": "Gatto im Museum",
-"u": "https://www.facebook.com/events/1395191439185796/",
-"m": [
-"NEU"
-],
-"k": "Konzerte",
-"art": "Konzert"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "Best of Lyrik: Lyssewski & Nnebedum",
-"o": "Literaturhaus",
-"u": "https://www.literaturhaus-graz.at/veranstaltung/best-of-lyrik-doerte-lyssewski-precious-chiebonam-nnebedum/",
-"k": "Lesungen & Vorträge",
-"art": "Lyrik-Lesung"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "Der schlimme Rolf",
-"o": "Universität Graz",
-"u": "https://kultur.graz.at/kalender/event/1796118676",
-"k": "Lesungen & Vorträge",
-"art": "Vortrag"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "Lesung Thomas Weber „Familienfeier“",
-"o": "Bibliothek Hart bei Graz",
-"u": "https://www.eventfinder.at/graz/veranstaltungen/dezember/?page=2",
-"m": [
-"NEU"
-],
-"k": "Lesungen & Vorträge",
-"um": true,
-"art": "Lesung"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "The Rape of Lucretia",
-"o": "MUMUTH",
-"k": "Theater & Oper",
-"u": "https://www.kug.ac.at/tickets",
-"art": "Britten-Kammeroper (KUG)"
-},
-{
-"d": "2026-12-09",
-"t": "19:00",
-"ti": "Thomas Weber „Familienfeier“",
-"o": "Bibliothek Hart bei Graz",
-"k": "Lesungen & Vorträge",
-"u": "https://www.eventfinder.at/graz/veranstaltungen/heute/",
-"art": "Lesung",
-"um": true
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Instituts-Special Saiteninstrumente",
-"o": "Palais Meran, Florentinersaal",
-"u": "https://www.kug.ac.at/",
-"m": [
-"NEU"
-],
-"k": "Konzerte",
-"art": "Konzert"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Chemical Spotlights – Chemie-Weihnachtsshow der Uni Graz",
-"o": "Schauspielhaus",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-09-193000-2/?lang=de",
-"m": [
-"NEU"
-],
-"k": "Theater & Oper",
-"art": "Theater"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Ewald Pfleger & Uli Brée „Live is Life – Mein Leben mit einem Welthit“",
-"o": "Morawa Bruck/Mur",
-"u": "https://www.morawa.at/",
-"m": [
-"NEU"
-],
-"auch": [
-"2026-12-10",
-"2026-12-11"
-],
-"zus": "auch 10.12. 19:00 Pfarrkirche Stiwoll, 11.12. 19:00 Grabherhaus Fürstenfeld",
-"k": "Lesungen & Vorträge",
-"um": true,
-"art": "Lesung mit Musik"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Cuban Christmas – Sarah Willis & Sarahbanda",
-"o": "Stefaniensaal",
-"u": "https://www.oeticket.com/event/musikverein-graz-cuban-christmas-sarah-willis-the-sarahbanda-congress-graz-22208333/",
-"k": "Feste & Partys",
-"art": "Horn, Bach & Salsa + Tanzparty"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Songs of Lazarus",
-"o": "Minoritensaal",
-"u": "https://www.kultum.at/einrichtung/137/kalender/calendar/2616779.html",
-"k": "Konzerte",
-"art": "Liederabend"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Flo & Wisch „Weihnachten Last Minute“",
-"o": "Komödie",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-09-193000/?lang=de",
-"k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Duo"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Kalter weißer Mann",
-"o": "Theater im Keller",
-"k": "Theater & Oper",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen/Theater-Kalter-weisser-Mann_ed_88492927",
-"art": "Komödie, Kistl-Produktion"
-},
-{
-"d": "2026-12-09",
-"t": "19:30",
-"ti": "Pfleger & Brée „Live is Life“",
-"o": "Morawa Bruck/Mur",
-"k": "Lesungen & Vorträge",
-"u": "https://www.morawa.at/",
-"art": "Lesung mit Musik",
-"um": true
-},
-{
-"d": "2026-12-09",
-"t": "20:00",
-"ti": "JBBG Smål feat. Tony Lakatos",
-"o": "Stockwerk",
-"u": "https://www.grazjazz.at/event/jbbg-smal-gran-riserva-feat-tony-lakatos/",
-"k": "Konzerte",
-"art": "Bigband-Jazz"
-},
-{
-"d": "2026-12-09",
-"t": "20:00",
-"ti": "Henk & Herrlich Jazz Quintett",
-"o": "tube's",
-"u": "https://www.grazjazz.at/event/henk-herrlich-jazz-quintett/",
-"k": "Konzerte",
-"art": "Jazz-Quintett"
-},
-{
-"d": "2026-12-09",
-"t": "20:00",
-"ti": "Lukas Lauermann",
-"o": "Café Wolf",
-"u": "https://www.facebook.com/events/1418997253447658/",
-"k": "Konzerte",
-"art": "Cello-Klanglandschaften"
-},
-{
-"d": "2026-12-09",
-"t": "20:00",
-"ti": "Andreas Rainer „Wiener Alltagspoeten“",
-"o": "Orpheum Extra",
-"u": "https://spielstaetten.buehnen-graz.com/event/182583145/",
-"k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
-},
-{
-"d": "2026-12-09",
 "t": "20:00",
 "ti": "Thomas Maurer „Im falschen Film“",
 "o": "Theatercafé",
@@ -320,37 +76,7 @@
 "2026-12-10"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
-},
-{
-"d": "2026-12-09",
-"t": "20:00",
-"ti": "Lesung Claudia Bergles & Bilder Y. Heimbach",
-"o": "Die Brücke",
-"u": "https://diebruecke.social/events/lesung-claudia-bergles-und-ausstellung-yvonne-heimbach-2026",
-"k": "Lesungen & Vorträge",
-"art": "Lesung & Malerei"
-},
-{
-"d": "2026-12-09",
-"t": "20:30",
-"ti": "Miss Jodie Fox „Volkskultureller Mehrwert“",
-"o": "Konsole",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-09-203000/?lang=de",
-"k": "Kabarett & Kleinkunst",
-"art": "Drag-Kabarett",
-"m": [
-"AUSVERKAUFT"
-]
-},
-{
-"d": "2026-12-09",
-"t": "21:30",
-"ti": "Cuban Dance Party mit DJ Timbero",
-"o": "Musikverein-Foyer – nach dem Konzert",
-"u": "https://www.oeticket.com/event/musikverein-graz-cuban-christmas-sarah-willis-the-sarahbanda-congress-graz-22208333/",
-"k": "Tanzen",
-"art": "Salsa zum Mittanzen"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2026-12-10",
@@ -359,7 +85,8 @@
 "o": "MUMUTH Foyer – zu „Rape of Lucretia“",
 "u": "https://www.kug.ac.at/news-detail-start/kug-oper-the-rape-of-lucretia",
 "k": "Philosophie",
-"art": "Podiumsdiskussion"
+"art": "Podiumsdiskussion, Ethik",
+"p": "Eintritt frei"
 },
 {
 "d": "2026-12-10",
@@ -417,16 +144,6 @@
 },
 {
 "d": "2026-12-10",
-"t": "18:00",
-"ti": "Gewalt im Musiktheater",
-"o": "MUMUTH Foyer",
-"k": "Philosophie",
-"u": "https://www.kug.ac.at/news-detail-start/kug-oper-the-rape-of-lucretia",
-"art": "Podiumsdiskussion, Ethik",
-"p": "Eintritt frei"
-},
-{
-"d": "2026-12-10",
 "t": "18:30",
 "ti": "Werther & Lotte & Albert",
 "o": "Schauspielhaus – neue Produktion",
@@ -480,7 +197,7 @@
 "t": "19:00",
 "ti": "Der Schneesturm",
 "o": "Theaterhaus",
-"u": "https://www.theaterquadrat.at/",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-190000/?lang=de",
 "auch": [
 "2026-12-11"
 ],
@@ -507,15 +224,6 @@
 "u": "https://www.literaturhaus-graz.at/veranstaltung/erste-grazer-lesebuehne-praesentiert-das-volt-abschiedsfest/",
 "k": "Lesungen & Vorträge",
 "art": "Lesebühne"
-},
-{
-"d": "2026-12-10",
-"t": "19:00",
-"ti": "PLATO – Suche nach der zweiten Erde",
-"o": "Urania",
-"k": "Lesungen & Vorträge",
-"u": "https://www.urania.at/kurssuche/kurs/Zweite-Erde/U0145",
-"art": "Astronomie-Vortrag"
 },
 {
 "d": "2026-12-10",
@@ -601,7 +309,7 @@
 "2026-12-12"
 ],
 "k": "Konzerte",
-"art": "US-Jazzsängerin & Piano"
+"art": "US-Jazz, feat. Mathew Halpin"
 },
 {
 "d": "2026-12-10",
@@ -651,15 +359,6 @@
 },
 {
 "d": "2026-12-10",
-"t": "20:00",
-"ti": "Thomas Maurer „Im falschen Film“",
-"o": "Theatercafé",
-"k": "Kabarett & Kleinkunst",
-"u": "https://www.hinwider.com/",
-"art": "Kabarett-Solo"
-},
-{
-"d": "2026-12-10",
 "t": "21:00",
 "ti": "Tribute to the Music of Stevie Wonder",
 "o": "Miles Jazzbar",
@@ -675,17 +374,8 @@
 "t": "12:00",
 "ti": "Ways of Telling",
 "o": "Grazer Kunstverein",
-"u": "https://www.grazerkunstverein.org/ways-of-telling/",
-"k": "Ausstellungen",
-"art": "Eröffnung"
-},
-{
-"d": "2026-12-11",
-"t": "12:00",
-"ti": "Eröffnung „Ways of Telling“",
-"o": "Grazer Kunstverein",
-"k": "Ausstellungen",
 "u": "https://www.grazerkunstverein.org/de/ways-of-telling-2/",
+"k": "Ausstellungen",
 "art": "Ausstellung"
 },
 {
@@ -716,15 +406,6 @@
 "o": "Camera Austria",
 "u": "https://www.camera-austria.at/",
 "k": "Ausstellungen",
-"art": "Fotografie"
-},
-{
-"d": "2026-12-11",
-"t": "17:00",
-"ti": "Eröffnung Seiichi Furuya „Mémoires“",
-"o": "Camera Austria",
-"k": "Ausstellungen",
-"u": "https://www.camera-austria.at/",
 "art": "Fotografie"
 },
 {
@@ -783,15 +464,6 @@
 "k": "Theater & Oper",
 "u": "https://www.kug.ac.at/tickets",
 "art": "Britten-Kammeroper (KUG)"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "Der Schneesturm",
-"o": "Theaterhaus",
-"k": "Theater & Oper",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-190000/?lang=de",
-"art": "Sorokin, Theater Quadrat"
 },
 {
 "d": "2026-12-11",
@@ -877,15 +549,6 @@
 {
 "d": "2026-12-11",
 "t": "19:30",
-"ti": "Kernölamazonen „Kugel und Keks 2“",
-"o": "Komödie",
-"k": "Kabarett & Kleinkunst",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-193000/?lang=de",
-"art": "Musikkabarett"
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
 "ti": "Die Baend – Weihnachts-Charity",
 "o": "Deutschlandsberg",
 "k": "Lesungen & Vorträge",
@@ -953,24 +616,6 @@
 ],
 "k": "Kabarett & Kleinkunst",
 "art": "Liedermacher-Kabarett"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Dena DeRose Trio & guests",
-"o": "tube's",
-"k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events/derose20261211",
-"art": "US-Jazz, feat. Mathew Halpin"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Tim Vantol & Feder & Chris Magerl",
-"o": "Music House",
-"k": "Konzerte",
-"u": "https://www.songkick.com/de/concerts/43311122-tim-vantol-at-music-house",
-"art": "Acoustic Punk"
 },
 {
 "d": "2026-12-11",
