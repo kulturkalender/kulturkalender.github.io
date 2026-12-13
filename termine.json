@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-11",
+"stand": "2026-12-13",
 "termine": [
 {
 "d": "2026-12-03",
@@ -21,7 +21,11 @@
 "u": "https://xn--sth-ioa.at/",
 "bis": "2026-12-20",
 "k": "Festivals",
-"art": "Kunst, Klang & Stille im Advent"
+"art": "Kunst, Klang & Stille im Advent",
+"zus": "bis 20.12.",
+"auch": [
+"2026-12-13"
+]
 },
 {
 "d": "2026-12-08",
@@ -73,30 +77,17 @@
 "o": "Schauspielhaus – neue Produktion",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-193000-3/?lang=de",
 "m": [
-"PREMIERE"
+"PREMIERE",
+"NEU"
 ],
 "auch": [
-"2026-12-12",
 "2026-12-15",
 "2026-12-18",
 "2026-12-28"
 ],
-"zus": "neue Produktion",
+"zus": "auch 18./28.12., 7./9.1.",
 "k": "Theater & Oper",
 "art": "Goethe, neu erzählt"
-},
-{
-"d": "2026-12-10",
-"t": "19:00",
-"ti": "Der Schneesturm",
-"o": "Theaterhaus",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-190000/?lang=de",
-"auch": [
-"2026-12-11"
-],
-"k": "Theater & Oper",
-"art": "Sorokin, Theater Quadrat",
-"zus": "Pay what you can"
 },
 {
 "d": "2026-12-10",
@@ -110,264 +101,8 @@
 "2026-12-27"
 ],
 "k": "Theater & Oper",
-"art": "Puccini, Neuproduktion"
-},
-{
-"d": "2026-12-10",
-"t": "19:30",
-"ti": "Kernölamazonen „Kugel und Keks 2“",
-"o": "Komödie",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-10-193000/?lang=de",
-"auch": [
-"2026-12-11"
-],
-"k": "Kabarett & Kleinkunst",
-"art": "Musikkabarett",
-"zus": "Wer ist Rita Rammler?"
-},
-{
-"d": "2026-12-10",
-"t": "20:00",
-"ti": "Dena DeRose Trio & guests",
-"o": "tube's",
-"u": "https://www.tubes-music.at/de/events/derose20261210",
-"auch": [
-"2026-12-11",
-"2026-12-12"
-],
-"k": "Konzerte",
-"art": "US-Jazz, feat. Mathew Halpin",
-"zus": "feat. Nadje Noordhuis (Tp)"
-},
-{
-"d": "2026-12-11",
-"t": "12:00",
-"ti": "Ways of Telling",
-"o": "Grazer Kunstverein",
-"u": "https://www.grazerkunstverein.org/de/ways-of-telling-2/",
-"k": "Ausstellungen",
-"art": "Ausstellung"
-},
-{
-"d": "2026-12-11",
-"t": "15:00",
-"ti": "Nussknacker & Mausekönig",
-"o": "Palais Attems",
-"u": "https://styriarte.com/produktionen/nussknacker-mausekoenig",
-"auch": [
-"2026-12-12"
-],
-"k": "Konzerte",
-"art": "Erzählkonzert (styriarte)",
-"zus": "auch 15:00 und Sa"
-},
-{
-"d": "2026-12-11",
-"ti": "Studienkonzert Violoncello",
-"o": "Palais Meran",
-"u": "https://www.kug.ac.at/",
-"k": "Konzerte",
-"art": "Saint-Saëns, Elgar (KUG)",
-"t": "15:30",
-"p": "Eintritt frei"
-},
-{
-"d": "2026-12-11",
-"t": "17:00",
-"ti": "Eva Schlegel „Falling up“ – Rundgang & Buch",
-"o": "Kunsthaus",
-"u": "https://www.museum-joanneum.at/kunsthaus-graz",
-"k": "Lesungen & Vorträge",
-"art": "Buch- & Editionspräsentation"
-},
-{
-"d": "2026-12-11",
-"t": "17:00",
-"ti": "Seiichi Furuya: Mémoires",
-"o": "Camera Austria",
-"u": "https://www.camera-austria.at/",
-"k": "Ausstellungen",
-"art": "Fotografie"
-},
-{
-"d": "2026-12-11",
-"t": "18:00",
-"ti": "Orgelkonzert Maria Krajewska",
-"o": "Stadtpfarrkirche",
-"k": "Konzerte",
-"u": "https://www.kath-kirche-graz.at/",
-"art": "Orgel, Musik im Advent"
-},
-{
-"d": "2026-12-11",
-"t": "18:00",
-"ti": "Gerald Schreiner",
-"o": "Café Stockwerk",
-"k": "Konzerte",
-"u": "https://www.cafe-stockwerk.at/",
-"art": "Konzert",
-"m": [
-"NEU"
-]
-},
-{
-"d": "2026-12-11",
-"t": "18:00",
-"ti": "Quiet Fields – Silence Protocol",
-"o": "Minoritenzentrum",
-"k": "Konzerte",
-"u": "https://xn--sth-ioa.at/veranstaltungen/akustische-auseinandersetzungen-zum-thema-stille/",
-"art": "Klanginstallation & Live-Klang",
-"zus": "Hof der Stille"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "Konzert in der Weihnachtszeit",
-"o": "Hl. Schutzengel",
-"u": "https://shop.eventjet.at/de/reininghaus-chor/event/e009dc54-1c0c-415c-80a5-6d6289d7df38",
-"k": "Konzerte",
-"art": "Reininghaus-Chor",
-"p": "10–12 €"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "Partisan im Frieden – rotor-Jahresabschluss",
-"o": "rotor",
-"u": "https://www.rotor.or.at/",
-"k": "Lesungen & Vorträge",
-"art": "Lesung & Gesang, Hans Breuer",
-"p": "Eintritt frei",
-"zus": "Jahresabschlussfeier"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "The Rape of Lucretia",
-"o": "MUMUTH – letzte Vorst.",
-"k": "Theater & Oper",
-"u": "https://www.kug.ac.at/news-detail-start/kug-oper-the-rape-of-lucretia",
-"art": "Britten-Kammeroper (KUG)",
-"zus": "letzte Vorstellung"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "Studienkonzert Kontrabass",
-"o": "Brandhof 21",
-"k": "Konzerte",
-"u": "https://www.kug.ac.at/",
-"art": "Klasse Weissensteiner (KUG)",
-"p": "Eintritt frei"
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "„Seid still!“ – FeurerKlanglandschaft",
-"o": "Birkfeld",
-"k": "Konzerte",
-"u": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Veranstaltungen/Konzertlesung-mit-FeurerKlanglandschaft-Seid-still_ed_97436214",
-"art": "Konzertlesung",
-"um": true
-},
-{
-"d": "2026-12-11",
-"t": "19:00",
-"ti": "Pfleger & Brée „Live is Life“",
-"o": "Grabherhaus Fürstenfeld",
-"k": "Lesungen & Vorträge",
-"u": "https://www.morawa.at/",
-"art": "Lesung mit Musik",
-"um": true,
-"zus": "Opus-Welthit"
-},
-{
-"d": "2026-12-11",
-"ti": "Gospeladvent",
-"o": "Pfarre St. Leonhard",
-"u": "https://www.kirchego.at/pfarre/94009/aktuelles/article/72749.html",
-"k": "Konzerte",
-"art": "Gospels & Texte",
-"t": "19:00",
-"p": "Spende"
-},
-{
-"d": "2026-12-11",
-"ti": "„Cave Gong“ in der Lurgrotte",
-"o": "Peggau",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen/Cave-Gong-Klang-Event-in-der-Lurgrotte_ed_77608821",
-"k": "Konzerte",
-"art": "Klang-Event in der Höhle",
-"t": "19:00",
-"zus": "letzter Termin",
-"um": true
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
-"ti": "A Christmas Carol",
-"o": "Schauspielhaus",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-193000-2/?lang=de",
-"k": "Theater & Oper",
-"art": "Gastspiel nach Dickens",
-"zus": "auf Englisch"
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
-"ti": "Kri",
-"o": "TaO!",
-"u": "http://www.tao-graz.at/",
-"k": "Theater & Oper",
-"art": "Theater"
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
-"ti": "Zum Antritt: Krabatsch & Nemtsova",
-"o": "Palais Meran (KUG)",
-"u": "https://www.kug.ac.at/",
-"k": "Konzerte",
-"art": "Antrittskonzert, Fagott & Klavier",
-"zus": "neue Professoren"
-},
-{
-"d": "2026-12-11",
-"auch": [
-"2026-12-12"
-],
-"t": "19:30",
-"ti": "Celebrity Stars (Tribute-Show)",
-"o": "Santa Secret Seiersberg",
-"k": "Konzerte",
-"u": "https://www.oeticket.com/event/celebrity-stars-seiersberg-santa-secret-22156701/",
-"m": [
-"NEU"
-],
-"art": "Hits der 70er & 80er",
-"zus": "auch Sa",
-"um": true
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
-"ti": "Arsen und Spitzenhäubchen",
-"o": "HIB Liebenau – auch Sa",
-"k": "Theater & Oper",
-"u": "https://kultur.graz.at/kalender/event/1796139102",
-"art": "Komödie, Bühnenfieber",
-"zus": "Bühnenfieber Graz"
-},
-{
-"d": "2026-12-11",
-"t": "19:30",
-"ti": "Die Baend – Weihnachts-Charity",
-"o": "Deutschlandsberg",
-"k": "Lesungen & Vorträge",
-"u": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Veranstaltungen/Die-Baend-Weihnachts-Charity-Konzert_ed_95250296",
-"art": "Benefizkonzert",
-"um": true
+"art": "Puccini, Neuproduktion",
+"zus": "auch 20./27.12., 8.1."
 },
 {
 "d": "2026-12-11",
@@ -381,139 +116,13 @@
 ],
 "k": "Theater & Oper",
 "art": "Satirischer Theaterabend",
-"zus": "auch 15.12."
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "45 Jahre Royal Garden Jazzclub",
-"o": "Royal Garden",
-"u": "https://www.grazjazz.at/event/royal-garden-jazzclub-feiert-45-jahre/",
-"k": "Konzerte",
-"art": "Jubiläum, Dixieland & Swing",
-"zus": "Jazzclub feiert"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Riccardo Grosso Blues Band",
-"o": "Die Brücke",
-"u": "https://diebruecke.social/events/riccardo-grosso-blues-band-2026",
-"k": "Konzerte",
-"art": "Blues aus Italien",
-"p": "15–25 €"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Tim Vantol",
-"o": "Music House",
-"u": "https://www.songkick.com/de/concerts/43311122-tim-vantol-at-music-house",
-"k": "Konzerte",
-"art": "Acoustic Punk"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Ehrenwort – Podcast live",
-"o": "Orpheum",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-200000/?lang=de",
-"k": "Lesungen & Vorträge",
-"art": "Podcast über Skandale"
-},
-{
-"d": "2026-12-11",
-"t": "20:00",
-"ti": "Christoph & Lollo „alles gut“",
-"o": "Theatercafé",
-"u": "https://www.hinwider.com/",
-"auch": [
-"2026-12-12"
-],
-"k": "Kabarett & Kleinkunst",
-"art": "Liedermacher-Kabarett",
-"zus": "auch Sa"
-},
-{
-"d": "2026-12-11",
-"ti": "Viernes de Milonga",
-"o": "Tango-Baustelle, Schiffgasse 6",
-"u": "https://www.facebook.com/events/29347024371622066/",
-"k": "Tanzen",
-"art": "Tango-Milonga",
-"t": "20:00",
-"zus": "19:15 geführte Práctica",
-"m": [
-"NEU"
-]
-},
-{
-"d": "2026-12-11",
-"t": "20:15",
-"ti": "Dom Sweet Dome 2026",
-"o": "Dom im Berg",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-201500/?lang=de",
-"k": "Konzerte",
-"art": "Spatial-Sound-Residency",
-"p": "25 €"
-},
-{
-"d": "2026-12-11",
-"ti": "Tragic Gigolos",
-"o": "Reggaehaus",
-"u": "https://kultur.graz.at/kalender/event/1796811313",
-"k": "Theater & Oper",
-"art": "Performance über Schlagerkult",
-"t": "20:30",
-"zus": "Knöbl & Tschatter"
-},
-{
-"d": "2026-12-11",
-"ti": "TreeTones",
-"o": "Miles Jazzbar",
-"u": "https://www.milesjazz.at/events/treetones-5/",
-"k": "Konzerte",
-"art": "Folk, Country & Rock, dreistimmig",
-"t": "21:00",
-"p": "Spende"
-},
-{
-"d": "2026-12-12",
-"ti": "Meet & Read: edition keiper",
-"o": "Buchhandlung Moser",
-"u": "https://www.editionkeiper.at/",
-"k": "Lesungen & Vorträge",
-"art": "Autor:innen in der Buchhandlung",
-"t": "10:30",
-"zus": "bis 18:00"
-},
-{
-"d": "2026-12-12",
-"t": "11:15",
-"ti": "Kuratorenführung „(Un-)Endlichkeit & Erzählung“ (Johannes Rauchenberger)",
-"o": "KULTUM",
-"u": "https://www.kultum.at/einrichtung/137/kalender",
-"m": [
-"NEU"
-],
-"k": "Lesungen & Vorträge",
-"art": "Lesung/Vortrag"
-},
-{
-"d": "2026-12-12",
-"t": "14:30",
-"ti": "Swingin at the Schauspielhaus",
-"o": "Schauspielhaus",
-"u": "https://www.thelindycats.at/de/termine",
-"k": "Tanzen",
-"art": "Swingtanz, Lindy Hop",
-"zus": "The Lindy Cats, bis 17:30"
+"zus": "auch 30.12., 7.1."
 },
 {
 "d": "2026-12-12",
 "t": "15:00",
 "ti": "Peter Rosegger – „Weihnachten dahoam“",
-"o": "Graz",
+"o": "McBEE Studio",
 "u": "https://kultur.graz.at/kalender/event/1794477170",
 "auch": [
 "2026-12-18",
@@ -536,7 +145,7 @@
 ],
 "k": "Konzerte",
 "art": "Dommusik im Advent",
-"zus": "auch So 15:00"
+"zus": "auch 19./29.12."
 },
 {
 "d": "2026-12-12",
@@ -556,48 +165,6 @@
 },
 {
 "d": "2026-12-12",
-"t": "17:00",
-"ti": "Advent Dinner Show mit Simone Kopmajer & Band",
-"o": "St. Nikolai im Sausal",
-"k": "Konzerte",
-"u": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Veranstaltungen/Advent-Dinner-Show-mit-Simone-Kopmajer-Band_ed_95303929",
-"art": "Jazzsängerin mit Band",
-"m": [
-"NEU"
-],
-"um": true
-},
-{
-"d": "2026-12-12",
-"ti": "mur.at Netzfest",
-"o": "Nekula, Leitnergasse 7",
-"u": "https://nekula.mur.at/nf26/",
-"k": "Feste & Partys",
-"art": "Diskussion, Konzerte, DJ-Sets",
-"t": "18:00",
-"p": "Eintritt frei"
-},
-{
-"d": "2026-12-12",
-"t": "18:30",
-"ti": "The Magic of Christmas",
-"o": "Franziskanerkirche",
-"u": "https://www.oeticket.com/event/the-magic-of-christmas-franziskanerkirche-22353123/",
-"k": "Konzerte",
-"art": "Weihnachtslieder, W. Nöst"
-},
-{
-"d": "2026-12-12",
-"t": "19:00",
-"ti": "Frauen spielen Musik von Frauen",
-"o": "kultursalon graz",
-"u": "https://frauenmusik.at/",
-"k": "Konzerte",
-"art": "Selten gespielte Komponistinnen",
-"p": "15–22 €"
-},
-{
-"d": "2026-12-12",
 "t": "19:00",
 "ti": "GENESIS – Lightshow + Streichquartett",
 "o": "Herz-Jesu-Kirche",
@@ -612,109 +179,6 @@
 },
 {
 "d": "2026-12-12",
-"t": "19:00",
-"ti": "Daniela de Santos",
-"o": "Basilika Mariatrost",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-190000/?lang=de",
-"k": "Konzerte",
-"art": "Weihnachtslieder"
-},
-{
-"d": "2026-12-12",
-"t": "19:00",
-"ti": "Robert Gössl „X-mas aus dem Off“",
-"o": "Theaterhaus",
-"u": "https://theaterhaus.at/event/x-mas-aus-dem-off-die-robert-goessl-show/",
-"p": "Eintritt frei",
-"k": "Theater & Oper",
-"art": "Talk-Show der freien Szene",
-"zus": "Reserv. ticket@rgoessl.at"
-},
-{
-"d": "2026-12-12",
-"t": "19:00",
-"ti": "Jenseits der Schubladen: Queere Lebenswelten",
-"o": "BaseMENt, Brockmannstr. 87",
-"u": "https://meintom.at/",
-"k": "Lesungen & Vorträge",
-"art": "Vortrag: queere Lebenswelten"
-},
-{
-"d": "2026-12-12",
-"t": "19:00",
-"ti": "Wie wollen wir gewesen sein",
-"o": "Minoritensaal (STÜH)",
-"u": "https://xn--sth-ioa.at/veranstaltungen/wie-wollen-wir-gewesen-sein/",
-"zus": "S. K. Weber & S. Lopičić",
-"k": "Lesungen & Vorträge",
-"art": "Gesprächsabend mit Musik"
-},
-{
-"d": "2026-12-12",
-"ti": "Arsen und Spitzenhäubchen",
-"o": "HIB Liebenau",
-"u": "https://kultur.graz.at/kalender/event/1796139102",
-"k": "Theater & Oper",
-"art": "Schwarze Komödie",
-"t": "19:00",
-"zus": "letzte Vorstellung"
-},
-{
-"d": "2026-12-12",
-"ti": "We Are The Jampions",
-"o": "Club Wakuum",
-"u": "https://www.facebook.com/events/1189122927015312/",
-"k": "Konzerte",
-"art": "Jam Session",
-"t": "19:00"
-},
-{
-"d": "2026-12-12",
-"t": "19:30",
-"ti": "Klangzauber",
-"o": "Maria Straßengel",
-"u": "https://www.kammermusik.co.at/konzerte/aus-holbergs-zeit",
-"k": "Konzerte",
-"um": true,
-"art": "Kammermusikfestival-Winterkonzert",
-"zus": "Adventkonzert"
-},
-{
-"d": "2026-12-12",
-"t": "19:30",
-"ti": "EGON7 – Weihnachtskonzert",
-"o": "Greith-Haus",
-"u": "https://www.greith-haus.at/?p=6181",
-"k": "Konzerte",
-"art": "A-cappella",
-"um": true
-},
-{
-"d": "2026-12-12",
-"t": "19:30",
-"ti": "Christmas-Gala der Komödie Graz",
-"o": "Komödie",
-"k": "Konzerte",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-193000/?lang=de",
-"art": "Weihnachtsgala",
-"m": [
-"AUSVERKAUFT"
-],
-"zus": "Abendkasse/Warteliste"
-},
-{
-"d": "2026-12-12",
-"ti": "KEIN.PLATZ.FÜR.JOKER",
-"o": "GOLD & PECH, Höf",
-"u": "https://www.goldundpechmarie.at/event-details/kein-platz-fur-joker-2026-12-12-19-30",
-"k": "Theater & Oper",
-"art": "Theater",
-"t": "19:30",
-"zus": "auch So",
-"um": true
-},
-{
-"d": "2026-12-12",
 "t": "20:00",
 "ti": "Otherland",
 "o": "Schauraum",
@@ -724,81 +188,8 @@
 "2026-12-29"
 ],
 "k": "Theater & Oper",
-"art": "Chris Bush, Dt.spr. Erstaufführung"
-},
-{
-"d": "2026-12-12",
-"t": "20:00",
-"ti": "DOSSIER – Hinterzimmer",
-"o": "Theater im Bahnhof",
-"u": "https://www.theater-im-bahnhof.com/de/schedule/event/1344/2026-12-12",
-"k": "Theater & Oper",
-"art": "TiB-Produktion"
-},
-{
-"d": "2026-12-12",
-"t": "20:00",
-"ti": "Tante Hertas Buben",
-"o": "Die Brücke",
-"u": "https://diebruecke.social/events/tante-hertas-buben-georg-und-alter-ego-2026",
-"k": "Konzerte",
-"art": "Pop-Rock, Austro",
-"p": "15–25 €"
-},
-{
-"d": "2026-12-12",
-"t": "20:00",
-"ti": "NinaMarie",
-"o": "Forum Stadtpark",
-"u": "https://forumstadtpark.at/de/programm/indiepartment-ninamarie",
-"k": "Konzerte",
-"art": "Singer-Songwriterin",
-"m": [
-"ABGESAGT"
-]
-},
-{
-"d": "2026-12-12",
-"t": "20:30",
-"ti": "The Music of Queen",
-"o": "Stadthalle",
-"u": "https://www.oeticket.com/event/the-music-of-queen-live-tour-202627-stadthalle-graz-20435946/",
-"k": "Konzerte",
-"art": "Queen-Tribute-Show",
-"p": "49,50–109,50 €"
-},
-{
-"d": "2026-12-12",
-"t": "20:30",
-"ti": "Corry Gass & Band",
-"o": "Eschenlaube",
-"k": "Konzerte",
-"u": "https://eschenlaube.at/veranstaltungen/",
-"art": "Konzert, Special Guest M. Hofstadler",
-"m": [
-"NEU"
-]
-},
-{
-"d": "2026-12-12",
-"t": "21:00",
-"ti": "Pipeline Punch",
-"o": "Music House",
-"u": "https://www.oeticket.com/event/pipeline-punch-music-house-21949227/",
-"k": "Konzerte",
-"art": "Rock"
-},
-{
-"d": "2026-12-12",
-"ti": "Marina Mihaylova Quartet",
-"o": "Miles Jazzbar",
-"u": "https://www.milesjazz.at/events/marina-mihaylova-quartet-2/",
-"k": "Konzerte",
-"art": "Jazz-Quartett",
-"t": "21:00",
-"m": [
-"NEU"
-]
+"art": "Chris Bush, Dt.spr. Erstaufführung",
+"zus": "auch 29.12., 8./9.1."
 },
 {
 "d": "2026-12-13",
@@ -818,9 +209,9 @@
 "ti": "Cherubim",
 "o": "Minoritensaal",
 "u": "https://styriarte.com/produktionen/cherubim",
-"zus": "16:00/19:00",
+"zus": "auch 16:00, 19:00",
 "k": "Konzerte",
-"art": "styriarte, Barockes Advent"
+"art": "Stimmen, Streicher, Akkordeon"
 },
 {
 "d": "2026-12-13",
@@ -836,13 +227,26 @@
 },
 {
 "d": "2026-12-13",
+"ti": "Zhanna Kadyrova: „Origami Deer“",
+"o": "Kunsthaus",
+"k": "Ausstellungen",
+"u": "https://www.museum-joanneum.at/kunsthaus-graz",
+"art": "Performance",
+"t": "14:00",
+"zus": "bis 18:00"
+},
+{
+"d": "2026-12-13",
 "t": "15:00",
 "ti": "La Damnation de Faust",
 "o": "Oper – zum letzten Mal",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-13-150000/?lang=de",
 "k": "Theater & Oper",
-"art": "Berlioz",
-"zus": "zum letzten Mal"
+"art": "Berlioz, dramatische Legende",
+"zus": "zum letzten Mal",
+"m": [
+"ZUM LETZTEN MAL"
+]
 },
 {
 "d": "2026-12-13",
@@ -860,9 +264,19 @@
 "o": "kunstGarten",
 "u": "https://www.kunstgarten.at/",
 "k": "Lesungen & Vorträge",
-"art": "Literatur zum Tag der Migranten",
+"art": "Literatur, Tag der Migrant:innen",
 "t": "16:00",
 "zus": "danach 17:00 Film"
+},
+{
+"d": "2026-12-13",
+"ti": "Kernölamazonen „Kugel & Keks 2“",
+"o": "Kulturzentrum Leibnitz",
+"k": "Kabarett & Kleinkunst",
+"u": "https://leibnitzkult.at/events",
+"art": "Kabarett",
+"t": "16:00",
+"um": true
 },
 {
 "d": "2026-12-13",
@@ -875,7 +289,10 @@
 ],
 "k": "Kabarett & Kleinkunst",
 "art": "Weihnachtskabarett",
-"zus": "auch Mo"
+"zus": "14.12. Karten",
+"m": [
+"AUSVERKAUFT"
+]
 },
 {
 "d": "2026-12-13",
@@ -912,6 +329,16 @@
 },
 {
 "d": "2026-12-13",
+"ti": "Winter Wonderland – Big Band Köflach",
+"o": "Steinhalle Lannach",
+"k": "Konzerte",
+"u": "https://www.steinhalle.at/index.php?showaktuelleveranstaltungen=go",
+"art": "Big Band",
+"t": "17:00",
+"um": true
+},
+{
+"d": "2026-12-13",
 "t": "18:00",
 "ti": "Sounding Jerusalem „Vorfreude“",
 "o": "Hl. Schutzengel",
@@ -921,8 +348,9 @@
 "2026-12-20"
 ],
 "k": "Konzerte",
-"art": "Adventkonzert",
-"p": "35–45 €"
+"art": "20 Jahre, Advent-Konzertreihe",
+"p": "35–45 €",
+"zus": "auch 16./20.12."
 },
 {
 "d": "2026-12-13",
@@ -952,7 +380,8 @@
 "u": "https://www.oeticket.com/event/genesis-lightshow-streichquartett-graz-herz-jesu-kirche-22283145/",
 "k": "Konzerte",
 "art": "Licht & Orgelkonzert",
-"t": "18:00"
+"t": "18:00",
+"zus": "auch 18./20./23./27.12."
 },
 {
 "d": "2026-12-13",
@@ -984,6 +413,16 @@
 },
 {
 "d": "2026-12-13",
+"ti": "3. ADLEND – PaPaJa + ZNUNFT",
+"o": "Die Scherbe",
+"k": "Theater & Oper",
+"u": "https://www.scherbe.com/",
+"art": "Improtheater",
+"t": "19:00",
+"zus": "freiwillige Spende"
+},
+{
+"d": "2026-12-13",
 "t": "19:30",
 "ti": "Polina Bolotova & Friends",
 "o": "Stefaniensaal",
@@ -999,7 +438,8 @@
 "k": "Theater & Oper",
 "art": "Theater",
 "t": "19:30",
-"um": true
+"um": true,
+"zus": "auch 18./19./20.12."
 },
 {
 "d": "2026-12-13",
@@ -1009,7 +449,20 @@
 "u": "https://kultur.graz.at/kalender/event/1767778010",
 "k": "Konzerte",
 "art": "Kantaten Graupner, Zelenka, Bach",
-"p": "20–25 €"
+"p": "20–25 €",
+"zus": "20–25 €"
+},
+{
+"d": "2026-12-14",
+"ti": "Narges Babaei „What Remains“",
+"o": "Rathaus Fotogalerie",
+"k": "Ausstellungen",
+"u": "https://www.kulturvermittlung.org/",
+"m": [
+"NEU"
+],
+"art": "Malerei, Menschenrechte",
+"zus": "bis 1.1."
 },
 {
 "d": "2026-12-14",
@@ -1025,6 +478,16 @@
 },
 {
 "d": "2026-12-14",
+"ti": "KUG Preisträger:innen-Konzert Martha Debelli",
+"o": "Palais Meran",
+"k": "Konzerte",
+"u": "https://www.kug.ac.at/",
+"art": "Klassik, Stipendiat:innen",
+"t": "18:00",
+"zus": "Eintritt frei"
+},
+{
+"d": "2026-12-14",
 "t": "18:30",
 "ti": "Rückblick Vogeljahr & Vogelquiz",
 "o": "Studienzentrum Naturkunde",
@@ -1037,9 +500,9 @@
 "t": "19:00",
 "ti": "Wild Christmas",
 "o": "Postgarage",
-"u": "http://www.postgarage.at/program/wild-christmas-das-weihnachtskonzert-des-fachbereichs-f%C3%BCr-popularmusik-am-jjf-konservatorium_2026-12-14/",
+"u": "https://www.postgarage.at/program/wild-christmas-das-weihnachtskonzert-des-fachbereichs-f%C3%BCr-popularmusik-am-jjf-konservatorium_2026-12-14/",
 "k": "Konzerte",
-"art": "Pop-Weihnachtskonzert"
+"art": "Pop-Weihnachtskonzert (JJF)"
 },
 {
 "d": "2026-12-14",
@@ -1051,7 +514,8 @@
 "KARTEN KNAPP"
 ],
 "k": "Lesungen & Vorträge",
-"art": "Lesung"
+"art": "Lesung & Gespräch",
+"zus": "Premiere"
 },
 {
 "d": "2026-12-14",
@@ -1060,7 +524,7 @@
 "o": "KULTUM",
 "u": "https://www.kultum.at/einrichtung/137/kalender/calendar/2591767.html",
 "k": "Konzerte",
-"art": "Literatur heute"
+"art": "Lyrik-Lesung, Gespräch"
 },
 {
 "d": "2026-12-14",
@@ -1087,7 +551,8 @@
 "2026-12-15"
 ],
 "k": "Konzerte",
-"art": "Dvořák „Neue Welt“, Elgar"
+"art": "Dvořák „Neue Welt“, Elgar",
+"zus": "auch 15.12."
 },
 {
 "d": "2026-12-15",
@@ -1098,7 +563,17 @@
 "art": "Literaturzeitschrift",
 "m": [
 "NEU"
-]
+],
+"t": "19:00"
+},
+{
+"d": "2026-12-15",
+"ti": "Nord Enough Books – English Book Club",
+"o": "Stadtbibliothek Nord",
+"k": "Lesungen & Vorträge",
+"u": "https://www.stadtbibliothek.graz.at/",
+"art": "Lesekreis (Englisch)",
+"t": "18:00"
 },
 {
 "d": "2026-12-15",
@@ -1119,7 +594,7 @@
 "o": "am_glacis",
 "u": "https://kultur.graz.at/kalender/event/1795593246",
 "k": "Ausstellungen",
-"art": "Vernissage"
+"art": "Vernissage, sechs Künstler:innen"
 },
 {
 "d": "2026-12-15",
@@ -1129,7 +604,18 @@
 "u": "https://rhizom.mur.at/",
 "bis": "2026-12-19",
 "k": "Ausstellungen",
-"art": "Ausstellung"
+"art": "Ausstellung",
+"zus": "bis 19.12."
+},
+{
+"d": "2026-12-15",
+"ti": "KUG JazzLive! Weihnachtskonzert",
+"o": "WIST / mo.xx",
+"k": "Konzerte",
+"u": "https://www.grazjazz.at/event/kug-stage-band-kug-jazzorchester/",
+"art": "Stage Band & Jazzorchester",
+"t": "19:00",
+"zus": "AK € 20/7"
 },
 {
 "d": "2026-12-15",
@@ -1142,6 +628,34 @@
 },
 {
 "d": "2026-12-15",
+"ti": "Kri",
+"o": "TaO!",
+"k": "Theater & Oper",
+"u": "https://tao-graz.at/veranstaltungen/kri/",
+"art": "Theater",
+"t": "19:30"
+},
+{
+"d": "2026-12-15",
+"ti": "KUG Studienkonzerte",
+"o": "KUG, div. Säle",
+"k": "Konzerte",
+"u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
+"art": "Klassik & Neue Musik",
+"t": "19:30",
+"zus": "bis 19.12. · Eintritt frei"
+},
+{
+"d": "2026-12-15",
+"ti": "Benefizkonzert im Advent",
+"o": "Heilandskirche",
+"k": "Konzerte",
+"u": "https://www.oeticket.com/event/benefizkonzert-im-advent-heilandskirche-22307397/",
+"art": "Benefizkonzert",
+"t": "19:30"
+},
+{
+"d": "2026-12-15",
 "t": "20:00",
 "ti": "Jazz Passengers – Christmas Special",
 "o": "tube's",
@@ -1150,7 +664,8 @@
 "AUSVERKAUFT"
 ],
 "k": "Konzerte",
-"art": "US-Jazz"
+"art": "US-Jazz",
+"zus": "Warteliste"
 },
 {
 "d": "2026-12-15",
@@ -1187,16 +702,25 @@
 "2026-12-17"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Duo"
+"art": "Kabarett-Duo",
+"zus": "auch 16./17.12."
 },
 {
 "d": "2026-12-15",
 "t": "20:00",
 "ti": "Didi Sommer „Endlich Sommer“",
 "o": "Theatercafé",
-"u": "https://www.hinwider.com/",
+"u": "https://hinwider.com/Veranstaltung/didi-sommer-5/?instance_id=3195",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
+},
+{
+"d": "2026-12-16",
+"ti": "Iris hört zu – X-Mas Special",
+"o": "Die Brücke",
+"k": "Konzerte",
+"u": "https://diebruecke.social/events/iris-hoert-zu-xmas-special-2026",
+"art": "Musik & Gespräch"
 },
 {
 "d": "2026-12-16",
@@ -1209,7 +733,8 @@
 "m": [
 "NEU"
 ],
-"p": "Eintritt frei"
+"p": "Eintritt frei",
+"zus": "Eintritt frei"
 },
 {
 "d": "2026-12-16",
@@ -1237,6 +762,18 @@
 },
 {
 "d": "2026-12-16",
+"ti": "„Danke, Schwester Sonne“",
+"o": "St. Leonhard",
+"k": "Konzerte",
+"u": "https://www.kirchego.at/pfarre/94009/aktuelles/article/72126.html",
+"m": [
+"NEU"
+],
+"art": "C. Schumann, Stolz, Friebel",
+"t": "18:30"
+},
+{
+"d": "2026-12-16",
 "t": "19:00",
 "ti": "Was machen wir mit unserem Zentrum?",
 "o": "Lendhafen",
@@ -1251,7 +788,8 @@
 "o": "Postgarage Café",
 "u": "https://www.postgarage.at/program/the-lindy-cats-pres-swing-caf%C3%A9_2026-12-16/",
 "k": "Tanzen",
-"art": "Swingtanz"
+"art": "Swingtanz, Lindy Hop",
+"zus": "nächstes 13.1."
 },
 {
 "d": "2026-12-16",
@@ -1263,7 +801,8 @@
 "2026-12-19"
 ],
 "k": "Theater & Oper",
-"art": "Jelinek, Österr. Erstaufführung"
+"art": "Jelinek, Österr. Erstaufführung",
+"zus": "auch 19.12., 8.1."
 },
 {
 "d": "2026-12-16",
@@ -1279,7 +818,8 @@
 "2026-12-31"
 ],
 "k": "Theater & Oper",
-"art": "Solo-Komödie, neu"
+"art": "Solo-Komödie, neu",
+"zus": "auch 30./31.12., 5.1."
 },
 {
 "d": "2026-12-16",
@@ -1288,7 +828,7 @@
 "o": "Steiermarkhof",
 "u": "https://www.steiermarkhof.at/kurse/veranstaltung/0081234/gospel-night-2026",
 "k": "Konzerte",
-"art": "Gospel, Fux-Konserv."
+"art": "Gospel, Fux-Konservatorium"
 },
 {
 "d": "2026-12-16",
@@ -1297,7 +837,7 @@
 "o": "Komödie",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-16-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2026-12-16",
@@ -1306,14 +846,15 @@
 "o": "Konsole",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "k": "Kabarett & Kleinkunst",
-"art": "Quiz-Show"
+"art": "Quiz-Show",
+"zus": "auch 8.1."
 },
 {
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "Robert Betz",
 "o": "Congress",
-"u": "https://kultur.graz.at/kalender/event/1784184283",
+"u": "https://robert-betz.com/events/detail/mach-dein-leben-zu-einer-erfolgsgeschichte/253/?mkt=V",
 "k": "Lesungen & Vorträge",
 "art": "Vortrag, Lebenshilfe"
 },
@@ -1340,12 +881,13 @@
 "t": "20:00",
 "ti": "Hosea Ratschiller „Happy Place“",
 "o": "Theatercafé",
-"u": "https://www.hinwider.com/",
+"u": "https://hinwider.com/Veranstaltung/hosea-ratschiller/?instance_id=3159",
 "auch": [
 "2026-12-17"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo",
+"zus": "auch 17.12."
 },
 {
 "d": "2026-12-16",
@@ -1372,6 +914,18 @@
 "t": "20:00"
 },
 {
+"d": "2026-12-16",
+"ti": "X-Mas Jazz Affair – Laura Bilgeri & Friends",
+"o": "tube's",
+"k": "Konzerte",
+"u": "https://www.tubes-music.at/de/events/bilgeri-1",
+"m": [
+"AUSVERKAUFT"
+],
+"art": "Jazz-Weihnacht",
+"t": "20:00"
+},
+{
 "d": "2026-12-17",
 "t": "17:00",
 "ti": "Weihnachtsbazar – Aktionstag",
@@ -1379,6 +933,15 @@
 "u": "https://halle-fuer-kunst.at/programm/2026-12-17-weinachtsbazar/",
 "k": "Ausstellungen",
 "art": "Kunstbazar"
+},
+{
+"d": "2026-12-17",
+"ti": "Weihnachtsbazar feat. Modeschule",
+"o": "Halle für Kunst",
+"k": "Ausstellungen",
+"u": "https://halle-fuer-kunst.at/programm/2026-12-17-weinachtsbazar/",
+"art": "Kunstbazar",
+"t": "17:00"
 },
 {
 "d": "2026-12-17",
@@ -1393,7 +956,7 @@
 "d": "2026-12-17",
 "t": "18:00",
 "ti": "Latin Dance Party",
-"o": "GOLD & PECH Höf",
+"o": "GOLD & PECH, Höf",
 "u": "https://www.goldundpechmarie.at/event-details/latin-dance-party-2026-12-17-18-00",
 "k": "Tanzen",
 "um": true,
@@ -1450,6 +1013,16 @@
 },
 {
 "d": "2026-12-17",
+"ti": "FeurerKlanglandschaft „Seid jetzt still!“",
+"o": "Kunsthaus Weiz",
+"k": "Konzerte",
+"u": "https://www.regioactive.de/location/weiz/kunsthaus-QjWpcK0mts",
+"art": "Jazz",
+"t": "19:30",
+"um": true
+},
+{
+"d": "2026-12-17",
 "t": "20:00",
 "ti": "Prima Facie",
 "o": "Schauraum",
@@ -1462,7 +1035,7 @@
 "t": "20:00",
 "ti": "Trembling Horizons – Live-Act & Finissage",
 "o": "Akademie Graz",
-"u": "https://www.grazjazz.at/event/trembling-horizons-copy-2/",
+"u": "https://akademie-graz.at/programme/trembling-horizonsbilly-roisz-jakob-koenig/",
 "k": "Konzerte",
 "art": "Billy Roisz & Lukas König"
 },
@@ -1477,7 +1050,8 @@
 "2026-12-19"
 ],
 "k": "Konzerte",
-"art": "Trompete & Sax, NYC"
+"art": "Trompete & Sax, NYC",
+"zus": "auch 18./19.12."
 },
 {
 "d": "2026-12-17",
@@ -1495,7 +1069,7 @@
 "o": "Die Brücke",
 "u": "https://diebruecke.social/events/eddie-luis-benefiz-fuer-die-bruecke-2026",
 "k": "Konzerte",
-"art": "Benefizkonzert"
+"art": "LiedGUT Special"
 },
 {
 "d": "2026-12-17",
@@ -1510,7 +1084,8 @@
 "2026-12-30"
 ],
 "k": "Konzerte",
-"art": "Irish Folk"
+"art": "Irish Folk",
+"zus": "auch 18./19./23./30.12., 8.1."
 },
 {
 "d": "2026-12-17",
@@ -1561,7 +1136,7 @@
 "ti": "Archive Pleasure Social Club",
 "o": "Café Wolf",
 "k": "Konzerte",
-"u": "https://www.facebook.com/cafewolfgraz/events",
+"u": "https://www.facebook.com/events/988464640678708/",
 "art": "Konzert",
 "m": [
 "NEU"
@@ -1590,7 +1165,8 @@
 "2026-12-20"
 ],
 "k": "Konzerte",
-"art": "styriarte, Weihnachtslieder"
+"art": "styriarte, Weihnachtslieder",
+"zus": "auch 19./20.12."
 },
 {
 "d": "2026-12-18",
@@ -1603,6 +1179,28 @@
 ],
 "k": "Lesungen & Vorträge",
 "art": "Führung mit Roman Grabner"
+},
+{
+"d": "2026-12-18",
+"ti": "Tanztheater „Pop-up-Garden“",
+"o": "Salon Stolz",
+"k": "Theater & Oper",
+"u": "https://www.salonstolz.at/",
+"art": "Poetisches Tanztheater",
+"t": "16:00"
+},
+{
+"d": "2026-12-18",
+"ti": "„Weihnachtskompott“",
+"o": "Kristallwerk",
+"k": "Theater & Oper",
+"u": "https://www.zwischenwelt.at/",
+"m": [
+"PREMIERE"
+],
+"art": "Musikalisches Tanztheater",
+"t": "17:00",
+"zus": "auch 19./20.12."
 },
 {
 "d": "2026-12-18",
@@ -1633,7 +1231,14 @@
 "o": "Orpheum",
 "k": "Festivals",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-18-190000/?lang=de",
-"art": "Zeitgenössischer Zirkus"
+"art": "Zeitgenössischer Zirkus",
+"zus": "bis 29.12.",
+"auch": [
+"2027-01-02"
+],
+"m": [
+"PREMIERE"
+]
 },
 {
 "d": "2026-12-18",
@@ -1646,6 +1251,15 @@
 "m": [
 "NEU"
 ]
+},
+{
+"d": "2026-12-18",
+"ti": "k)ein Weihnachtskonzert – voc[al:]ternative",
+"o": "Kreuzkirche",
+"k": "Konzerte",
+"u": "https://www.vocalternative.at/",
+"art": "A cappella",
+"t": "19:00"
 },
 {
 "d": "2026-12-18",
@@ -1671,7 +1285,8 @@
 "2026-12-20"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Vorpremiere, Kabarett"
+"art": "Vorpremiere, Kabarett",
+"zus": "auch 19./20.12."
 },
 {
 "d": "2026-12-18",
@@ -1686,7 +1301,37 @@
 "m": [
 "NEU"
 ],
-"art": "Bon-Jovi-Tribute"
+"art": "Bon-Jovi-Tribute",
+"zus": "auch 19.12."
+},
+{
+"d": "2026-12-18",
+"ti": "ARTrio – Krenek, Volkmann, Schubert",
+"o": "Palais Meran",
+"k": "Konzerte",
+"u": "https://www.kug.ac.at/",
+"art": "Klaviertrio",
+"t": "19:30",
+"zus": "Eintritt frei"
+},
+{
+"d": "2026-12-18",
+"ti": "Ensemble Zeitfluss „Ein Stelldichein“",
+"o": "kultursalon graz",
+"k": "Konzerte",
+"u": "https://www.ensemble-zeitfluss.com/2026/12/18/weihnachtskonzert/",
+"art": "Weihnachtskonzert",
+"t": "19:30"
+},
+{
+"d": "2026-12-18",
+"ti": "Aniada a Noar & Tringa Sadiku",
+"o": "Altes Kino Leibnitz",
+"k": "Konzerte",
+"u": "https://leibnitzkult.at/events",
+"art": "„Plot Hare“, Weltmusik/Jazz",
+"t": "19:30",
+"um": true
 },
 {
 "d": "2026-12-18",
@@ -1729,9 +1374,9 @@
 "t": "20:00",
 "ti": "Alexander Hechtl „Die Hacklerkabaregelung“",
 "o": "Theatercafé",
-"u": "https://www.hinwider.com/",
+"u": "https://hinwider.com/Veranstaltung/alexander-hechtl/?instance_id=3193",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2026-12-18",
@@ -1745,6 +1390,17 @@
 },
 {
 "d": "2026-12-18",
+"ti": "Mike Supancic „Traumhafte Zeiten“",
+"o": "Dachbodentheater Bruck",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Veranstaltungen/Dachbodentheater2.0-im-Dezember_ed_93933747",
+"art": "Kabarett-Solo",
+"t": "20:00",
+"um": true,
+"zus": "auch 19.12."
+},
+{
+"d": "2026-12-18",
 "t": "20:30",
 "ti": "Undine geht",
 "o": "Konsole",
@@ -1754,7 +1410,8 @@
 "2026-12-30"
 ],
 "k": "Theater & Oper",
-"art": "Bachmann, Solo"
+"art": "Bachmann, Solo",
+"zus": "auch 28./30.12."
 },
 {
 "d": "2026-12-19",
@@ -1767,7 +1424,17 @@
 ],
 "um": true,
 "zus": "auch 18.12. Bad Radkersburg",
-"art": "Bandkonzert"
+"art": "Swing feat. Holy Horns",
+"t": "19:30"
+},
+{
+"d": "2026-12-19",
+"ti": "The Freaky Friday Jailhouse Gang",
+"o": "Freiheitsplatz",
+"k": "Konzerte",
+"u": "https://www.songkick.com/de/metro-areas/26766-austria-graz/2026",
+"art": "Rock'n'Roll im Freien",
+"zus": "auch 20.12."
 },
 {
 "d": "2026-12-19",
@@ -1787,7 +1454,7 @@
 "t": "19:00",
 "ti": "Die TiB-Weihnachtsfeier",
 "o": "QUARTIER TiB",
-"u": "https://www.theater-im-bahnhof.com/de/schedule/event/1347/2026-12-19",
+"u": "https://www.theater-im-bahnhof.com/de/production/die-tib-weihnachtsfeier",
 "k": "Theater & Oper",
 "art": "Weihnachtsshow"
 },
@@ -1832,16 +1499,39 @@
 ],
 "zus": "„special“-Kontingent frei",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
+},
+{
+"d": "2026-12-19",
+"ti": "BIXBEAT – A silent jazzy night",
+"o": "Stieglerhaus St. Stefan",
+"k": "Konzerte",
+"u": "https://stieglerhaus.at/veranstaltung/bixbeat-a-silent-jazzy-night-2026/",
+"art": "Jazz",
+"t": "19:30",
+"um": true
+},
+{
+"d": "2026-12-19",
+"ti": "Weihnachten mit Jeannine Rossi",
+"o": "Kulturzentrum Leibnitz",
+"k": "Konzerte",
+"u": "https://leibnitzkult.at/events",
+"m": [
+"AUSVERKAUFT"
+],
+"art": "Pop-Weihnacht",
+"t": "19:30",
+"um": true
 },
 {
 "d": "2026-12-19",
 "t": "20:00",
 "ti": "Klemens Karch „Pädagogisch wertvoll“",
 "o": "Theatercafé",
-"u": "https://www.hinwider.com/",
+"u": "https://hinwider.com/Veranstaltung/klemens-karch-4/?instance_id=3190",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2026-12-19",
@@ -1850,7 +1540,8 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/best-of-the-80s_2026-12-19/",
 "k": "Feste & Partys",
-"art": "80er-Party"
+"art": "80er-Party",
+"zus": "nächste 16.1."
 },
 {
 "d": "2026-12-19",
@@ -1866,12 +1557,38 @@
 },
 {
 "d": "2026-12-19",
+"ti": "R/S/D „Band of Joy“",
+"o": "tube's",
+"k": "Konzerte",
+"u": "https://www.tubes-music.at/de/events",
+"art": "Konzert",
+"t": "20:00"
+},
+{
+"d": "2026-12-19",
+"ti": "rock.start.up „No silent Night“",
+"o": "Gasthaus Fasching",
+"k": "Konzerte",
+"u": "https://rockstartup.at/tourplan/",
+"art": "Rock, Rock'n'Roll, Blues",
+"t": "20:00"
+},
+{
+"d": "2026-12-19",
 "t": "21:00",
 "ti": "Karl Ratzer Trio – Weihnachtskonzert",
 "o": "Stockwerk",
 "u": "https://www.grazjazz.at/event/karl-ratzer-trio-6/",
 "k": "Konzerte",
 "art": "Jazzgitarre"
+},
+{
+"d": "2026-12-20",
+"ti": "4. ADLEND – Die „Lesung“",
+"o": "Die Scherbe",
+"k": "Lesungen & Vorträge",
+"u": "https://www.scherbe.com/",
+"art": "Lesung"
 },
 {
 "d": "2026-12-20",
@@ -1909,9 +1626,32 @@
 "t": "17:00",
 "ti": "Eddie Luis & die Gnadenlosen – Varieté um 5",
 "o": "Theatercafé",
-"u": "https://www.hinwider.com/",
+"u": "https://hinwider.com/calendar/",
 "k": "Kabarett & Kleinkunst",
-"art": "Varieté"
+"art": "Varieté",
+"zus": "auch 24.1.",
+"m": [
+"AUSVERKAUFT"
+]
+},
+{
+"d": "2026-12-20",
+"ti": "„Happy Christmastime“ – Zoltán Galamb",
+"o": "Margaretenbad",
+"k": "Konzerte",
+"u": "https://kultur.graz.at/kalender/event/1795609721",
+"art": "Weihnachtskonzert",
+"t": "17:00"
+},
+{
+"d": "2026-12-20",
+"ti": "„No Place like Home“ – Fred Ohenhen",
+"o": "Stieglerhaus St. Stefan",
+"k": "Lesungen & Vorträge",
+"u": "https://stieglerhaus.at/veranstaltung/no-place-like-home-lesung-mit-fred-ohenhen/",
+"art": "Lesung",
+"t": "18:00",
+"um": true
 },
 {
 "d": "2026-12-20",
@@ -1933,7 +1673,7 @@
 "u": "https://www.kammermusik.co.at/konzerte/midwinter-magic",
 "k": "Konzerte",
 "um": true,
-"art": "u. a. Paul Gulda"
+"art": "Kammermusik, u. a. Paul Gulda"
 },
 {
 "d": "2026-12-20",
@@ -1945,7 +1685,7 @@
 "KARTEN SICHERN"
 ],
 "k": "Konzerte",
-"art": "Norweg. Jazz-Pop"
+"art": "Norwegischer Jazz-Pop"
 },
 {
 "d": "2026-12-20",
@@ -1955,7 +1695,8 @@
 "u": "https://www.bluegarage.at/event/sir-oliver-mally-peter-schneider-2026-12-20/",
 "k": "Konzerte",
 "um": true,
-"art": "Blues & Christmas-Cookies"
+"art": "Blues & Christmas-Cookies",
+"zus": "30.12. Wagna"
 },
 {
 "d": "2026-12-21",
@@ -1967,7 +1708,8 @@
 "2026-12-22"
 ],
 "k": "Konzerte",
-"art": "Bach, styriarte"
+"art": "Bach, Kantaten I–III",
+"zus": "auch 20:00, 22.12."
 },
 {
 "d": "2026-12-21",
@@ -1989,6 +1731,15 @@
 },
 {
 "d": "2026-12-21",
+"ti": "Weihnachtskonzert Fux-Konservatorium",
+"o": "Minoritensaal",
+"k": "Konzerte",
+"u": "https://www.kons-stmk.at/",
+"art": "Konzert",
+"t": "19:00"
+},
+{
+"d": "2026-12-21",
 "t": "19:30",
 "ti": "Kammerkonzert 4 »Getanzte Zeiten«",
 "o": "Oper Spiegelfoyer",
@@ -2006,6 +1757,16 @@
 "art": "Weihnachtskonzert"
 },
 {
+"d": "2026-12-21",
+"ti": "Klebow & Haas „O Pannenbaum“ (Benefiz)",
+"o": "forumKLOSTER Gleisdorf",
+"k": "Kabarett & Kleinkunst",
+"u": "https://forumkloster.at/veranstaltung/468997/Benefizkabarett%3A+Lilian+Klebow++Gernot+Haas+O+Pannenbaum",
+"art": "Weihnachtskabarett",
+"t": "20:00",
+"um": true
+},
+{
 "d": "2026-12-22",
 "t": "19:30",
 "ti": "Die Waffen nieder!",
@@ -2021,7 +1782,10 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/single-bells/",
 "k": "Theater & Oper",
-"art": "Weihnachtskomödie, Gastspiel"
+"art": "Weihnachtskomödie, Gastspiel",
+"m": [
+"AUSVERKAUFT"
+]
 },
 {
 "d": "2026-12-23",
@@ -2030,7 +1794,7 @@
 "o": "Schauspielhaus",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "k": "Konzerte",
-"art": "u. a. Vesna Petković"
+"art": "Vesna Petković & Sosamma"
 },
 {
 "d": "2026-12-23",
@@ -2097,7 +1861,7 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/gernot-kulis-7/",
 "k": "Kabarett & Kleinkunst",
-"art": "Comedy"
+"art": "Comedy-Solo"
 },
 {
 "d": "2026-12-29",
@@ -2113,7 +1877,8 @@
 "2026-12-31"
 ],
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Silvester-Klassiker",
+"zus": "auch 16:00 · 30./31.12."
 },
 {
 "d": "2026-12-29",
@@ -2137,7 +1902,18 @@
 "2026-12-31"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo",
+"zus": "auch 31.12."
+},
+{
+"d": "2026-12-30",
+"ti": "„Dinner for Nobody“",
+"o": "McBEE Studio",
+"k": "Theater & Oper",
+"u": "https://mcbeestudio.at/",
+"art": "Solopantomime (McBee)",
+"t": "16:00",
+"zus": "auch 18:00 · 31.12."
 },
 {
 "d": "2026-12-30",
@@ -2154,6 +1930,27 @@
 },
 {
 "d": "2026-12-30",
+"ti": "Silvesterprogramm StainZeit",
+"o": "Dachbodentheater Stainz",
+"k": "Theater & Oper",
+"u": "https://www.stainzeit.at/veranstaltungen-1/2026/stainzer-theatertruppe-1-1-1-1",
+"art": "Theater-Revue",
+"t": "19:30",
+"um": true,
+"zus": "auch 31.12."
+},
+{
+"d": "2026-12-30",
+"ti": "Liedermacherabend",
+"o": "Humboldtkeller",
+"k": "Konzerte",
+"u": "https://www.humboldtkeller.at/index.php/liedermacherabend",
+"art": "Liedermacher, offen",
+"t": "21:00",
+"zus": "letzter Mittwoch"
+},
+{
+"d": "2026-12-30",
 "t": "ab 16:00",
 "ti": "Bauernsilvester (DJ Pistol Pete)",
 "o": "Johann Waller Hütte, Schöckl",
@@ -2165,13 +1962,22 @@
 },
 {
 "d": "2026-12-31",
+"ti": "„Ein letzter Tanz“ – Gatto sagt ciao",
+"o": "Gatto im Museum",
+"k": "Konzerte",
+"u": "https://www.facebook.com/events/2182716052369308/",
+"art": "Abschiedsfest, Bands & DJs",
+"t": "11:00"
+},
+{
+"d": "2026-12-31",
 "t": "16:00",
 "ti": "Graz im Dreivierteltakt",
 "o": "Stefaniensaal",
 "u": "https://styriarte.com/produktionen/graz-im-dreivierteltakt",
-"zus": "auch 19:00",
+"zus": "styriarte · auch 19:00",
 "k": "Feste & Partys",
-"art": "styriarte-Silvesterkonzert"
+"art": "Silvesterkonzert, Alma Deutscher"
 },
 {
 "d": "2026-12-31",
@@ -2188,7 +1994,7 @@
 "ti": "Frühere Verhältnisse | Von nun an ging's bergab",
 "o": "Schauspielhaus – Silvester",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
-"zus": "auch 20:30",
+"zus": "auch 20:30, 5.1.",
 "k": "Feste & Partys",
 "art": "Nestroy & Knef-Songs"
 },
@@ -2197,8 +2003,8 @@
 "t": "16:30",
 "ti": "„Taxi, Taxi“",
 "o": "Komödie – Silvester",
-"u": "https://ticketzentrum.buehnen-graz.com/?lang=de",
-"zus": "auch 19:30",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-08-193000/?lang=de",
+"zus": "Silvester, auch 19:30 · 8./9.1.",
 "k": "Theater & Oper",
 "art": "Ray-Cooney-Komödie"
 },
@@ -2234,6 +2040,41 @@
 "t": "18:00"
 },
 {
+"d": "2027-01-01",
+"ti": "Neujahrskonzert Leibnitz",
+"o": "Kulturzentrum Leibnitz",
+"k": "Konzerte",
+"u": "https://leibnitzkult.at/events",
+"m": [
+"KARTEN KNAPP"
+],
+"art": "Neujahrskonzert",
+"t": "18:00",
+"um": true
+},
+{
+"d": "2027-01-01",
+"ti": "Nestroy „Das Mädl aus der Vorstadt“",
+"o": "Pischelsdorf am Kulm",
+"k": "Theater & Oper",
+"u": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Veranstaltungen",
+"art": "Nestroy-Posse",
+"t": "18:00",
+"um": true,
+"zus": "bis 10.1."
+},
+{
+"d": "2027-01-01",
+"ti": "Neujahrskonzerte Bad Schwanberg",
+"o": "Bad Schwanberg",
+"k": "Konzerte",
+"u": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Veranstaltungen",
+"art": "Neujahrskonzert",
+"t": "19:00",
+"um": true,
+"zus": "auch 2.1."
+},
+{
 "d": "2027-01-05",
 "ti": "ABBA – Mamma Mia and much more (Tribute)",
 "o": "Kunsthaus Weiz",
@@ -2248,13 +2089,42 @@
 },
 {
 "d": "2027-01-05",
+"ti": "Jazz im Babenbergerhof",
+"o": "Babenbergerhof",
+"k": "Konzerte",
+"u": "https://www.facebook.com/Babenbergerhof",
+"art": "Musikantenstammtisch, Jazz",
+"zus": "Zeit folgt"
+},
+{
+"d": "2027-01-05",
 "t": "20:00",
 "ti": "Raphael Wressnig & Soul Gift",
 "o": "Bluegarage Frauental",
 "k": "Konzerte",
-"u": "https://www.bluegarage.at/programm",
+"u": "https://www.bluegarage.at/event/raphael-wressnig-soul-gift-2027-01-05/",
 "art": "Hammond-Blues & Soul",
 "um": true
+},
+{
+"d": "2027-01-06",
+"ti": "Neujahrskonzert Landesjugendblasorchester",
+"o": "Stefaniensaal",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-06-160000/?lang=de",
+"art": "Blasorchester",
+"t": "16:00"
+},
+{
+"d": "2027-01-06",
+"ti": "Neujahrskonzert „Walzerperlen“",
+"o": "Gratwein-Straßengel",
+"k": "Konzerte",
+"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"art": "Neujahrskonzert",
+"t": "16:00",
+"um": true,
+"zus": "9.1. auch Passail"
 },
 {
 "d": "2027-01-07",
@@ -2270,12 +2140,22 @@
 },
 {
 "d": "2027-01-07",
+"ti": "Katalog-Release Katherine Bernhardt",
+"o": "Halle für Kunst",
+"k": "Ausstellungen",
+"u": "https://halle-fuer-kunst.at/",
+"art": "Buchpräsentation",
+"t": "18:00"
+},
+{
+"d": "2027-01-07",
 "t": "19:00",
 "ti": "Der Schneesturm (Theater Quadrat)",
 "o": "Theaterhaus",
 "u": "https://ticketzentrum.buehnen-graz.com/produktion/der-schneesturm/?lang=de",
 "m": [
-"NEU"
+"NEU",
+"PREMIERE"
 ],
 "auch": [
 "2027-01-12",
@@ -2283,7 +2163,8 @@
 "2027-01-16"
 ],
 "k": "Theater & Oper",
-"art": "Theaterproduktion, Premiere"
+"art": "Theaterproduktion, Premiere",
+"zus": "auch 12./15./16.1."
 },
 {
 "d": "2027-01-07",
@@ -2295,13 +2176,46 @@
 "art": "Neujahrskonzert, Walzer"
 },
 {
+"d": "2027-01-07",
+"ti": "Tricky Niki",
+"o": "Theatercafé",
+"k": "Kabarett & Kleinkunst",
+"u": "https://hinwider.com/calendar/",
+"art": "Bauchredner-Comedy",
+"t": "20:00",
+"zus": "8.1. ausverkauft"
+},
+{
+"d": "2027-01-08",
+"ti": "„Feine Konturen, sanfte Melodien“",
+"o": "Straßganger Kulturzentrum",
+"k": "Ausstellungen",
+"u": "https://www.strassgangerkulturzentrum.at/",
+"m": [
+"NEU"
+],
+"art": "Fotoausstellung, Vernissage",
+"t": "18:30"
+},
+{
+"d": "2027-01-08",
+"ti": "Laßnitzhöher Neujahrskonzert",
+"o": "Laßnitzhöhe",
+"k": "Konzerte",
+"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"art": "Neujahrskonzert",
+"t": "19:00",
+"um": true
+},
+{
 "d": "2027-01-09",
 "ti": "Neujahrskonzert Friessnegg",
 "o": "Greith-Haus",
 "k": "Konzerte",
-"u": "https://www.greith-haus.at/",
+"u": "https://www.greith-haus.at/?p=6191",
 "art": "Neujahrskonzert",
-"um": true
+"um": true,
+"t": "19:00"
 },
 {
 "d": "2027-01-09",
@@ -2310,7 +2224,49 @@
 "o": "Orpheum",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-09-160000/?lang=de",
-"art": "Kabarett-Solo"
+"art": "Kabarett-Solo",
+"zus": "auch 20:00"
+},
+{
+"d": "2027-01-09",
+"ti": "„Die Wunderübung“ – Arnfelser Schlossspiele",
+"o": "Arnfels",
+"k": "Theater & Oper",
+"u": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Veranstaltungen",
+"art": "Theater (Glattauer)",
+"t": "17:00",
+"um": true,
+"zus": "bis 31.1."
+},
+{
+"d": "2027-01-09",
+"ti": "Sisterless & Warantee",
+"o": "Club Wakuum",
+"k": "Konzerte",
+"u": "https://www.facebook.com/club.wakuum/events",
+"art": "Rock ins neue Jahr",
+"t": "19:00"
+},
+{
+"d": "2027-01-09",
+"ti": "Michael Bauer „10-Meter-Turm“",
+"o": "Kunsthaus Weiz",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.regioactive.de/location/weiz/kunsthaus-QjWpcK0mts",
+"art": "Kabarett (Heidelbeerhugo)",
+"t": "19:30",
+"um": true
+},
+{
+"d": "2027-01-09",
+"ti": "Neujahrskonzert Sinfonietta Pöllau",
+"o": "Pöllau",
+"k": "Konzerte",
+"u": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Veranstaltungen",
+"art": "Neujahrskonzert",
+"t": "19:30",
+"um": true,
+"zus": "auch 10.1."
 },
 {
 "d": "2027-01-09",
@@ -2318,9 +2274,47 @@
 "ti": "Gunther Schuller Group",
 "o": "Bluegarage Frauental",
 "k": "Konzerte",
-"u": "https://www.bluegarage.at/programm",
-"art": "Konzert",
+"u": "https://www.bluegarage.at/event/gunther-schuller-group-2027-01-09/",
+"art": "Soul-Jazz",
 "um": true
+},
+{
+"d": "2027-01-09",
+"ti": "Peter Panierer „Streugut“",
+"o": "Theatercafé",
+"k": "Kabarett & Kleinkunst",
+"u": "https://hinwider.com/calendar/",
+"art": "Kabarett-Solo",
+"t": "20:00"
+},
+{
+"d": "2027-01-09",
+"ti": "850 Jahre Stainz – Neujahrskonzert STAWIZ",
+"o": "Schloss Stainz",
+"k": "Konzerte",
+"u": "https://www.stainzeit.at/veranstaltungen-1/2027/stawiz",
+"art": "Volksmusik trifft Jazz",
+"t": "20:00",
+"um": true
+},
+{
+"d": "2027-01-09",
+"ti": "Die Grazbürsten „WAHRiete'“",
+"o": "Pöllauberg",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Veranstaltungen",
+"art": "Kabarett",
+"t": "20:00",
+"um": true
+},
+{
+"d": "2027-01-09",
+"ti": "Jazz Redoute 2027 – Fest der Szene",
+"o": "Dom im Berg",
+"k": "Konzerte",
+"u": "https://www.grazjazz.at/event/jazz-redoute-ein-fest-der-szene/",
+"art": "Jazz-Fest",
+"t": "20:15"
 },
 {
 "d": "2027-01-10",
@@ -2461,7 +2455,7 @@
 "o": "Orpheum",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-18-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Musik-Kabarett-Duo"
 },
 {
 "d": "2027-01-14",
@@ -2524,6 +2518,21 @@
 },
 {
 "d": "2027-01-15",
+"ti": "Rabtaldirndln „SCHÖN“",
+"o": "Kristallwerk",
+"k": "Theater & Oper",
+"u": "https://shop.entrello.app/de/die_rabtaldirndln/events/ev_3JrJKOX8vA63IDpCqYsXPBKmjhY",
+"m": [
+"KARTEN SICHERN",
+"NEU"
+],
+"art": "Theater, neue Produktion",
+"zus": "🎟 Lieblingsort, neue Produktion",
+"t": "20:00",
+"bis": "2027-01-29"
+},
+{
+"d": "2027-01-15",
 "auch": [
 "2027-01-16"
 ],
@@ -2533,21 +2542,6 @@
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-15-193000/?lang=de",
 "art": "Kabarett-Solo"
-},
-{
-"d": "2027-01-15",
-"t": "20:00",
-"ti": "Rabtaldirndln „SCHÖN“ (15./17./18./20./22./23./24./26./27./29.1.)",
-"o": "Kristallwerk",
-"u": "https://shop.entrello.app/de/die_rabtaldirndln/events/ev_3JrJKOX8vA63IDpCqYsXPBKmjhY",
-"m": [
-"KARTEN SICHERN",
-"NEU"
-],
-"bis": "2027-01-29",
-"zus": "🎟 Lieblingsort, neue Produktion",
-"k": "Konzerte",
-"art": "Konzert"
 },
 {
 "d": "2027-01-15",
@@ -2644,15 +2638,15 @@
 },
 {
 "d": "2027-01-17",
-"t": "20:00",
 "ti": "Eddie Luis Sunshine Orchestra",
 "o": "tube's",
 "k": "Konzerte",
 "u": "https://www.tubes-music.at/de/events",
-"art": "Jazz",
 "m": [
-"KARTEN KNAPP"
-]
+"AUSVERKAUFT"
+],
+"art": "Jazz-Orchester",
+"t": "20:00"
 },
 {
 "d": "2027-01-18",
@@ -2685,6 +2679,18 @@
 "art": "Pop & Fusion, KUG"
 },
 {
+"d": "2027-01-19",
+"ti": "Mike Supancic",
+"o": "Theatercafé",
+"k": "Kabarett & Kleinkunst",
+"u": "https://hinwider.com/calendar/",
+"m": [
+"AUSVERKAUFT"
+],
+"art": "Kabarett-Solo",
+"zus": "auch 20.1."
+},
+{
 "d": "2027-01-20",
 "ti": "Ringlstetter & Band „Bellavista“",
 "o": "Orpheum",
@@ -2705,7 +2711,7 @@
 ],
 "zus": "auch 21.1.",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2027-01-20",
@@ -2803,7 +2809,7 @@
 "PREMIERE"
 ],
 "k": "Theater & Oper",
-"art": "Premiere"
+"art": "Sophie Treadwell"
 },
 {
 "d": "2027-01-22",
@@ -2816,6 +2822,15 @@
 "zus": "auch 23.1.",
 "k": "Festivals",
 "art": "Bluesfestival"
+},
+{
+"d": "2027-01-22",
+"ti": "maschek „Das war 2026“",
+"o": "Helmut List Halle",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.oeticket.com/event/maschek-das-war-2026-der-jahresrueckblick-helmut-list-halle-21855930/",
+"art": "Satire-Jahresrückblick",
+"zus": "auch 23.1."
 },
 {
 "d": "2027-01-22",
@@ -2907,20 +2922,20 @@
 },
 {
 "d": "2027-01-23",
+"ti": "Fritz Karl & Sonare „Ach, Amerika!“",
+"o": "Komödie",
+"k": "Lesungen & Vorträge",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-23-193000-2/?lang=de",
+"art": "Lesung mit Streichquartett",
+"t": "19:30"
+},
+{
+"d": "2027-01-23",
 "t": "14:30–17:30",
 "ti": "Swingin at the Schauspielhaus",
 "k": "Tanzen",
 "u": "https://www.thelindycats.at/de/termine",
 "art": "Swing-Tanznachmittag"
-},
-{
-"d": "2027-01-23",
-"t": "19:30",
-"ti": "Fritz Karl & Streichquartett Sonare „Ach, Amerika!“",
-"o": "Komödie",
-"k": "Lesungen & Vorträge",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-23-193000-2/?lang=de",
-"art": "Lesung mit Streichquartett"
 },
 {
 "d": "2027-01-23",
@@ -3021,7 +3036,7 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/peter-filzmaier-armin-wolf-4/",
 "k": "Lesungen & Vorträge",
-"art": "Gespräch"
+"art": "Polit-Gespräch"
 },
 {
 "d": "2027-01-28",
@@ -3093,6 +3108,18 @@
 "NEU"
 ],
 "art": "Latin-Hip-Hop"
+},
+{
+"d": "2027-01-29",
+"ti": "Martin Kosch",
+"o": "Theatercafé",
+"k": "Kabarett & Kleinkunst",
+"u": "https://hinwider.com/calendar/",
+"m": [
+"AUSVERKAUFT"
+],
+"art": "Kabarett-Solo",
+"zus": "29./30.1.; 26.–28.1. Karten"
 },
 {
 "d": "2027-01-29",
@@ -3173,6 +3200,18 @@
 },
 {
 "d": "2027-01-31",
+"ti": "Simon Stäblein „Absolute Frechheit“",
+"o": "Dom im Berg",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.oeticket.com/event/simon-staeblein-absolute-frechheit-dom-im-berg-21852276/",
+"m": [
+"NEU"
+],
+"art": "Stand-up-Comedy",
+"t": "20:00"
+},
+{
+"d": "2027-01-31",
 "t": "18:00",
 "ti": "„Jesus ohne Opfer. Glaube der befreit“ – Vortrag & Musik Peter Trummer",
 "o": "Erlöserkirche Liebenau (Sinn und Klang)",
@@ -3185,25 +3224,14 @@
 "art": "Philosophie, Vortrag/Gespräch"
 },
 {
-"d": "2027-01-31",
-"t": "20:00",
-"ti": "Simon Stäblein „Absolute Frechheit“",
-"o": "Dom im Berg",
-"k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/simon-staeblein-absolute-frechheit-dom-im-berg-21852276/",
-"m": [
-"NEU"
-],
-"art": "Stand-up-Comedy"
-},
-{
 "d": "2027-02-01",
-"t": "19:30",
 "ti": "Szyszkowitz & Sittler „Gut gegen Nordwind“",
 "o": "Komödie",
-"k": "Kabarett & Kleinkunst",
+"k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-01-193000/?lang=de",
-"art": "Szenische Lesung, Liebe"
+"art": "Szenische Lesung, Liebe",
+"zus": "auch 2.2.",
+"t": "19:30"
 },
 {
 "d": "2027-02-02",
@@ -3215,7 +3243,10 @@
 ],
 "zus": "bis 4.2.",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett",
+"m": [
+"AUSVERKAUFT"
+]
 },
 {
 "d": "2027-02-02",
@@ -3253,7 +3284,8 @@
 "NEU"
 ],
 "k": "Konzerte",
-"art": "Liederabend"
+"art": "Liederabend",
+"zus": "Umland"
 },
 {
 "d": "2027-02-05",
@@ -3279,18 +3311,19 @@
 },
 {
 "d": "2027-02-05",
-"auch": [
-"2027-02-06"
-],
-"t": "19:00",
-"ti": "„Kleines Mädchen ganz groß“ (moderne Tanzproduktion, Bühnentanz)",
+"ti": "„Kleines Mädchen ganz groß“",
 "o": "Kristallwerk",
-"k": "Konzerte",
+"k": "Theater & Oper",
 "u": "https://www.oeticket.com/event/kleines-maedchen-ganz-gross-moderne-tanzproduktion-von-marina-zufall-kristallwerk-22354889/",
 "m": [
 "NEU"
 ],
-"art": "Zeitgenössischer Tanz"
+"art": "Zeitgenössischer Tanz",
+"zus": "auch 6.2.",
+"t": "19:00",
+"auch": [
+"2027-02-06"
+]
 },
 {
 "d": "2027-02-05",
@@ -3367,6 +3400,15 @@
 },
 {
 "d": "2027-02-07",
+"ti": "Simone Kopmajer & Reinhardt Winkler „PURE“",
+"o": "Komödie",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-07-160000/?lang=de",
+"art": "Jazz-Duo",
+"zus": "16:00 und 19:30"
+},
+{
+"d": "2027-02-07",
 "t": "19:00",
 "ti": "„Where Are We Now?“ – The World of David Bowie (Benefiz)",
 "o": "Orpheum",
@@ -3383,7 +3425,8 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/impuls-festival-2027-preistraegerinnenkonzert/",
 "k": "Festivals",
-"art": "Klangforum Wien"
+"art": "Neue Musik, Klangforum Wien",
+"zus": "Festival 8.–19.2."
 },
 {
 "d": "2027-02-11",
@@ -3561,16 +3604,6 @@
 },
 {
 "d": "2027-02-20",
-"t": "20:00",
-"ti": "Milonga Recuerda",
-"o": "Friedrichgasse 24",
-"k": "Tanzen",
-"u": "https://www.facebook.com/events/2061081838165010/",
-"art": "Tango-Milonga"
-},
-{
-"d": "2027-02-20",
-"t": "20:00",
 "ti": "MiA. „Euphorie & Alltag“",
 "o": "Orpheum",
 "k": "Konzerte",
@@ -3578,7 +3611,17 @@
 "m": [
 "NEU"
 ],
-"art": "Deutschpop"
+"art": "Deutschpop",
+"t": "20:00"
+},
+{
+"d": "2027-02-20",
+"t": "20:00",
+"ti": "Milonga Recuerda",
+"o": "Friedrichgasse 24",
+"k": "Tanzen",
+"u": "https://www.facebook.com/events/2061081838165010/",
+"art": "Tango-Milonga"
 },
 {
 "d": "2027-02-22",
@@ -3590,7 +3633,19 @@
 ],
 "zus": "auch 23.2.",
 "k": "Konzerte",
-"art": "Orchesterkonzert"
+"art": "Orchesterkonzert, Oboe"
+},
+{
+"d": "2027-02-24",
+"ti": "Das Lumpenpack",
+"o": "Orpheum",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.songkick.com/de/concerts/42800000-das-lumpenpack-at-orpheum",
+"m": [
+"NEU"
+],
+"art": "Musik-Comedy, Pop",
+"t": "20:00"
 },
 {
 "d": "2027-02-24",
@@ -3603,18 +3658,6 @@
 "NEU"
 ],
 "art": "Pop, Arena"
-},
-{
-"d": "2027-02-24",
-"t": "20:00",
-"ti": "Das Lumpenpack",
-"o": "Orpheum",
-"k": "Kabarett & Kleinkunst",
-"u": "https://www.songkick.com/de/concerts/42800000-das-lumpenpack-at-orpheum",
-"m": [
-"NEU"
-],
-"art": "Musik-Comedy, Pop"
 },
 {
 "d": "2027-02-24",
@@ -3641,15 +3684,23 @@
 },
 {
 "d": "2027-02-25",
-"t": "19:00",
-"ti": "Electric Callboy „Tanzneid World Tour“",
+"ti": "Graz Guitar Festival",
+"o": "Orpheum Extra",
+"k": "Konzerte",
+"u": "https://www.oeticket.com/event/graz-guitar-festival-orpheum-extra-22464059/",
+"art": "u. a. Jon Gomm & Simon Wahl"
+},
+{
+"d": "2027-02-25",
+"ti": "Electric Callboy „Tanzneid“",
 "o": "Stadthalle Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/electric-callboy-tanzneid-world-tour-stadthalle-graz-21947925/",
 "m": [
 "NEU"
 ],
-"art": "Metal-Party, Arena"
+"art": "Metal-Party, Arena",
+"t": "19:00"
 },
 {
 "d": "2027-02-25",
@@ -3722,6 +3773,18 @@
 },
 {
 "d": "2027-02-26",
+"ti": "Die Nervensäge",
+"o": "Komödie",
+"k": "Theater & Oper",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-26-193000-2/?lang=de",
+"m": [
+"PREMIERE"
+],
+"art": "Komödie",
+"zus": "bis Mai"
+},
+{
+"d": "2027-02-26",
 "t": "19:30",
 "ti": "Gernot Kulis „Ich kann nicht anders“",
 "o": "Messe Graz",
@@ -3764,6 +3827,18 @@
 },
 {
 "d": "2027-02-27",
+"ti": "Norbert Schneider & Band „Werkschau“",
+"o": "Orpheum",
+"k": "Konzerte",
+"u": "https://www.oeticket.com/event/norbert-schneider-band-werkschau-orpheum-graz-21497584/",
+"m": [
+"NEU"
+],
+"art": "Blues & Rock, Werkschau",
+"t": "20:00"
+},
+{
+"d": "2027-02-27",
 "t": "19:00",
 "ti": "The Best of Me – Die Zaubershow",
 "o": "Stadthalle Graz",
@@ -3787,18 +3862,6 @@
 "art": "Kärntner Kabarett"
 },
 {
-"d": "2027-02-27",
-"t": "20:00",
-"ti": "Norbert Schneider & Band „Werkschau“",
-"o": "Orpheum",
-"k": "Konzerte",
-"u": "https://www.oeticket.com/event/norbert-schneider-band-werkschau-orpheum-graz-21497584/",
-"m": [
-"NEU"
-],
-"art": "Blues & Rock, Werkschau"
-},
-{
 "d": "2027-02-28",
 "ti": "Die Udo Jürgens Story",
 "o": "Stefaniensaal",
@@ -3808,6 +3871,18 @@
 "NEU"
 ],
 "art": "Udo-Jürgens-Hommage"
+},
+{
+"d": "2027-02-28",
+"ti": "Scheitz & Schreiweis „Der Lack ist ab!“",
+"o": "Orpheum",
+"k": "Kabarett & Kleinkunst",
+"u": "https://www.oeticket.com/event/verena-scheitz-tom-schreiweis-der-lack-ist-ab-orpheum-graz-19147865/",
+"m": [
+"NEU"
+],
+"art": "Kabarett-Duo",
+"t": "20:00"
 },
 {
 "d": "2027-02-28",
@@ -3822,16 +3897,13 @@
 "art": "Tanz & Akrobatik"
 },
 {
-"d": "2027-02-28",
-"t": "20:00",
-"ti": "Verena Scheitz & Tom Schreiweis „Der Lack ist ab!“",
-"o": "Orpheum",
-"k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/verena-scheitz-tom-schreiweis-der-lack-ist-ab-orpheum-graz-19147865/",
-"m": [
-"NEU"
-],
-"art": "Kabarett-Duo"
+"d": "2027-03-01",
+"ti": "Ute Lemper „Paris, Paris“",
+"o": "Komödie",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-01-193000/?lang=de",
+"art": "Chansons",
+"zus": "2.3. „Rendezvous mit Marlene“"
 },
 {
 "d": "2027-03-01",
@@ -3894,6 +3966,15 @@
 "k": "Kabarett & Kleinkunst",
 "u": "https://diebruecke.social/events",
 "art": "Kabarett"
+},
+{
+"d": "2027-03-04",
+"ti": "Elevate Festival 2027",
+"o": "mehrere Orte",
+"k": "Konzerte",
+"u": "https://www.oeticket.com/event/elevate-festival-mehrere-locations-in-graz-22366257/",
+"art": "Musik & Diskurs",
+"zus": "4.–7.3."
 },
 {
 "d": "2027-03-04",
@@ -4026,7 +4107,8 @@
 "o": "Schauspielhaus",
 "k": "Festivals",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
-"art": "Digitales Theaterfestival"
+"art": "Digitales Theaterfestival",
+"zus": "bis 13.3."
 },
 {
 "d": "2027-03-10",
@@ -4049,6 +4131,14 @@
 "NEU"
 ],
 "art": "Konzert"
+},
+{
+"d": "2027-03-10",
+"ti": "Rubey, Grissemann & Stachel „KUNST“",
+"o": "Komödie",
+"k": "Lesungen & Vorträge",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-10-193000/?lang=de",
+"art": "Yasmina Reza, Lesung"
 },
 {
 "d": "2027-03-11",
@@ -4116,6 +4206,15 @@
 },
 {
 "d": "2027-03-12",
+"ti": "Anderswo Festival 2027",
+"o": "Orpheum",
+"k": "Festivals",
+"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"art": "Festival",
+"zus": "12.–14.3."
+},
+{
+"d": "2027-03-12",
 "t": "19:30",
 "ti": "„Die Tür nebenan“ (Roger-Lacan)",
 "o": "Das LeBe",
@@ -4137,15 +4236,15 @@
 },
 {
 "d": "2027-03-13",
-"t": "19:00",
-"ti": "„Chocolat“ (Lesung mit Musik)",
+"ti": "„Chocolat“",
 "o": "Helmut List Halle",
 "k": "Lesungen & Vorträge",
 "u": "https://www.helmut-list-halle.com/event/chocolat/",
 "m": [
 "NEU"
 ],
-"art": "Lesung mit Musik"
+"art": "Lesung mit Musik",
+"t": "19:00"
 },
 {
 "d": "2027-03-13",
@@ -4173,9 +4272,9 @@
 "d": "2027-03-18",
 "ti": "Alfred Dorfer „GLEICH“",
 "o": "Orpheum",
-"u": "https://www.oeticket.com/event/alfred-dorfer-gleich-orpheum-graz-22406250/",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-18-193000-3/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett-Solo"
 },
 {
 "d": "2027-03-18",
@@ -4212,6 +4311,14 @@
 "art": "Knabenchor"
 },
 {
+"d": "2027-03-18",
+"ti": "Stermann & Grissemann „Das Ei ist hart!“",
+"o": "Komödie",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-18-193000/?lang=de",
+"art": "Loriots beste Szenen"
+},
+{
 "d": "2027-03-19",
 "ti": "PSALM 2027",
 "o": "Graz",
@@ -4240,7 +4347,8 @@
 "o": "Helmut List Halle",
 "u": "https://www.oeticket.com/event/science-busters-weltuntergang-fuer-fortgeschrittene-die-wissenschaft-vom-ende-helmut-list-halle-22217368/",
 "k": "Kabarett & Kleinkunst",
-"art": "Wissenschaftskabarett"
+"art": "Wissenschaftskabarett",
+"zus": "19.3. Greith-Haus"
 },
 {
 "d": "2027-03-20",
@@ -4278,7 +4386,6 @@
 },
 {
 "d": "2027-03-24",
-"t": "20:00",
 "ti": "The Australian Pink Floyd Show",
 "o": "Stadthalle Graz",
 "k": "Konzerte",
@@ -4286,7 +4393,8 @@
 "m": [
 "NEU"
 ],
-"art": "Pink-Floyd-Tribute"
+"art": "Pink-Floyd-Tribute",
+"t": "20:00"
 },
 {
 "d": "2027-03-25",
@@ -4377,7 +4485,7 @@
 "d": "2027-04-03",
 "ti": "Monster's Paradise",
 "o": "Oper",
-"u": "https://oper-graz.buehnen-graz.com/",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-03-193000/?lang=de",
 "m": [
 "PREMIERE"
 ],
@@ -4485,6 +4593,23 @@
 "art": "Wienerlied-Pop"
 },
 {
+"d": "2027-04-06",
+"ti": "Der Herr Karl",
+"o": "Schauspielhaus",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-06-193000/?lang=de",
+"art": "Qualtinger-Klassiker",
+"zus": "auch 7.4."
+},
+{
+"d": "2027-04-06",
+"ti": "Der Nino aus Wien",
+"o": "Komödie",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-06-193000-3/?lang=de",
+"art": "Liedermacher"
+},
+{
 "d": "2027-04-07",
 "ti": "Diagonale 2027",
 "o": "Graz",
@@ -4512,15 +4637,15 @@
 },
 {
 "d": "2027-04-07",
-"t": "20:00",
 "ti": "Dubioza Kolektiv",
 "o": "Orpheum",
 "k": "Konzerte",
-"u": "https://www.oeticket.com/city/graz-604/venue/orpheum-graz-graz-20539/",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-07-200000/?lang=de",
 "m": [
 "NEU"
 ],
-"art": "Balkan-Ska-Punk"
+"art": "Balkan-Ska-Punk",
+"t": "20:00"
 },
 {
 "d": "2027-04-08",
@@ -4546,6 +4671,17 @@
 },
 {
 "d": "2027-04-08",
+"ti": "F. Zawrel – Gastspiel",
+"o": "Schauspielhaus",
+"k": "Theater & Oper",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-08-193000-3/?lang=de",
+"m": [
+"AUSVERKAUFT"
+],
+"art": "Theater"
+},
+{
+"d": "2027-04-08",
 "t": "19:00",
 "ti": "Prof. Volker Busch „Zuversicht“ (Vortrag)",
 "o": "Congress Graz",
@@ -4564,9 +4700,9 @@
 "auch": [
 "2027-04-11"
 ],
-"zus": "bis 11.4.",
+"zus": "bis 11.4.; 8.4. Innsbruck",
 "k": "Kabarett & Kleinkunst",
-"art": "Stand-up (Englisch)"
+"art": "Lieblings-Comedian (Englisch)"
 },
 {
 "d": "2027-04-09",
@@ -4612,6 +4748,15 @@
 },
 {
 "d": "2027-04-10",
+"ti": "Gansch & Breinschmid „KLUB ROYAL“",
+"o": "Dom im Berg",
+"k": "Kabarett & Kleinkunst",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-10-200000-2/?lang=de",
+"art": "Musikkabarett, Jazz",
+"zus": "11.4. Gansch Syndicate Greith-Haus"
+},
+{
+"d": "2027-04-10",
 "t": "20:00",
 "ti": "Gansch & Breinschmid „Mit Hirn, Harn und Melone“",
 "o": "Dom im Berg",
@@ -4654,6 +4799,23 @@
 "art": "Liederabend, Mezzo"
 },
 {
+"d": "2027-04-13",
+"ti": "Klenk & Scheuba „SAG DU, FLORIAN…“",
+"o": "Komödie",
+"k": "Kabarett & Kleinkunst",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-13-193000/?lang=de",
+"art": "Kabarett"
+},
+{
+"d": "2027-04-14",
+"ti": "Leibnitz Bluestage Vol. 16",
+"o": "Leibnitz",
+"k": "Festivals",
+"u": "https://leibnitzkult.at/events",
+"art": "Bluesfestival",
+"zus": "14.–17.4."
+},
+{
 "d": "2027-04-14",
 "t": "20:00",
 "ti": "The World of Hans Zimmer",
@@ -4687,6 +4849,15 @@
 "NEU"
 ],
 "art": "Schlager-Persiflage"
+},
+{
+"d": "2027-04-15",
+"ti": "Geometry of Chance",
+"o": "Kristallwerk",
+"k": "Theater & Oper",
+"u": "https://www.sonjastojanovic.com/",
+"art": "Tanzperformance",
+"zus": "auch 16./17.4."
 },
 {
 "d": "2027-04-15",
@@ -4757,24 +4928,32 @@
 },
 {
 "d": "2027-04-17",
-"t": "20:00",
-"ti": "Milonga Recuerda",
-"o": "Friedrichgasse 24",
-"k": "Tanzen",
-"u": "https://www.facebook.com/events/2061081838165010/",
-"art": "Tango-Milonga"
-},
-{
-"d": "2027-04-17",
-"t": "20:00",
-"ti": "„Schlamassel“ – Adele Neuhauser & Christian Dolezal (Theater)",
+"ti": "„Schlamassel“ – Neuhauser & Dolezal",
 "o": "Helmut List Halle",
 "k": "Theater & Oper",
 "u": "https://www.oeticket.com/event/schlamassel-adele-neuhauser-und-christian-dolezal-helmut-list-halle-21938545/",
 "m": [
 "NEU"
 ],
-"art": "Theater-Duo"
+"art": "Theater-Duo",
+"t": "20:00"
+},
+{
+"d": "2027-04-17",
+"ti": "Tim Fischer „CHANSONS“",
+"o": "Komödie",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-17-193000/?lang=de",
+"art": "Chanson"
+},
+{
+"d": "2027-04-17",
+"t": "20:00",
+"ti": "Milonga Recuerda",
+"o": "Friedrichgasse 24",
+"k": "Tanzen",
+"u": "https://www.facebook.com/events/2061081838165010/",
+"art": "Tango-Milonga"
 },
 {
 "d": "2027-04-19",
@@ -4841,6 +5020,14 @@
 "art": "Sinfoniekonzert"
 },
 {
+"d": "2027-04-22",
+"ti": "Sonderkonzert »Götterfunken!«",
+"o": "Oper",
+"k": "Konzerte",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-22-193000-2/?lang=de",
+"art": "Beethoven 9"
+},
+{
 "d": "2027-04-23",
 "ti": "Ansa Sauermann",
 "o": "PPC",
@@ -4876,6 +5063,15 @@
 "NEU"
 ],
 "art": "Jugendorchester, Festkonzert"
+},
+{
+"d": "2027-04-27",
+"ti": "Jazzwerkstatt Graz Vol. 21",
+"o": "Orpheum Extra",
+"k": "Festivals",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-27-200000/?lang=de",
+"art": "Jazz-Festival",
+"zus": "27.–30.4."
 },
 {
 "d": "2027-04-28",
@@ -4931,7 +5127,6 @@
 },
 {
 "d": "2027-04-30",
-"t": "19:00",
 "ti": "Sabaton „The Legendary Tour“",
 "o": "Stadthalle Graz",
 "k": "Konzerte",
@@ -4939,7 +5134,8 @@
 "m": [
 "NEU"
 ],
-"art": "Power-Metal, Arena"
+"art": "Power-Metal, Arena",
+"t": "19:00"
 },
 {
 "d": "2027-04-30",
@@ -4996,7 +5192,8 @@
 "m": [
 "NEU"
 ],
-"art": "Chor- & Vokalfestival"
+"art": "Chor- & Vokalfestival",
+"zus": "5.–8.5."
 },
 {
 "d": "2027-05-05",
@@ -5022,6 +5219,15 @@
 "art": "Konzert"
 },
 {
+"d": "2027-05-06",
+"ti": "Lendwirbel 2027",
+"o": "Lend",
+"k": "Konzerte",
+"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"art": "Stadtteilfest",
+"zus": "6.–9.5."
+},
+{
 "d": "2027-05-08",
 "ti": "Voyager Golden Records",
 "o": "Schauspielhaus",
@@ -5031,6 +5237,14 @@
 ],
 "k": "Theater & Oper",
 "art": "Brauer-Kvam & Ensemble"
+},
+{
+"d": "2027-05-08",
+"ti": "Gisbert zu Knyphausen",
+"o": "PPC",
+"k": "Konzerte",
+"u": "https://www.oeticket.com/event/gisbert-zu-knyphausen-ppc-22434432/",
+"art": "Liedermacher"
 },
 {
 "d": "2027-05-08",
@@ -5136,6 +5350,15 @@
 "art": "Lieder, Chanson"
 },
 {
+"d": "2027-05-14",
+"ti": "Jazzdays Weiz: Dee Dee Bridgewater Quartet",
+"o": "Kunsthaus Weiz",
+"k": "Konzerte",
+"u": "https://www.regioactive.de/location/weiz/kunsthaus-QjWpcK0mts",
+"art": "Jazz-Legende",
+"zus": "Jazzdays 8.–22.5."
+},
+{
 "d": "2027-05-15",
 "ti": "Savanah (+ Acid Row)",
 "o": "Dom im Berg",
@@ -5148,7 +5371,6 @@
 },
 {
 "d": "2027-05-18",
-"t": "19:30",
 "ti": "Josh. „Vertikal Tour“",
 "o": "Stadthalle Graz",
 "k": "Konzerte",
@@ -5156,7 +5378,8 @@
 "m": [
 "NEU"
 ],
-"art": "Austropop"
+"art": "Austropop",
+"t": "19:30"
 },
 {
 "d": "2027-05-19",
@@ -5212,7 +5435,7 @@
 "d": "2027-05-22",
 "ti": "Elektra",
 "o": "Oper",
-"u": "https://oper-graz.buehnen-graz.com/",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-22-193000/?lang=de",
 "m": [
 "PREMIERE"
 ],
@@ -5231,6 +5454,15 @@
 "art": "Britischer Hip-Hop"
 },
 {
+"d": "2027-05-22",
+"ti": "Hochmair & Sonare „Taugenichts“",
+"o": "Komödie",
+"k": "Lesungen & Vorträge",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-22-160000-2/?lang=de",
+"art": "Lesung mit Musik",
+"zus": "16:00 und 19:30"
+},
+{
 "d": "2027-05-25",
 "ti": "Ida Nielsen & The Funkbots",
 "o": "Dom im Berg",
@@ -5242,6 +5474,23 @@
 "art": "Funk-Bass"
 },
 {
+"d": "2027-05-25",
+"ti": "Klaus Eckel „Es war mir eine Vorfreude“",
+"o": "Orpheum",
+"k": "Kabarett & Kleinkunst",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-25-193000/?lang=de",
+"art": "Kabarett",
+"zus": "auch 26.5."
+},
+{
+"d": "2027-05-26",
+"ti": "Maria Bill „Bill singt Piaf & Brel“",
+"o": "forumKLOSTER Gleisdorf",
+"k": "Konzerte",
+"u": "https://forumkloster.at/veranstaltung/471952/Konzert%3A+Maria+Bill+Bill+singt+Piaf++Brel",
+"art": "Chanson"
+},
+{
 "d": "2027-05-27",
 "ti": "Herr Schröder",
 "o": "Helmut List Halle",
@@ -5251,15 +5500,15 @@
 },
 {
 "d": "2027-05-27",
-"t": "19:30",
-"ti": "DanzerMania – 80 Jahre Georg Danzer (Open Air)",
+"ti": "DanzerMania – 80 Jahre Georg Danzer",
 "o": "Kasemattenbühne",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/danzermania-80-jahre-georg-danzer-kasemattenbuehne-22209866/",
 "m": [
 "NEU"
 ],
-"art": "Danzer-Hommage, Open Air"
+"art": "Danzer-Hommage, Open Air",
+"t": "19:30"
 },
 {
 "d": "2027-05-27",
@@ -5275,15 +5524,16 @@
 },
 {
 "d": "2027-05-28",
-"t": "20:00",
 "ti": "Bibiza",
 "o": "Kasemattenbühne",
 "k": "Konzerte",
-"u": "https://www.songkick.com/de/concerts/43229227-bibiza-at-kasemattenbuhne",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-28-200000/?lang=de",
 "m": [
+"AUSVERKAUFT",
 "NEU"
 ],
-"art": "Wiener Pop"
+"art": "Wiener Pop",
+"t": "20:00"
 },
 {
 "d": "2027-05-29",
@@ -5309,7 +5559,8 @@
 "m": [
 "NEU"
 ],
-"art": "Orchesterkonzert"
+"art": "Orchesterkonzert",
+"zus": "auch 1.6."
 },
 {
 "d": "2027-06-03",
