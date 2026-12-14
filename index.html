@@ -112,7 +112,7 @@ footer p{margin:0 0 6px}
 
 <script>
 (function(){
-const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Philosophie','Festivals','Tanzen','Feste & Partys','Ausstellungen'];
+const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Philosophie','Festivals','Tanzen','Feste & Partys','Ausstellungen','Ballett','Musical & Operette','Volksmusik & Schlager','Kinder','Film','Partys','Bälle','Kurse & Workshops','Sport'];
 const ZEITRAUM=[['heute','Heute'],['morgen','Morgen'],['wochenende','Wochenende'],['7','7 Tage'],['28','4 Wochen'],['alle','Alles']];
 const REGION=[['alle','Überall'],['graz','Graz'],['umland','Umland']];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
@@ -230,6 +230,7 @@ document.getElementById('liste').addEventListener('click',ev=>{const b=ev.target
 fetch('termine.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
   daten=j.termine||[];
   const s=ausIso(j.stand);document.getElementById('stand').textContent='Stand: '+lang(j.stand).replace(/^(Heute|Morgen), /,'')+' '+s.getFullYear()+' · '+daten.length+' Einträge · Zusammengestellt von Chrisi mit Claude.';
+  const da=new Set(daten.map(e=>e.k)); document.querySelectorAll('#sparten .chip').forEach(c=>{const w=SPARTEN.find(x=>c.id==='sparten-'+x.replace(/\W/g,'')); if(w&&!da.has(w)) c.hidden=true});
   zeichnen();
 }).catch(()=>{document.getElementById('zahl').textContent='Die Termine konnten nicht geladen werden. Bitte die Seite neu laden.'});
 })();
