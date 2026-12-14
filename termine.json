@@ -7,9 +7,15 @@
 "o": "Graz Museum Sackstraße",
 "u": "https://www.grazmuseum.at/ausstellung/demokratie-heast/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2027-02-14"
+"bis": "2027-02-14",
+"t": "10:00",
+"auch": [
+"2026-12-14"
+],
+"m": [],
+"um": false
 },
 {
 "d": "2026-03-25",
@@ -38,9 +44,15 @@
 "o": "Graz Museum Sackstraße",
 "u": "https://www.grazmuseum.at/ausstellung/morgen-war-alles-besser-im-graz-der-70er/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2027-04-18"
+"bis": "2027-04-18",
+"t": "10:00",
+"auch": [
+"2026-12-14"
+],
+"m": [],
+"um": false
 },
 {
 "d": "2026-09-24",
@@ -152,9 +164,14 @@
 "o": "Forum Stadtpark",
 "u": "https://forumstadtpark.at/de/programm",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2027-01-23"
+"bis": "2027-01-23",
+"auch": [
+"2026-12-14"
+],
+"m": [],
+"um": false
 },
 {
 "d": "2026-11-20",
@@ -207,9 +224,13 @@
 "m": [
 "NEU"
 ],
-"art": "Ausstellung",
-"o": "Flughafen Graz",
-"lauf": true
+"art": "Ausstellungen",
+"o": "Flughafen Graz Thalerhof",
+"lauf": true,
+"auch": [
+"2026-12-14"
+],
+"um": false
 },
 {
 "d": "2026-12-08",
@@ -223,7 +244,11 @@
 "bis": "2026-12-16",
 "k": "Ausstellungen",
 "lauf": true,
-"art": "Ausstellung"
+"art": "Ausstellungen",
+"auch": [
+"2026-12-14"
+],
+"um": false
 },
 {
 "d": "2026-12-08",
@@ -253,7 +278,13 @@
 "u": "https://www.camera-austria.at/",
 "k": "Ausstellungen",
 "art": "Ausstellung (Fotografie)",
-"lauf": true
+"lauf": true,
+"auch": [
+"2026-12-14"
+],
+"bis": "2026-12-14",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-11",
@@ -268,15 +299,19 @@
 {
 "d": "2026-12-13",
 "ti": "Anja Korherr „DAYDRIFTERS“",
-"o": "Galerie Schnitzler & Lindsberger",
+"o": "Galerie Schnitzler und Lindsberger",
 "u": "https://www.sl-galerie.at/preview-anja-korherr/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "m": [
 "NEU"
 ],
 "lauf": true,
-"bis": "2027-03-25"
+"bis": "2027-03-25",
+"auch": [
+"2026-12-14"
+],
+"um": false
 },
 {
 "d": "2026-12-13",
@@ -284,12 +319,16 @@
 "o": "kunstGarten",
 "u": "https://www.kunstgarten.at/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "m": [
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-31"
+"bis": "2026-12-31",
+"auch": [
+"2026-12-14"
+],
+"um": false
 },
 {
 "d": "2026-12-13",
@@ -297,22 +336,32 @@
 "o": "Graz",
 "u": "https://www.instagram.com/p/DfjmPkQuowS/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "m": [
 "NEU"
 ],
 "lauf": true,
-"bis": "2027-02-28"
+"bis": "2027-02-28",
+"auch": [
+"2026-12-14"
+],
+"um": false
 },
 {
 "d": "2026-12-13",
 "ti": "„Maskarade“ (AAI)",
-"o": "Quartier Leech",
+"o": "Quartier Leech (Katholische Hochschulgemeinde Graz)",
 "u": "https://www.aai-graz.at/einrichtung/215/kalender/calendar/2576016.html",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2026-12-17"
+"bis": "2026-12-17",
+"t": "09:00",
+"auch": [
+"2026-12-14"
+],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-14",
@@ -379,20 +428,24 @@
 "NEU"
 ],
 "k": "Lesungen & Vorträge",
-"art": "Lesung & Gespräch",
-"zus": "Premiere"
+"art": "Lesung/Vortrag/Diskussion",
+"zus": "Premiere",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-14",
 "t": "19:00",
 "ti": "Hell wie Speck | Doppelter Gast",
-"o": "Mariahilferplatz 3, Graz",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
 "u": "https://www.kultum.at/einrichtung/137/kalender/calendar/2591767.html",
 "k": "Konzerte",
-"art": "Lyrik-Lesung, Gespräch",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-14",
@@ -411,20 +464,25 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/wild-christmas-das-weihnachtskonzert-des-fachbereichs-f%C3%BCr-popularmusik-am-jjf-konservatorium_2026-12-14/",
 "k": "Konzerte",
-"art": "Pop-Weihnachtskonzert (JJF)"
+"art": "Pop-Weihnachtskonzert (JJF)",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-14",
 "t": "19:30",
 "ti": "Estonian National SO, Elts, Müller-Schott",
-"o": "Stefaniensaal",
+"o": "Congress Graz, Stefaniensaal",
 "u": "https://www.oeticket.com/event/musikverein-graz-estonian-national-symphony-orchestra-elts-congress-graz-22208341/",
 "auch": [
 "2026-12-15"
 ],
 "k": "Konzerte",
 "art": "Dvořák „Neue Welt“, Elgar",
-"zus": "auch 15.12."
+"zus": "auch 15.12.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-14",
@@ -439,7 +497,8 @@
 "2026-12-21"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett"
+"art": "Kabarett/Kleinkunst",
+"um": false
 },
 {
 "d": "2026-12-14",
@@ -447,14 +506,18 @@
 "o": "< rotor >",
 "u": "https://rotor.mur.at/frameset_aktuell-ger.html",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2027-01-09"
+"bis": "2027-01-09",
+"t": "10:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-14",
 "ti": "Narges Babaei „What Remains“",
-"o": "Rathaus Fotogalerie",
+"o": "Rathaus - Fotogalerie",
 "u": "https://www.kulturvermittlung.org/",
 "k": "Ausstellungen",
 "art": "Malerei, Menschenrechte",
@@ -462,26 +525,36 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2027-01-01"
+"bis": "2027-01-01",
+"t": "08:00",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-14",
 "ti": "„Harmony in Humanity“ (Lions-Friedensplakat, Schüler:innen)",
-"o": "Galerie Zwischenbilder",
+"o": "Galerie Zwischenbilder im Sozialamt der Stadt Graz",
 "u": "https://www.culture-unlimited.com/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
+"art": "Ausstellungen",
 "lauf": true,
-"bis": "2027-01-29"
+"bis": "2027-01-29",
+"t": "08:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-15",
 "ti": "Nord Enough Books – English Book Club",
-"o": "Stadtbibliothek Nord",
+"o": "Stadtbibliothek Graz Nord",
 "k": "Lesungen & Vorträge",
 "u": "https://www.stadtbibliothek.graz.at/",
-"art": "Lesekreis (Englisch)",
-"t": "18:00"
+"art": "Lesung/Vortrag/Diskussion",
+"t": "18:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -517,11 +590,13 @@
 "o": "Forum Stadtpark",
 "u": "https://forumstadtpark.at/de/programm/perspektive-129",
 "k": "Lesungen & Vorträge",
-"art": "Literaturzeitschrift",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
-"t": "19:00"
+"t": "19:00",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -540,7 +615,11 @@
 "o": "am_glacis",
 "u": "https://kultur.graz.at/kalender/event/1795593246",
 "k": "Ausstellungen",
-"art": "Vernissage, sechs Künstler:innen"
+"art": "Vernissage, sechs Künstler:innen",
+"auch": [],
+"bis": "2026-12-15",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -550,8 +629,11 @@
 "u": "https://rhizom.mur.at/",
 "bis": "2026-12-19",
 "k": "Ausstellungen",
-"art": "Ausstellung",
-"zus": "bis 19.12."
+"art": "Ausstellungen",
+"zus": "bis 19.12.",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -601,7 +683,7 @@
 {
 "d": "2026-12-15",
 "ti": "Kri",
-"o": "TaO!",
+"o": "Theater am Ortweinplatz - TaO",
 "k": "Theater & Oper",
 "u": "https://tao-graz.at/veranstaltungen/kri/",
 "art": "Jugendstück, Dramapreis",
@@ -609,7 +691,9 @@
 "m": [
 "NEU"
 ],
-"zus": "einzige Abendvorstellung im Dez."
+"zus": "einzige Abendvorstellung im Dez.",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -621,7 +705,9 @@
 "art": "Swing-Weihnacht",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -639,19 +725,22 @@
 ],
 "zus": "auch 18./28.12., 7./9.1.",
 "k": "Theater & Oper",
-"art": "Goethe, neu erzählt"
+"art": "Goethe, neu erzählt",
+"um": false
 },
 {
 "d": "2026-12-15",
 "t": "20:00",
 "ti": "Bryan Adams",
-"o": "Stadthalle",
+"o": "Stadthalle Graz",
 "u": "https://www.oeticket.com/event/bryan-adams-roll-with-the-punches-tour-stadthalle-graz-21332354/",
 "m": [
 "KARTEN SICHERN"
 ],
 "k": "Konzerte",
-"art": "Rock-Tournee"
+"art": "Rock-Tournee",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -660,7 +749,10 @@
 "o": "Theatercafé",
 "u": "https://hinwider.com/Veranstaltung/didi-sommer-5/?instance_id=3195",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -683,14 +775,16 @@
 "d": "2026-12-15",
 "t": "20:00",
 "ti": "Jazz Passengers – Christmas Special",
-"o": "tube's",
-"u": "https://www.tubes-music.at/de/events/eljp122026",
+"o": "tube's - live music cafe",
+"u": "https://www.grazjazz.at/event/jazz-passengers-christmas-special/",
 "m": [
 "AUSVERKAUFT"
 ],
 "k": "Konzerte",
 "art": "US-Jazz",
-"zus": "Warteliste"
+"zus": "Warteliste",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-15",
@@ -741,14 +835,15 @@
 "zus": "Eintritt frei"
 },
 {
-"d": "2026-12-16",
+"d": "2026-12-14",
 "t": "17:00",
 "ti": "Kuratorenführung „Der Garten“",
 "o": "Steiermärkische Landesbibliothek",
 "u": "https://www.landesbibliothek.steiermark.at/cms/ziel/68702487/DE/",
 "k": "Ausstellungen",
-"art": "Führung",
+"art": "Ausstellungen",
 "auch": [
+"2026-12-16",
 "2027-01-13",
 "2027-02-24",
 "2027-03-24",
@@ -756,7 +851,9 @@
 ],
 "m": [
 "NEU"
-]
+],
+"bis": "2026-12-14",
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -773,32 +870,40 @@
 ],
 "zus": "jeden Mittwoch 17:00 (16./23./30.12., 6./13./20./27.1.) → Regelmäßig",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"um": false
 },
 {
 "d": "2026-12-16",
 "t": "18:00",
 "ti": "A Jazz Christmas – KUG Jazz Collective",
-"o": "MUMUTH, György-Ligeti-Saal",
+"o": "MUMUTH - Haus für Musik und Musiktheater der Kunstuni Graz",
 "u": "https://www.grazjazz.at/event/a-jazz-christmas-with-the-kug-jazz-collective/",
 "m": [
 "KARTEN KNAPP",
 "NEU"
 ],
 "k": "Konzerte",
-"art": "Jazz-Weihnacht"
+"art": "Jazz-Weihnacht",
+"auch": [],
+"um": false
 },
 {
-"d": "2026-12-16",
+"d": "2026-12-14",
 "t": "18:00",
 "ti": "Finissage „Vergessene Erinnerungen“ und „Kulturgüterschutz“",
-"o": "Herdergasse 3, Graz",
+"o": "Steirisches Volksbildungswerk",
 "u": "https://www.facebook.com/events/search/",
 "k": "Ausstellungen",
 "art": "Ausstellung/Finissage",
 "m": [
 "NEU"
-]
+],
+"auch": [
+"2026-12-16"
+],
+"bis": "2026-12-14",
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -818,13 +923,15 @@
 "d": "2026-12-16",
 "t": "18:30",
 "ti": "BILLIG – Albumrelease & Forró-Tanz",
-"o": "Schaumbad",
+"o": "Schaumbad – Freies Atelierhaus Graz",
 "u": "https://kultur.graz.at/kalender/event/1795592837",
 "m": [
 "NEU"
 ],
 "k": "Tanzen",
-"art": "Forró zum Mittanzen"
+"art": "Forró zum Mittanzen",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -836,7 +943,9 @@
 "NEU"
 ],
 "art": "Klassik (Clara Schumann, Robert Stolz, T",
-"t": "18:30"
+"t": "18:30",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -857,10 +966,12 @@
 "o": "Lendhafen",
 "u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
 "k": "Lesungen & Vorträge",
-"art": "Vortrag & Diskussion",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -898,7 +1009,9 @@
 ],
 "k": "Theater & Oper",
 "art": "Jelinek, Österr. Erstaufführung",
-"zus": "auch 19.12., 8.1."
+"zus": "auch 19.12., 8.1.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -907,7 +1020,10 @@
 "o": "Steiermarkhof",
 "u": "https://www.steiermarkhof.at/kurse/veranstaltung/0081234/gospel-night-2026",
 "k": "Konzerte",
-"art": "Gospel, Fux-Konservatorium"
+"art": "Gospel, Fux-Konservatorium",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -923,7 +1039,7 @@
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "La Bohème",
-"o": "Oper",
+"o": "Opernhaus",
 "u": "https://oper-graz.buehnen-graz.com/produktion/la-boheme-2026-05-07t041238/",
 "auch": [
 "2026-12-20",
@@ -931,16 +1047,21 @@
 ],
 "k": "Theater & Oper",
 "art": "Puccini, Neuproduktion",
-"zus": "auch 20./27.12., 8.1."
+"zus": "auch 20./27.12., 8.1.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "Robert Betz",
-"o": "Congress",
+"o": "Congress Graz",
 "u": "https://robert-betz.com/events/detail/mach-dein-leben-zu-einer-erfolgsgeschichte/253/?mkt=V",
 "k": "Lesungen & Vorträge",
-"art": "Vortrag, Lebenshilfe"
+"art": "Lesung/Vortrag/Diskussion",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -981,8 +1102,10 @@
 "2026-12-17"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
-"zus": "auch 17.12."
+"art": "Kabarett/Kleinkunst",
+"zus": "auch 17.12.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -991,7 +1114,10 @@
 "o": "Stockwerk Jazz, Jakominiplatz 18",
 "u": "https://www.grazjazz.at/event/max-nagl-quintett/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -1012,19 +1138,24 @@
 "o": "Café Wolf, Annenstraße 18",
 "u": "https://www.facebook.com/events/1602616718067336/",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-16",
 "ti": "X-Mas Jazz Affair – Laura Bilgeri & Friends",
-"o": "tube's",
+"o": "tube's - live music cafe",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events/bilgeri-1",
+"u": "https://www.grazjazz.at/event/x-mas-jazz-affair-laura-bilgeri-friends/",
 "m": [
 "AUSVERKAUFT"
 ],
 "art": "Jazz-Weihnacht",
-"t": "20:00"
+"t": "20:00",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-16",
@@ -1053,7 +1184,10 @@
 "o": "Lonely Heart Club, STÜH",
 "u": "https://xn--sth-ioa.at/veranstaltungen/lonly-heart-club-beruehrung-mit-stille/",
 "k": "Lesungen & Vorträge",
-"art": "Gesprächsabend"
+"art": "Gesprächsabend",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1112,7 +1246,10 @@
 "o": "Café Global (AAI)",
 "u": "https://www.aai-graz.at/einrichtung/215/aktivitaeten/aktuelles/artikelaktuelles/article/71605.html",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1133,7 +1270,10 @@
 "o": "Schauspielhaus",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/die-nashoerner/",
 "k": "Theater & Oper",
-"art": "Ionesco-Klassiker"
+"art": "Ionesco-Klassiker",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1180,7 +1320,9 @@
 "art": "Konzert",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1199,7 +1341,10 @@
 "o": "Die Brücke",
 "u": "https://diebruecke.social/events/eddie-luis-benefiz-fuer-die-bruecke-2026",
 "k": "Konzerte",
-"art": "LiedGUT Special"
+"art": "LiedGUT Special",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1237,16 +1382,21 @@
 ],
 "k": "Konzerte",
 "art": "Wienerlied & Jazz",
-"zus": "ABGESAGT (bestätigt 12.12.)"
+"zus": "ABGESAGT (bestätigt 12.12.)",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-17",
 "t": "20:00",
 "ti": "Michael Tsokos „Phänomen Forensik“",
-"o": "Stadthalle",
+"o": "Stadthalle Graz",
 "u": "https://www.oeticket.com/event/michael-tsokos-phaenomen-forensik-faszination-rechtsmedizin-2-0-stadthalle-graz-20684440/",
 "k": "Konzerte",
-"art": "Rechtsmedizin-Show"
+"art": "Lesung/Vortrag/Diskussion",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1261,7 +1411,7 @@
 "d": "2026-12-17",
 "t": "20:00",
 "ti": "Sipiagin – Alex & Nikita",
-"o": "tube's",
+"o": "tube's - live music cafe",
 "u": "https://www.tubes-music.at/de/events/sipiagin20261217",
 "auch": [
 "2026-12-18",
@@ -1269,7 +1419,9 @@
 ],
 "k": "Konzerte",
 "art": "Trompete & Sax, NYC",
-"zus": "auch 18./19.12."
+"zus": "auch 18./19.12.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1278,7 +1430,10 @@
 "o": "Akademie Graz",
 "u": "https://akademie-graz.at/programme/trembling-horizonsbilly-roisz-jakob-koenig/",
 "k": "Konzerte",
-"art": "Billy Roisz & Lukas König"
+"art": "Billy Roisz & Lukas König",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-17",
@@ -1314,8 +1469,10 @@
 "2026-12-19"
 ],
 "k": "Theater & Oper",
-"art": "Pantomime",
-"zus": "auch 18./19.12."
+"art": "Theater/Tanz",
+"zus": "auch 18./19.12.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1332,7 +1489,8 @@
 "zus": "auch 18.12. 18:00; 19.12. und 20.12. je 11/15/18 Uhr",
 "m": [
 "NEU"
-]
+],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1353,7 +1511,10 @@
 "k": "Theater & Oper",
 "u": "https://www.salonstolz.at/",
 "art": "Poetisches Tanztheater",
-"t": "16:00"
+"t": "16:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1366,7 +1527,9 @@
 ],
 "art": "Musikalisches Tanztheater",
 "t": "17:00",
-"zus": "auch 19./20.12."
+"zus": "auch 19./20.12.",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1405,7 +1568,8 @@
 "m": [
 "PREMIERE",
 "NEU"
-]
+],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1513,7 +1677,10 @@
 "o": "KPÖ Bildungszentrum",
 "u": "https://kultur.graz.at/kalender/event/1794477478",
 "k": "Konzerte",
-"art": "Weihnachtskonzert"
+"art": "Weihnachtskonzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1522,7 +1689,10 @@
 "k": "Konzerte",
 "u": "https://www.ensemble-zeitfluss.com/2026/12/18/weihnachtskonzert/",
 "art": "Weihnachtskonzert",
-"t": "19:30"
+"t": "19:30",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1563,7 +1733,10 @@
 "o": "Theatercafé",
 "u": "https://hinwider.com/Veranstaltung/alexander-hechtl/?instance_id=3193",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1572,7 +1745,10 @@
 "o": "Royal Garden Jazz Club, Bürgergasse 4",
 "u": "https://www.grazjazz.at/event/fiona-fergusson-quintett-swingin-x-mas/",
 "k": "Konzerte",
-"art": "Swing"
+"art": "Swing",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1581,7 +1757,10 @@
 "o": "QUARTIER Theater im Bahnhof",
 "u": "https://www.theater-im-bahnhof.com/de/schedule/event/1332/2026-12-18",
 "k": "Kabarett & Kleinkunst",
-"art": "Impro-Solo Jacob Banigan"
+"art": "Impro-Solo Jacob Banigan",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1604,7 +1783,10 @@
 "o": "Minoritensaal (STÜH)",
 "u": "https://xn--sth-ioa.at/veranstaltungen/string-consort-styria-live-konzert/",
 "k": "Konzerte",
-"art": "Streicherkonzert"
+"art": "Streicherkonzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1623,7 +1805,10 @@
 "o": "Die Brücke",
 "u": "https://diebruecke.social/events/theater-mobil-2026",
 "k": "Kabarett & Kleinkunst",
-"art": "Impro-Theater"
+"art": "Impro-Theater",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-18",
@@ -1695,13 +1880,15 @@
 ],
 "k": "Konzerte",
 "art": "Dommusik im Advent",
-"zus": "auch 19./29.12."
+"zus": "auch 19./29.12.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
 "t": "16:00",
 "ti": "Kleine Adventkonzerte (Orgel)",
-"o": "Mariahilferkirche",
+"o": "Pfarrsaal Mariahilf",
 "u": "https://kultur.graz.at/kalender/event/1767777857",
 "auch": [
 "2026-12-20",
@@ -1710,7 +1897,9 @@
 "zus": "19.12.; 20.12. „O magnum“; 27.12.",
 "k": "Konzerte",
 "art": "30 Minuten Orgelmusik",
-"p": "Eintritt frei"
+"p": "Eintritt frei",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1812,10 +2001,13 @@
 "d": "2026-12-19",
 "t": "19:30",
 "ti": "Time Moves Through Us",
-"o": "KULTUM",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
 "u": "https://www.kultum.at/einrichtung/137/kalender/calendar/2616781.html",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1841,7 +2033,9 @@
 "zus": "nächste 16.1.",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1850,7 +2044,10 @@
 "o": "Theatercafé",
 "u": "https://hinwider.com/Veranstaltung/klemens-karch-4/?instance_id=3190",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1878,14 +2075,16 @@
 "d": "2026-12-19",
 "t": "20:00",
 "ti": "Otherland",
-"o": "Schauraum",
+"o": "Schauspielhaus",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-200000/?lang=de",
 "auch": [
 "2026-12-29"
 ],
 "k": "Theater & Oper",
 "art": "Chris Bush, Dt.spr. Erstaufführung",
-"zus": "auch 29.12., 8./9.1."
+"zus": "auch 29.12., 8./9.1.",
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1915,7 +2114,10 @@
 "o": "Stockwerk Jazz, Jakominiplatz 18",
 "u": "https://www.grazjazz.at/event/karl-ratzer-trio-6/",
 "k": "Konzerte",
-"art": "Jazzgitarre"
+"art": "Jazzgitarre",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-19",
@@ -1986,20 +2188,24 @@
 "zus": "auch 24.1.",
 "m": [
 "AUSVERKAUFT"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-20",
 "t": "17:00",
 "ti": "Schaffer/Bakanic/Asatrian – MOMENTUM",
 "o": "tube's",
-"u": "https://www.tubes-music.at/de/events/momentum1",
+"u": "https://www.grazjazz.at/event/schaffer-bakanic-asatrian-momentum/",
 "m": [
 "AUSVERKAUFT"
 ],
 "zus": "🎟 Restkarten (17:00)",
 "k": "Konzerte",
-"art": "Jazz-Trio"
+"art": "Jazz-Trio",
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-20",
@@ -2008,7 +2214,10 @@
 "o": "STÜH, Minoriten",
 "u": "https://xn--sth-ioa.at/veranstaltungen/feierlicher-hoehepunkt-slow-advent-sonntag-vesna-petkovic-sosamma-chor-gebaerdensprache-chor/",
 "k": "Konzerte",
-"art": "Chor & Gebärdensprache"
+"art": "Chor & Gebärdensprache",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-20",
@@ -2030,7 +2239,10 @@
 "k": "Konzerte",
 "u": "https://kultur.graz.at/kalender/event/1795609721",
 "art": "Weihnachtskonzert",
-"t": "17:00"
+"t": "17:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-20",
@@ -2093,13 +2305,15 @@
 "d": "2026-12-20",
 "t": "20:00",
 "ti": "MOMENTUM – Zusatzkonzert",
-"o": "tube's",
+"o": "tube's - live music cafe",
 "u": "https://www.tubes-music.at/de/events/momentum1-2",
 "k": "Konzerte",
 "art": "Jazz-Trio",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-20",
@@ -2145,7 +2359,7 @@
 "d": "2026-12-21",
 "t": "18:00",
 "ti": "Weihnachtsoratorium",
-"o": "Stefaniensaal",
+"o": "Congress Graz, Stefaniensaal",
 "u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
 "auch": [
 "2026-12-22"
@@ -2155,7 +2369,8 @@
 "zus": "auch 20:00, 22.12.",
 "m": [
 "NEU"
-]
+],
+"um": false
 },
 {
 "d": "2026-12-21",
@@ -2191,7 +2406,10 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "u": "https://www.grazjazz.at/event/jugendjazzorchester-steiermark/",
 "k": "Konzerte",
-"art": "Weihnachtskonzert"
+"art": "Weihnachtskonzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-21",
@@ -2210,7 +2428,10 @@
 "o": "Schauspielhaus",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/die-waffen-nieder/",
 "k": "Theater & Oper",
-"art": "Nach Bertha von Suttner"
+"art": "Nach Bertha von Suttner",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-22",
@@ -2252,7 +2473,10 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "u": "https://www.grazjazz.at/event/jazztett-forum-graz-vorweihnachtskonzert/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-23",
@@ -2327,7 +2551,10 @@
 "o": "Schauspielhaus",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/best-of-poetry-slam/",
 "k": "Kabarett & Kleinkunst",
-"art": "Poetry Slam"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-30",
@@ -2353,7 +2580,10 @@
 "u": "https://mcbeestudio.at/",
 "art": "Solopantomime (McBee)",
 "t": "16:00",
-"zus": "auch 18:00 · 31.12."
+"zus": "auch 18:00 · 31.12.",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-30",
@@ -2453,7 +2683,9 @@
 "art": "Silvesterkonzert, Alma Deutscher",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2026-12-31",
@@ -2462,7 +2694,10 @@
 "o": "Orpheum",
 "u": "https://www.oeticket.com/event/kristina-sprenger-gregor-seberg-offene-zweierbeziehung-orpheum-graz-22044451/",
 "k": "Kabarett & Kleinkunst",
-"art": "Silvesterkabarett"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2026-12-31",
@@ -2497,11 +2732,14 @@
 "d": "2027-01-01",
 "t": "15:00",
 "ti": "Neujahrskonzert »¡España!«",
-"o": "Oper",
+"o": "Opernhaus",
 "u": "https://oper-graz.buehnen-graz.com/produktion/espana/",
 "zus": "auch 19:30",
 "k": "Konzerte",
-"art": "Grazer Philharmoniker"
+"art": "Grazer Philharmoniker",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-01",
@@ -2740,7 +2978,7 @@
 "ti": "Tricky Niki",
 "o": "Theatercafé",
 "k": "Kabarett & Kleinkunst",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/tricky-niki-2/",
 "art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "zus": "❌ 8.1. ausverkauft",
@@ -2749,7 +2987,8 @@
 ],
 "m": [
 "KARTEN KNAPP"
-]
+],
+"um": false
 },
 {
 "d": "2027-01-07",
@@ -2970,9 +3209,12 @@
 "ti": "Peter Panierer „Streugut“",
 "o": "Theatercafé",
 "k": "Kabarett & Kleinkunst",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/peter-panierer/",
 "art": "Kabarett/Kleinkunst",
-"t": "20:00"
+"t": "20:00",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-09",
@@ -3129,16 +3371,22 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/blue-note-and-beyond-the-song-bookers/",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-11",
 "t": "20:00",
 "ti": "Tubes Jazz Orchestra",
 "o": "Tube's",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.grazjazz.at/event/tubes-jazz-orchestra-6/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-11",
@@ -3203,9 +3451,11 @@
 "t": "20:00",
 "ti": "Der Kuseng",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/der-kuseng/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-12",
@@ -3214,7 +3464,10 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/repertoire-ensemble-swing-ensemble/",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-13",
@@ -3268,7 +3521,10 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/kug-jazz-orchester-6/",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-13",
@@ -3352,9 +3608,12 @@
 "t": "20:00",
 "ti": "Eichberger und Niemand",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/eichberger-und-niemand-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-14",
@@ -3369,13 +3628,15 @@
 "d": "2027-01-14",
 "ti": "Miloš Milojević Quartet „from past to present“",
 "o": "tube's",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.grazjazz.at/event/milos-milojevic-quartet-from-past-to-present/",
 "k": "Konzerte",
 "art": "Jazz-Quartett, Klarinette",
 "m": [
 "NEU"
 ],
-"t": "20:00"
+"t": "20:00",
+"auch": [],
+"um": false
 },
 {
 "d": "2027-01-14",
@@ -3457,8 +3718,10 @@
 "ti": "Grossmütterchen Hatz feat. Jörg Mikula",
 "o": "Tube's",
 "k": "Konzerte",
-"u": "https://www.grazjazz.at/event/grossmuetterchen-hatz-feat-joerg-mikula/",
-"art": "Wiener Weltmusik"
+"u": "https://www.grazjazz.at/event/grossmuetterchen-hatz-feat-joerg-mikula-2/",
+"art": "Wiener Weltmusik",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-15",
@@ -3478,9 +3741,11 @@
 "t": "20:00",
 "ti": "Martin Puntigam",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/martin-puntigam-5/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-15",
@@ -3504,7 +3769,10 @@
 "o": "Royal Garden Jazz Club, Bürgergasse 4",
 "u": "https://www.grazjazz.at/event/royal-garden-jazzband-19/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-15",
@@ -3513,7 +3781,10 @@
 "o": "Stockwerk Jazz, Jakominiplatz 18",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/trapist/",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-15",
@@ -3560,7 +3831,9 @@
 ],
 "k": "Konzerte",
 "art": "80er-Party",
-"t": "19:00"
+"t": "19:00",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-16",
@@ -3626,12 +3899,14 @@
 "ti": "Eddie Luis Sunshine Orchestra",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.grazjazz.at/event/eddie-luis-sunshine-orchestra-4/",
 "m": [
 "AUSVERKAUFT"
 ],
 "art": "Jazz-Orchester",
-"t": "20:00"
+"t": "20:00",
+"auch": [],
+"um": false
 },
 {
 "d": "2027-01-17",
@@ -3696,14 +3971,17 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "u": "https://www.grazjazz.at/event/latin-ensemble-4/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-19",
 "ti": "Mike Supancic",
 "o": "Theatercafé",
 "k": "Kabarett & Kleinkunst",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/mike-supancic-9/",
 "m": [
 "AUSVERKAUFT"
 ],
@@ -3712,16 +3990,23 @@
 "t": "20:00",
 "auch": [
 "2027-01-20"
-]
+],
+"um": false
 },
 {
-"d": "2027-01-19",
+"d": "2026-12-14",
 "ti": "Ausstellungseröffnung „Unsere Demokratie hat's nicht leicht!“",
 "o": "Bildungscampus Graz, Grabenstraße 41",
 "u": "https://akademie-graz.at/programme/unsere-demokratie-hats-nicht-leicht/",
 "k": "Ausstellungen",
-"art": "Ausstellung",
-"zus": "Datum laut Seite widersprüchlich"
+"art": "Ausstellungen",
+"zus": "Datum laut Seite widersprüchlich",
+"auch": [
+"2027-01-19"
+],
+"bis": "2026-12-14",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-20",
@@ -3795,7 +4080,10 @@
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "u": "https://www.grazjazz.at/event/composers-ensemble-nine-piece-band-2/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-20",
@@ -3840,9 +4128,11 @@
 "t": "20:00",
 "ti": "Antonia Stabinger",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/antonia-stabinger-7/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-21",
@@ -3860,11 +4150,13 @@
 "ti": "Marko Churnchetz – Piano Solo",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.grazjazz.at/event/marko-churnchetz-piano-solo/",
 "art": "Jazz-Piano solo",
 "m": [
 "NEU"
-]
+],
+"auch": [],
+"um": false
 },
 {
 "d": "2027-01-21",
@@ -3950,8 +4242,11 @@
 "ti": "Andrej Zupančič Big Band",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/azbigband",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-22",
@@ -3976,7 +4271,10 @@
 "o": "Royal Garden Jazz Club, Bürgergasse 4",
 "u": "https://www.grazjazz.at/event/kug-stageband/",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-22",
@@ -4096,8 +4394,11 @@
 "ti": "KUG Masters",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/kugmasters-1",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-23",
@@ -4123,7 +4424,8 @@
 "t": "21:00",
 "m": [
 "NEU"
-]
+],
+"um": false
 },
 {
 "d": "2027-01-23",
@@ -4221,7 +4523,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/konzert-marriage-material_2027-01-24/",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-24",
@@ -4285,9 +4590,12 @@
 "t": "20:00",
 "ti": "Tubes Jazz Orchestra",
 "o": "Tube's",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.tubes-music.at/de/events/tjo01-28",
 "k": "Konzerte",
-"art": "Jazz"
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-01-25",
@@ -4311,7 +4619,7 @@
 "ti": "Martin Kosch",
 "o": "Theatercafé",
 "k": "Kabarett & Kleinkunst",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/martin-kosch-12/",
 "m": [
 "AUSVERKAUFT"
 ],
@@ -4323,7 +4631,8 @@
 "2027-01-28",
 "2027-01-29",
 "2027-01-30"
-]
+],
+"um": false
 },
 {
 "d": "2027-01-26",
@@ -4458,7 +4767,7 @@
 "ti": "Mathilde Vendramin Quartet",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
+"u": "https://www.tubes-music.at/de/events/vendramin0127-2",
 "art": "Cello-Jazz, auch 29./30.1.",
 "m": [
 "NEU"
@@ -4466,7 +4775,8 @@
 "auch": [
 "2027-01-29",
 "2027-01-30"
-]
+],
+"um": false
 },
 {
 "d": "2027-01-28",
@@ -4794,9 +5104,11 @@
 "t": "20:00",
 "ti": "Dan Knopper",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/dan-knopper/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-02",
@@ -5085,13 +5397,14 @@
 "t": "20:00",
 "ti": "Gregor Seberg",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/gregor-seberg-2/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
 "m": [
 "KARTEN KNAPP"
 ],
-"zus": "❌ 5.2. ausverkauft"
+"zus": "❌ 5.2. ausverkauft",
+"um": false
 },
 {
 "d": "2027-02-05",
@@ -5117,8 +5430,11 @@
 "ti": "YUKAH",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/yukah-1",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-05",
@@ -5373,9 +5689,12 @@
 "t": "20:00",
 "ti": "Sonja Pikart",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/sonja-pikart-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-10",
@@ -5391,9 +5710,12 @@
 "t": "20:00",
 "ti": "Betty O & Seiner",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/betty-o-seiner/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-11",
@@ -5572,9 +5894,11 @@
 "t": "20:00",
 "ti": "Clemens M. Schreiner",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/clemens-m-schreiner-3/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-12",
@@ -6332,9 +6656,12 @@
 "t": "20:00",
 "ti": "Eddie Luis & Die Gnadenlosen",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/eddie-luis-die-gnadenlosen-12/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-02-28",
@@ -6435,9 +6762,11 @@
 "t": "20:00",
 "ti": "Pepi Hopf",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/pepi-hopf/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-02",
@@ -6552,9 +6881,11 @@
 "t": "20:00",
 "ti": "BlöZinger",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/bloezinger/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-04",
@@ -6647,8 +6978,11 @@
 "ti": "KINIMODE",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/kinimode-1",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-05",
@@ -6839,9 +7173,11 @@
 "t": "20:00",
 "ti": "Martin Kosch",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/martin-kosch-14/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-10",
@@ -6925,7 +7261,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/indiepartment-presents-rahels-kleine-welt-tourn%C3%A9e_2027-03-11/",
 "k": "Konzerte",
-"art": "Konzert (Indie)"
+"art": "Konzert (Indie)",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-11",
@@ -6975,9 +7314,11 @@
 "t": "20:00",
 "ti": "Stefan Leonhardsberger",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/stefan-leonhardsberger-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-03-11",
@@ -7626,9 +7967,12 @@
 "t": "20:00",
 "ti": "Sebastian Humi",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/sebastian-humi-4/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-01",
@@ -7965,9 +8309,11 @@
 "t": "20:00",
 "ti": "Nadja Maleh",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/nadja-maleh-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-07",
@@ -8125,9 +8471,11 @@
 "t": "20:00",
 "ti": "Berni Wagner",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/berni-wagner-5/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-09",
@@ -8301,9 +8649,11 @@
 "t": "20:00",
 "ti": "Christof Spörk",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/christof-spoerk-3/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-13",
@@ -8446,9 +8796,11 @@
 "t": "20:00",
 "ti": "Mike Supancic",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/mike-supancic-3/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-15",
@@ -8780,9 +9132,12 @@
 "t": "20:00",
 "ti": "Niko Nagl",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/niko-nagl/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-22",
@@ -8924,9 +9279,11 @@
 "t": "20:00",
 "ti": "Christina Kiesler",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/christina-kiesler-5/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-27",
@@ -8993,9 +9350,11 @@
 "t": "20:00",
 "ti": "Ina Jovanovic",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/ina-jovanovic-7/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-04-29",
@@ -9287,8 +9646,11 @@
 "ti": "Third Space",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/space-1",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-05-09",
@@ -9501,8 +9863,11 @@
 "ti": "Aruán Ortiz Trio",
 "o": "tube's",
 "k": "Konzerte",
-"u": "https://www.tubes-music.at/de/events",
-"art": "Jazz"
+"u": "https://www.tubes-music.at/de/events/ortiz-1",
+"art": "Musik",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-05-19",
@@ -9573,9 +9938,12 @@
 "t": "20:00",
 "ti": "Lorenz Hinterberger",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/lorenz-hinterberger/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-05-21",
@@ -10005,9 +10373,11 @@
 "t": "20:00",
 "ti": "Christoph & Lollo",
 "o": "Theatercafé",
-"u": "https://hinwider.com/calendar/",
+"u": "https://hinwider.com/Veranstaltung/christoph-lollo/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Kleinkunst"
+"art": "Kabarett/Kleinkunst",
+"m": [],
+"um": false
 },
 {
 "d": "2027-06-12",
@@ -10064,7 +10434,9 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/johann-joseph-fux-konservatorium-graz-sommerkonzerte-fachbereich-popularmusik_2027-06-14/",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"m": [],
+"um": false
 },
 {
 "d": "2027-06-14",
@@ -10658,7 +11030,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/worst-of-the-90s_2027-09-04/",
 "k": "Feste & Partys",
-"art": "90er-Party"
+"art": "90er-Party",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-09-10",
@@ -10742,7 +11117,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/worst-of-the-90s_2027-10-02/",
 "k": "Feste & Partys",
-"art": "90er-Party"
+"art": "90er-Party",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-10-06",
@@ -10751,7 +11129,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/konzert-now_2027-10-06/",
 "k": "Konzerte",
-"art": "Konzert"
+"art": "Konzert",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-10-06",
@@ -11140,7 +11521,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/worst-of-the-90s_2027-10-30/",
 "k": "Feste & Partys",
-"art": "90er-Party"
+"art": "90er-Party",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-10-31",
@@ -11548,7 +11932,10 @@
 "o": "Postgarage",
 "u": "https://www.postgarage.at/program/worst-of-the-90s_2027-12-04/",
 "k": "Feste & Partys",
-"art": "90er-Party"
+"art": "90er-Party",
+"auch": [],
+"m": [],
+"um": false
 },
 {
 "d": "2027-12-05",
@@ -11758,6 +12145,706 @@
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-04-09-190000/?lang=de",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett"
+},
+{
+"d": "2026-12-20",
+"t": "15:30",
+"ti": "„O magnum mysterium …“",
+"o": "Pfarrsaal Mariahilf",
+"u": "https://kultur.graz.at/kalender/event/1767778078",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-27",
+"t": "16:00",
+"ti": "Josef Bruckmoser Orgelkonzert",
+"o": "Pfarrkirche Graz-Mariahilf",
+"u": "https://kultur.graz.at/kalender/event/1767778152",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-16",
+"t": "10:00",
+"ti": "Altersgeschichten: Vom Wohnen, Leben und dem, was zählt",
+"o": "Volkskundemuseum",
+"u": "https://kultur.graz.at/kalender/event/1774518607",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-16"
+},
+{
+"d": "2026-12-14",
+"t": "09:00",
+"ti": "Understory - Kapitel 1: Literatur, ein Ort um sich zu versammeln",
+"o": "Afro-Asiatisches Institut",
+"u": "https://kultur.graz.at/kalender/event/1778822605",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "10:00",
+"ti": "Trembling Horizons",
+"o": "Akademie Graz",
+"u": "https://kultur.graz.at/kalender/event/1788324726",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "GOTT HAT KEIN MUSEUM",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
+"u": "https://kultur.graz.at/kalender/event/1788358793",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "13:00",
+"ti": "KLAUS KADA \"NUANCEN UND ATMOSPHÄREN - EIN ŒUVRE, IN FRAGMENTEN…“",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://kultur.graz.at/kalender/event/1788766519",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-15",
+"t": "11:00",
+"ti": "Eilfried Huth: TOHOWABOHU – Stille & Gewalt",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
+"u": "https://kultur.graz.at/kalender/event/1788848795",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-15"
+},
+{
+"d": "2026-12-14",
+"t": "13:00",
+"ti": "BETTINA PASCHKE \"Linien ziehen“",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://kultur.graz.at/kalender/event/1789542115",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "2. KLEINSTE BIENNALE der WELT in GRAZ",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1792050288",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-21",
+"t": "19:00",
+"ti": "Weihnachtskonzert",
+"o": "Minoritensaal",
+"u": "https://kultur.graz.at/kalender/event/1793277002",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-16",
+"t": "19:00",
+"ti": "REISE",
+"o": "Priesterseminar der Diözese Graz-Seckau",
+"u": "https://kultur.graz.at/kalender/event/1793277214",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-20",
+"t": "18:00",
+"ti": "FEST",
+"o": "Minoritensaal",
+"u": "https://kultur.graz.at/kalender/event/1793277370",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-14",
+"t": "12:00",
+"ti": "Kri",
+"o": "Theater am Ortweinplatz - TaO",
+"u": "https://kultur.graz.at/kalender/event/1793605102",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-18",
+"t": "",
+"ti": "Licht und Schatten im Fluss der Zeit",
+"o": "Atelier 12",
+"u": "https://kultur.graz.at/kalender/event/1793623513",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-18"
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "fantastische fenster am waldesrand",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1793624429",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-17",
+"t": "15:00",
+"ti": "Vernissage Camouflage",
+"o": "Straßganger Kulturzentrum",
+"u": "https://kultur.graz.at/kalender/event/1793865718",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-17"
+},
+{
+"d": "2026-12-14",
+"t": "08:00",
+"ti": "♫♪ Fröhliche  Weihnacht …",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1793866573",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "09:30",
+"ti": "ADVENTMARKT im Steirischen Heimatwerk",
+"o": "Steirisches Heimatwerk",
+"u": "https://kultur.graz.at/kalender/event/1793867127",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-16",
+"t": "17:00",
+"ti": "Weihnachtszauber in den versteckten Innenhöfen der Grazer Altstadt",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1794389336",
+"k": "Ausstellungen",
+"art": "Führungen",
+"m": [
+"NEU"
+],
+"um": false,
+"auch": [
+"2026-12-18",
+"2026-12-22"
+]
+},
+{
+"d": "2026-12-14",
+"t": "17:00",
+"ti": "Aufsteirern Weihnachtsmarkt",
+"o": "Schlossberg, Kasemattenbühne",
+"u": "https://kultur.graz.at/kalender/event/1794477926",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-18",
+"auch": [
+"2026-12-18"
+]
+},
+{
+"d": "2026-12-16",
+"t": "11:00",
+"ti": "SMALL PIECES  >das kleine format<",
+"o": "Galerie Bachlechner",
+"u": "https://kultur.graz.at/kalender/event/1794901719",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-16"
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "Die Eigenarten dreier Herren",
+"o": "Galerie Sommer",
+"u": "https://kultur.graz.at/kalender/event/1794902975",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-16",
+"t": "16:00",
+"ti": "\"Die Rede des großen Diktators\" Charlie Chaplin",
+"o": "Galerie Centrum Graz",
+"u": "https://kultur.graz.at/kalender/event/1794916839",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-16"
+},
+{
+"d": "2026-12-15",
+"t": "13:00",
+"ti": "COLOURS",
+"o": "Galerie ReicherArts",
+"u": "https://kultur.graz.at/kalender/event/1795013219",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-15"
+},
+{
+"d": "2026-12-15",
+"t": "11:00",
+"ti": "BHP'26 – UNTERWEGS",
+"o": "HDA - Haus der Architektur",
+"u": "https://kultur.graz.at/kalender/event/1795015547",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-15"
+},
+{
+"d": "2026-12-19",
+"t": "16:00",
+"ti": "WEIHNACHTSSPECIAL - ERINNERUNGSREISEN | DAS MUSEUM DER VERLORENEN KLÄNGE",
+"o": "Salon Stolz",
+"u": "https://kultur.graz.at/kalender/event/1795019933",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-17",
+"t": "13:00",
+"ti": "Georg Dinstl – SLOP",
+"o": "Galerie Grill",
+"u": "https://kultur.graz.at/kalender/event/1795423270",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-17"
+},
+{
+"d": "2026-12-18",
+"t": "19:00",
+"ti": "k)ein Weihnachtskonzert von voc[al:]ternative!",
+"o": "Kreuzkirche am Volksgarten",
+"u": "https://kultur.graz.at/kalender/event/1795425389",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-24",
+"t": "22:00",
+"ti": "International Christmas",
+"o": "Pfarrkirche St. Andrä",
+"u": "https://kultur.graz.at/kalender/event/1795506087",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-14",
+"t": "08:00",
+"ti": "HOLZ:SCHEIT:KRIPPE",
+"o": "Pfarrkirche Graz-Mariahilf",
+"u": "https://kultur.graz.at/kalender/event/1795592043",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14",
+"auch": []
+},
+{
+"d": "2026-12-15",
+"t": "11:00",
+"ti": "FRAGMENT - Harald Mauerlechner",
+"o": "Gewürzhaus Van den Berg",
+"u": "https://kultur.graz.at/kalender/event/1795694498",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-15"
+},
+{
+"d": "2026-12-18",
+"t": "19:00",
+"ti": "Auf d’Weihnacht zua",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1796128626",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-14",
+"t": "17:00",
+"ti": "VITRUBIONTEN",
+"o": "Rösselmühle",
+"u": "https://kultur.graz.at/kalender/event/1796204691",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "Vortrag zum Werk KLAUS KADAS",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://kultur.graz.at/kalender/event/1796206052",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-30",
+"t": "18:00",
+"ti": "DINNER FOR NOBODY - Ein Butler aus dem All",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1796286113",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-31",
+"t": "18:00",
+"ti": "DINNER FOR NOBODY - Ein Butler aus dem All",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1796286113",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-19",
+"t": "19:30",
+"ti": "[STÜH] Slow Advent",
+"o": "Minoritensaal",
+"u": "https://kultur.graz.at/kalender/event/1796287092",
+"k": "Konzerte",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"um": false,
+"auch": []
+},
+{
+"d": "2026-12-19",
+"t": "16:00",
+"ti": "\"Weihnachtskompott\" - Ein musikalisches Tanztheater",
+"o": "Kristallwerk",
+"u": "https://kultur.graz.at/kalender/event/1796812064",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-20",
+"t": "16:00",
+"ti": "\"Weihnachtskompott\" - Ein musikalisches Tanztheater",
+"o": "Kristallwerk",
+"u": "https://kultur.graz.at/kalender/event/1796812064",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-14",
+"t": "",
+"ti": "funke(l)n",
+"o": "esc medien kunst labor",
+"u": "https://kultur.graz.at/kalender/event/1796902293",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-14",
+"t": "10:00",
+"ti": "FOMAZEKESCH SPEZIAL",
+"o": "Galerie Transit",
+"u": "https://kultur.graz.at/kalender/event/1796904876",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-14"
+},
+{
+"d": "2026-12-17",
+"t": "20:00",
+"ti": "Eddie Luis – Solo",
+"o": "Die Brücke",
+"u": "https://kultur.graz.at/kalender/event/1797234055",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-19",
+"t": "11:15",
+"ti": "STILLE | ZEIT | JETZT",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
+"u": "https://kultur.graz.at/kalender/event/1797234493",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"um": false,
+"lauf": true,
+"bis": "2026-12-19"
+},
+{
+"d": "2026-12-21",
+"t": "20:00",
+"ti": "Bachs WEIHNACHTSORATORIUM",
+"o": "Congress Graz, Stefaniensaal",
+"u": "https://kultur.graz.at/kalender/event/1797236496",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2026-12-15",
+"t": "19:00",
+"ti": "KUG Stage Band & KUG Jazzorchester - Weihnachtskonzert",
+"o": "WIST / mo.xx",
+"u": "https://www.grazjazz.at/event/kug-stage-band-kug-jazzorchester/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2027-01-09",
+"t": "20:00",
+"ti": "JAZZ REDOUTE – EIN FEST DER SZENE",
+"o": "Dom im Berg",
+"u": "https://www.grazjazz.at/event/jazz-redoute-ein-fest-der-szene/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2027-01-18",
+"t": "20:00",
+"ti": "Pop & Fusion Ensemble",
+"o": "WIST / mo.xx",
+"u": "https://www.grazjazz.at/event/pop-fusion-ensemble-4/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"um": false
+},
+{
+"d": "2027-04-08",
+"t": "20:00",
+"ti": "Thoma Strobl",
+"o": "Theatercafé",
+"u": "https://hinwider.com/Veranstaltung/thoma-strobl/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"um": false
 }
 ]
 }
