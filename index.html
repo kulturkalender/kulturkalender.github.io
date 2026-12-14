@@ -61,6 +61,10 @@ h2 small{font-family:var(--sans);font-size:12px;font-weight:normal;color:var(--l
 .stern[aria-pressed="true"]{color:var(--rot)}
 .zwischen{font-family:var(--sans);font-size:11px;letter-spacing:2px;font-weight:bold;color:var(--leise);text-transform:uppercase;margin:12px 0 2px}
 .leer{font-style:italic;color:var(--leise);padding:20px 0}
+.datumwahl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-family:var(--sans);font-size:13px}
+.datumwahl input,.datumwahl select{font-family:var(--sans);font-size:14px;padding:4px 6px;border:1px solid var(--linie);background:var(--chip);color:var(--ink)}
+.pfeil{font-family:var(--sans);font-size:16px;font-weight:bold;padding:4px 12px;border:1px solid var(--linie);background:var(--chip);color:var(--ink);cursor:pointer}
+.datumwahl[data-aktiv="true"] input{border-color:var(--ink);outline:1px solid var(--ink)}
 footer{margin-top:32px;background:var(--ink);color:var(--bg)}
 footer .spalte{padding-block:18px 24px;font-family:var(--sans);font-size:13px}
 footer p{margin:0 0 6px}
@@ -80,6 +84,14 @@ footer p{margin:0 0 6px}
   <section class="filter" aria-label="Filter">
     <input id="suche" type="search" placeholder="Suchen: Künstler, Titel, Ort …" aria-label="Suchen">
     <div class="reihe" id="zeitraum"><span class="label">Wann</span></div>
+    <div class="reihe"><span class="label">Datum</span>
+      <div class="datumwahl" id="datumwahl">
+        <button class="pfeil" type="button" id="zurueck" aria-label="Einen Tag zurück">‹</button>
+        <input type="date" id="datum" aria-label="Datum wählen">
+        <button class="pfeil" type="button" id="vor" aria-label="Einen Tag weiter">›</button>
+        <select id="dauer" aria-label="Wie viele Tage"><option value="1">1 Tag</option><option value="2">2 Tage</option><option value="3">3 Tage</option><option value="4">4 Tage</option><option value="7">1 Woche</option></select>
+      </div>
+    </div>
     <div class="reihe" id="sparten"><span class="label">Sparte</span></div>
     <div class="reihe" id="region"><span class="label">Wo</span></div>
     <div class="haken">
@@ -94,7 +106,7 @@ footer p{margin:0 0 6px}
 
 <footer><div class="spalte">
   <p id="stand">Zusammengestellt von Chrisi mit Claude.</p>
-  <p>Aktualisiert sich mit jeder Ausgabe (Mo, Mi, Fr und Sonntag). Die Merkliste ☆ bleibt nur in deinem Browser gespeichert.</p>
+  <p>Wird täglich aktualisiert. Die Merkliste ☆ bleibt nur in deinem Browser gespeichert.</p>
   <p>Feedback oder eine Spielstätte vorschlagen: kulturkalender.chrisi26@outlook.com</p>
 </div></footer>
 
@@ -105,10 +117,11 @@ const ZEITRAUM=[['heute','Heute'],['morgen','Morgen'],['wochenende','Wochenende'
 const REGION=[['alle','Überall'],['graz','Graz'],['umland','Umland']];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
 const MONATE=['Jänner','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-let daten=[], f={zeit:'7', sparten:new Set(), region:'alle', q:'', ohneAus:false, nurMerk:false, nurNeu:false};
+let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), region:'alle', q:'', ohneAus:false, nurMerk:false, nurNeu:false};
 let merk=new Set();
 try{merk=new Set(JSON.parse(localStorage.getItem('kk_merk')||'[]'))}catch(e){}
 try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=s.region||f.region; f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));}}catch(e){}
+if(f.zeit==='datum')f.zeit='7';
 const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,region:f.region,sparten:[...f.sparten]}))}catch(e){}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const ausIso=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -121,6 +134,7 @@ const id=e=>(e.d+'|'+e.ti).slice(0,120);
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 function bereich(){
+  if(f.zeit==='datum'&&f.datum) return [f.datum,plus(f.datum,f.dauer-1)];
   if(f.zeit==='heute') return [heute,heute];
   if(f.zeit==='morgen') {const m=plus(heute,1);return [m,m]}
   if(f.zeit==='wochenende'){const d=new Date();const wd=d.getDay();
@@ -190,7 +204,8 @@ function zeichnen(){
   if(laufend.length){h+='<h2>Läuft gerade<small>Ausstellungen & Märkte</small></h2>'+laufend.map(e=>zeileHtml(e,heute,true)).join('')}
   if(!h) h='<p class="leer">Keine Termine für diese Auswahl. Zeitraum auf „Alles“ stellen oder Filter lockern.</p>';
   document.getElementById('liste').innerHTML=h;
-  document.getElementById('zahl').textContent=n+' Veranstaltungen'+(f.zeit==='alle'?' insgesamt':' im gewählten Zeitraum');
+  document.getElementById('zahl').textContent=n+' Veranstaltungen'+(f.zeit==='alle'?' insgesamt':f.zeit==='datum'?' am '+kurz(von)+(bis!==von?' bis '+kurz(bis):''):' im gewählten Zeitraum');
+  const dw=document.getElementById('datumwahl'); dw.dataset.aktiv=f.zeit==='datum'; document.getElementById('datum').value=f.zeit==='datum'?f.datum:'';
 }
 function chips(boxId,liste,aktiv,klick){
   const box=document.getElementById(boxId);
@@ -198,9 +213,16 @@ function chips(boxId,liste,aktiv,klick){
     b.setAttribute('aria-pressed',aktiv(wert));b.onclick=()=>{klick(wert);box.querySelectorAll('.chip').forEach((c,i)=>c.setAttribute('aria-pressed',aktiv(liste[i][0])));speichern();zeichnen()};box.appendChild(b)});
 }
 chips('zeitraum',ZEITRAUM,w=>f.zeit===w,w=>f.zeit=w);
+document.getElementById('datum').min=heute;
 chips('sparten',[['alle','Alle']].concat(SPARTEN.map(s=>[s,s==='Philosophie'?'🤔 Philosophie':s])),w=>w==='alle'?f.sparten.size===0:f.sparten.has(w),
   w=>{if(w==='alle')f.sparten.clear();else f.sparten.has(w)?f.sparten.delete(w):f.sparten.add(w)});
 chips('region',REGION,w=>f.region===w,w=>f.region=w);
+function setzeDatum(d){f.zeit='datum';f.datum=d;document.querySelectorAll('#zeitraum .chip').forEach(c=>c.setAttribute('aria-pressed','false'));zeichnen();window.scrollTo({top:document.getElementById('liste').offsetTop-80,behavior:'smooth'})}
+document.getElementById('datum').addEventListener('change',e=>{if(e.target.value)setzeDatum(e.target.value)});
+document.getElementById('vor').addEventListener('click',()=>setzeDatum(plus(f.zeit==='datum'&&f.datum?f.datum:heute, f.zeit==='datum'?1:0)));
+document.getElementById('zurueck').addEventListener('click',()=>{const b=f.zeit==='datum'&&f.datum?plus(f.datum,-1):heute; setzeDatum(b<heute?heute:b)});
+document.getElementById('dauer').addEventListener('change',e=>{f.dauer=Number(e.target.value)||1; if(f.zeit!=='datum')f.datum=heute; f.zeit='datum'; setzeDatum(f.datum)});
+document.addEventListener('keydown',e=>{if(f.zeit!=='datum'||/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return; if(e.key==='ArrowRight')document.getElementById('vor').click(); if(e.key==='ArrowLeft')document.getElementById('zurueck').click()});
 document.getElementById('suche').addEventListener('input',e=>{f.q=e.target.value.trim().toLowerCase();zeichnen()});
 ['ohneAus','nurMerk','nurNeu'].forEach(k=>document.getElementById(k).addEventListener('change',e=>{f[k]=e.target.checked;zeichnen()}));
 document.getElementById('liste').addEventListener('click',ev=>{const b=ev.target.closest('.stern');if(!b)return;
