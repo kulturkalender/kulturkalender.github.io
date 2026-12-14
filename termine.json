@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-13",
+"stand": "2026-12-14",
 "termine": [
 {
 "d": "2026-12-03",
@@ -22,10 +22,7 @@
 "bis": "2026-12-20",
 "k": "Festivals",
 "art": "Kunst, Klang & Stille im Advent",
-"zus": "bis 20.12.",
-"auch": [
-"2026-12-13"
-]
+"zus": "bis 20.12."
 },
 {
 "d": "2026-12-08",
@@ -53,7 +50,7 @@
 "art": "Ausstellung"
 },
 {
-"d": "2026-12-09",
+"d": "2026-12-16",
 "t": "17:00",
 "ti": "Musik am Mittwoch",
 "o": "Salon Stolz",
@@ -62,7 +59,6 @@
 "NEU"
 ],
 "auch": [
-"2026-12-16",
 "2026-12-23",
 "2026-12-30"
 ],
@@ -71,8 +67,8 @@
 "art": "Konzert"
 },
 {
-"d": "2026-12-10",
-"t": "18:30",
+"d": "2026-12-15",
+"t": "19:30",
 "ti": "Werther & Lotte & Albert",
 "o": "Schauspielhaus – neue Produktion",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-193000-3/?lang=de",
@@ -81,7 +77,6 @@
 "NEU"
 ],
 "auch": [
-"2026-12-15",
 "2026-12-18",
 "2026-12-28"
 ],
@@ -90,13 +85,12 @@
 "art": "Goethe, neu erzählt"
 },
 {
-"d": "2026-12-10",
+"d": "2026-12-16",
 "t": "19:30",
 "ti": "La Bohème",
 "o": "Oper",
 "u": "https://oper-graz.buehnen-graz.com/produktion/la-boheme-2026-05-07t041238/",
 "auch": [
-"2026-12-16",
 "2026-12-20",
 "2026-12-27"
 ],
@@ -105,13 +99,12 @@
 "zus": "auch 20./27.12., 8.1."
 },
 {
-"d": "2026-12-11",
+"d": "2026-12-15",
 "t": "20:00",
 "ti": "»I AM FROM AUSTRIA« – Das Update!",
 "o": "Schauraum – Folge 2",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-200000-2/?lang=de",
 "auch": [
-"2026-12-15",
 "2026-12-30"
 ],
 "k": "Theater & Oper",
@@ -119,13 +112,12 @@
 "zus": "auch 30.12., 7.1."
 },
 {
-"d": "2026-12-12",
+"d": "2026-12-18",
 "t": "15:00",
 "ti": "Peter Rosegger – „Weihnachten dahoam“",
 "o": "McBEE Studio",
 "u": "https://kultur.graz.at/kalender/event/1794477170",
 "auch": [
-"2026-12-18",
 "2026-12-19"
 ],
 "k": "Theater & Oper",
@@ -133,14 +125,12 @@
 "zus": "auch 18./19.12."
 },
 {
-"d": "2026-12-12",
+"d": "2026-12-19",
 "t": "16:00",
 "ti": "DOM.RESONANZEN",
 "o": "Grazer Dom",
 "u": "https://www.dommusikgraz.at/einrichtung/17230/aktuelles/article/71833.html",
 "auch": [
-"2026-12-13",
-"2026-12-19",
 "2026-12-29"
 ],
 "k": "Konzerte",
@@ -148,13 +138,12 @@
 "zus": "auch 19./29.12."
 },
 {
-"d": "2026-12-12",
+"d": "2026-12-19",
 "t": "16:00",
 "ti": "Kleine Adventkonzerte (Orgel)",
 "o": "Mariahilferkirche",
 "u": "https://kultur.graz.at/kalender/event/1767777857",
 "auch": [
-"2026-12-19",
 "2026-12-20",
 "2026-12-27"
 ],
@@ -164,13 +153,12 @@
 "p": "Eintritt frei"
 },
 {
-"d": "2026-12-12",
+"d": "2026-12-18",
 "t": "19:00",
 "ti": "GENESIS – Lightshow + Streichquartett",
 "o": "Herz-Jesu-Kirche",
 "u": "https://www.oeticket.com/event/genesis-lightshow-streichquartett-graz-herz-jesu-kirche-22283145/",
 "auch": [
-"2026-12-18",
 "2026-12-23",
 "2026-12-27"
 ],
@@ -178,13 +166,12 @@
 "art": "Licht & Musik"
 },
 {
-"d": "2026-12-12",
+"d": "2026-12-19",
 "t": "20:00",
 "ti": "Otherland",
 "o": "Schauraum",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-200000/?lang=de",
 "auch": [
-"2026-12-19",
 "2026-12-29"
 ],
 "k": "Theater & Oper",
@@ -192,101 +179,20 @@
 "zus": "auch 29.12., 8./9.1."
 },
 {
-"d": "2026-12-13",
+"d": "2026-12-20",
 "ti": "Adventsingen auf der Hütte",
 "o": "Johann Waller Hütte, Schöckl",
 "u": "https://www.johannwallerhuette.at/adventsingen.php",
-"auch": [
-"2026-12-20"
-],
 "k": "Feste & Partys",
 "um": true,
 "art": "Singen & Punsch"
 },
 {
-"d": "2026-12-13",
-"t": "11:00",
-"ti": "Cherubim",
-"o": "Minoritensaal",
-"u": "https://styriarte.com/produktionen/cherubim",
-"zus": "auch 16:00, 19:00",
-"k": "Konzerte",
-"art": "Stimmen, Streicher, Akkordeon"
-},
-{
-"d": "2026-12-13",
-"ti": "Jazz-Brunch",
-"o": "Café Stockwerk",
-"u": "https://www.cafe-stockwerk.at/",
-"k": "Konzerte",
-"art": "Jazz zum Frühstück",
-"t": "11:00",
-"m": [
-"NEU"
-]
-},
-{
-"d": "2026-12-13",
-"ti": "Zhanna Kadyrova: „Origami Deer“",
-"o": "Kunsthaus",
-"k": "Ausstellungen",
-"u": "https://www.museum-joanneum.at/kunsthaus-graz",
-"art": "Performance",
-"t": "14:00",
-"zus": "bis 18:00"
-},
-{
-"d": "2026-12-13",
-"t": "15:00",
-"ti": "La Damnation de Faust",
-"o": "Oper – zum letzten Mal",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-13-150000/?lang=de",
-"k": "Theater & Oper",
-"art": "Berlioz, dramatische Legende",
-"zus": "zum letzten Mal",
-"m": [
-"ZUM LETZTEN MAL"
-]
-},
-{
-"d": "2026-12-13",
-"ti": "Adventkonzert Liedertafel Andritz",
-"o": "Pfarre Andritz",
-"u": "https://kultur.graz.at/kalender/event/1796289917",
-"k": "Konzerte",
-"art": "Männerchor",
-"t": "16:00",
-"p": "Spende"
-},
-{
-"d": "2026-12-13",
-"ti": "Irmi Horn liest Fatma Aydemir",
-"o": "kunstGarten",
-"u": "https://www.kunstgarten.at/",
-"k": "Lesungen & Vorträge",
-"art": "Literatur, Tag der Migrant:innen",
-"t": "16:00",
-"zus": "danach 17:00 Film"
-},
-{
-"d": "2026-12-13",
-"ti": "Kernölamazonen „Kugel & Keks 2“",
-"o": "Kulturzentrum Leibnitz",
-"k": "Kabarett & Kleinkunst",
-"u": "https://leibnitzkult.at/events",
-"art": "Kabarett",
-"t": "16:00",
-"um": true
-},
-{
-"d": "2026-12-13",
+"d": "2026-12-14",
 "t": "16:30",
 "ti": "Klebow & Haas „O Pannenbaum“",
 "o": "Komödie",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-14-193000/?lang=de",
-"auch": [
-"2026-12-14"
-],
 "k": "Kabarett & Kleinkunst",
 "art": "Weihnachtskabarett",
 "zus": "14.12. Karten",
@@ -295,162 +201,18 @@
 ]
 },
 {
-"d": "2026-12-13",
-"t": "17:00",
-"ti": "Happy Birthday, Frank Sinatra!",
-"o": "Margaretenbad",
-"u": "https://www.facebook.com/events/2863658170723660/",
-"m": [
-"NEU"
-],
-"k": "Konzerte",
-"art": "Swing-Hommage zum 111. Geburtstag",
-"zus": "Reservierung empfohlen"
-},
-{
-"d": "2026-12-13",
-"t": "17:00",
-"ti": "„Panoptikum“ – Festkonzert",
-"o": "Greith-Haus",
-"u": "https://www.greith-haus.at/?p=5673",
-"k": "Konzerte",
-"art": "30 Jahre Anton-Halm-Ges.",
-"um": true
-},
-{
-"d": "2026-12-13",
-"t": "17:00",
-"ti": "Adventkonzert Stainzer & Grazer Chor",
-"o": "Schlosskirche Stainz",
-"u": "https://www.stainzeit.at/veranstaltungen-1/2026/adventkonzert",
-"k": "Konzerte",
-"um": true,
-"art": "Chorkonzert"
-},
-{
-"d": "2026-12-13",
-"ti": "Winter Wonderland – Big Band Köflach",
-"o": "Steinhalle Lannach",
-"k": "Konzerte",
-"u": "https://www.steinhalle.at/index.php?showaktuelleveranstaltungen=go",
-"art": "Big Band",
-"t": "17:00",
-"um": true
-},
-{
-"d": "2026-12-13",
+"d": "2026-12-16",
 "t": "18:00",
 "ti": "Sounding Jerusalem „Vorfreude“",
 "o": "Hl. Schutzengel",
 "u": "https://www.soundingjerusalem.com/",
 "auch": [
-"2026-12-16",
 "2026-12-20"
 ],
 "k": "Konzerte",
 "art": "20 Jahre, Advent-Konzertreihe",
 "p": "35–45 €",
 "zus": "auch 16./20.12."
-},
-{
-"d": "2026-12-13",
-"t": "18:00",
-"ti": "From Junk to Music",
-"o": "Graz",
-"u": "https://www.kons-stmk.at/",
-"k": "Konzerte",
-"art": "Fux-Konservatorium"
-},
-{
-"d": "2026-12-13",
-"t": "18:00",
-"ti": "„Dankeschön“ – Ein Abend zu Ehren von Peter Alexander",
-"o": "Congress Graz",
-"k": "Konzerte",
-"u": "https://www.oeticket.com/event/dankeschoen-das-tu-ich-alles-aus-liebe-congress-graz-21475806/",
-"m": [
-"NEU"
-],
-"art": "Peter-Alexander-Hommage"
-},
-{
-"d": "2026-12-13",
-"ti": "GENESIS – Lightshow + Orgel",
-"o": "Herz-Jesu-Kirche",
-"u": "https://www.oeticket.com/event/genesis-lightshow-streichquartett-graz-herz-jesu-kirche-22283145/",
-"k": "Konzerte",
-"art": "Licht & Orgelkonzert",
-"t": "18:00",
-"zus": "auch 18./20./23./27.12."
-},
-{
-"d": "2026-12-13",
-"t": "19:00",
-"ti": "OldSchoolBasterds – Xmas Show",
-"o": "Orpheum",
-"u": "https://www.oeticket.com/event/oldschoolbasterds-vintage-christmas-music-show-orpheum-graz-22411538/",
-"k": "Konzerte",
-"art": "Vintage-Weihnacht"
-},
-{
-"d": "2026-12-13",
-"t": "19:00",
-"ti": "Niko Nagl „Antiheld“",
-"o": "bar28",
-"u": "https://www.oeticket.com/event/niko-nagl-antiheld-bar28-22192808/",
-"k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo"
-},
-{
-"d": "2026-12-13",
-"ti": "Cherubim – ALMA",
-"o": "Minoritensaal",
-"u": "https://styriarte.com/produktionen/cherubim",
-"k": "Konzerte",
-"art": "Stimmen, Streicher, Akkordeon (styriarte)",
-"t": "19:00",
-"zus": "auch 11:00, 16:00"
-},
-{
-"d": "2026-12-13",
-"ti": "3. ADLEND – PaPaJa + ZNUNFT",
-"o": "Die Scherbe",
-"k": "Theater & Oper",
-"u": "https://www.scherbe.com/",
-"art": "Improtheater",
-"t": "19:00",
-"zus": "freiwillige Spende"
-},
-{
-"d": "2026-12-13",
-"t": "19:30",
-"ti": "Polina Bolotova & Friends",
-"o": "Stefaniensaal",
-"u": "https://www.oeticket.com/event/polina-bolotova-friends-meilensteine-congress-graz-21812080/",
-"k": "Konzerte",
-"art": "Geigerin & Weggefährten"
-},
-{
-"d": "2026-12-13",
-"ti": "KEIN.PLATZ.FÜR.JOKER",
-"o": "GOLD & PECH, Höf",
-"u": "https://www.goldundpechmarie.at/event-details/kein-platz-fur-joker-2026-12-13-19-30",
-"k": "Theater & Oper",
-"art": "Theater",
-"t": "19:30",
-"um": true,
-"zus": "auch 18./19./20.12."
-},
-{
-"d": "2026-12-13",
-"t": "20:00",
-"ti": "Dresdner Weihnacht",
-"o": "Pfarrsaal Mariahilf",
-"u": "https://kultur.graz.at/kalender/event/1767778010",
-"k": "Konzerte",
-"art": "Kantaten Graupner, Zelenka, Bach",
-"p": "20–25 €",
-"zus": "20–25 €"
 },
 {
 "d": "2026-12-14",
@@ -632,8 +394,11 @@
 "o": "TaO!",
 "k": "Theater & Oper",
 "u": "https://tao-graz.at/veranstaltungen/kri/",
-"art": "Theater",
-"t": "19:30"
+"art": "Jugendstück, Dramapreis",
+"t": "19:30",
+"m": [
+"NEU"
+]
 },
 {
 "d": "2026-12-15",
@@ -837,7 +602,10 @@
 "o": "Komödie",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-16-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo"
+"art": "Kabarett-Solo",
+"m": [
+"AUSVERKAUFT"
+]
 },
 {
 "d": "2026-12-16",
@@ -1606,7 +1374,7 @@
 "o": "tube's",
 "u": "https://www.tubes-music.at/de/events/momentum1",
 "m": [
-"KARTEN KNAPP"
+"AUSVERKAUFT"
 ],
 "zus": "Zusatzkonzert 20:00",
 "k": "Konzerte",
@@ -6343,6 +6111,67 @@
 "NEU"
 ],
 "art": "Weihnachtskomödie, Bühne"
+},
+{
+"d": "2026-12-15",
+"t": "19:30",
+"ti": "Christmas Special",
+"o": "Kalsdorf bei Graz",
+"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"k": "Konzerte",
+"art": "Weihnachtskonzert",
+"um": true,
+"m": [
+"NEU"
+]
+},
+{
+"d": "2026-12-16",
+"t": "19:00",
+"ti": "Literaturblüten „Give Peace a Chance“",
+"o": "Mehrgenerationenhaus Waltendorf",
+"u": "https://www.meinbezirk.at/graz/veranstaltungen",
+"k": "Lesungen & Vorträge",
+"art": "Lesung",
+"m": [
+"NEU"
+]
+},
+{
+"d": "2026-12-16",
+"t": "16:00",
+"ti": "Weihnachtspunsch im Graz Museum",
+"o": "Graz Museum",
+"u": "https://www.grazmuseum.at/event/weihnachtspunsch-im-graz-museum/",
+"k": "Feste & Partys",
+"art": "Adventtreff"
+},
+{
+"d": "2026-12-16",
+"t": "17:00",
+"ti": "Kuratorenführung „Der Garten“",
+"o": "Landesbibliothek",
+"u": "https://www.landesbibliothek.steiermark.at/cms/ziel/68702487/DE/",
+"k": "Ausstellungen",
+"art": "Führung",
+"auch": [
+"2027-01-13",
+"2027-02-24",
+"2027-03-24",
+"2027-04-28"
+]
+},
+{
+"d": "2026-12-20",
+"t": "20:00",
+"ti": "MOMENTUM – Zusatzkonzert",
+"o": "tube's",
+"u": "https://www.tubes-music.at/de/events/momentum1-2",
+"k": "Konzerte",
+"art": "Jazz-Trio",
+"m": [
+"NEU"
+]
 }
 ]
 }
