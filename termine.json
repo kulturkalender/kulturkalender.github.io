@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-14",
+"stand": "2026-12-15",
 "termine": [
 {
 "d": "2025-04-03",
@@ -11,9 +11,6 @@
 "lauf": true,
 "bis": "2027-02-14",
 "t": "10:00",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "grazmuseumsackstraße"
 },
 {
@@ -49,9 +46,6 @@
 "lauf": true,
 "bis": "2027-04-18",
 "t": "10:00",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "grazmuseumsackstraße"
 },
 {
@@ -177,9 +171,6 @@
 "art": "Ausstellungen",
 "lauf": true,
 "bis": "2027-01-23",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "forumstadtpark"
 },
 {
@@ -247,9 +238,6 @@
 "art": "Ausstellungen",
 "o": "Flughafen Graz Thalerhof",
 "lauf": true,
-"auch": [
-"2026-12-14"
-],
 "ort_id": "flughafengrazthalerhof"
 },
 {
@@ -265,9 +253,6 @@
 "k": "Ausstellungen",
 "lauf": true,
 "art": "Ausstellungen",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "querort"
 },
 {
@@ -295,20 +280,6 @@
 },
 {
 "d": "2026-12-11",
-"ti": "Seiichi Furuya: Mémoires",
-"o": "Camera Austria (Kunsthaus Graz)",
-"u": "https://www.camera-austria.at/",
-"k": "Ausstellungen",
-"art": "Ausstellung (Fotografie)",
-"lauf": true,
-"auch": [
-"2026-12-14"
-],
-"bis": "2026-12-14",
-"ort_id": "cameraaustria"
-},
-{
-"d": "2026-12-11",
 "ti": "Space Race. Outer Spaces",
 "o": "Kunsthaus Graz",
 "u": "https://www.museum-joanneum.at/unser-programm/ausstellungen",
@@ -330,9 +301,6 @@
 ],
 "lauf": true,
 "bis": "2027-03-25",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "galerieschnitzlerundlindsberger"
 },
 {
@@ -347,9 +315,6 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "kunstgarten"
 },
 {
@@ -364,9 +329,6 @@
 ],
 "lauf": true,
 "bis": "2027-02-28",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "graz"
 },
 {
@@ -379,118 +341,7 @@
 "lauf": true,
 "bis": "2026-12-17",
 "t": "09:00",
-"auch": [
-"2026-12-14"
-],
 "ort_id": "quartierleech"
-},
-{
-"d": "2026-12-14",
-"t": "16:30",
-"ti": "Klebow & Haas „O Pannenbaum“",
-"o": "Komödie",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-14-193000/?lang=de",
-"k": "Kabarett & Kleinkunst",
-"art": "Weihnachtskabarett",
-"zus": "14.12. Karten",
-"ort_id": "komoedie"
-},
-{
-"d": "2026-12-14",
-"t": "17:00",
-"ti": "„2027 to come“ – Jahresausklang",
-"o": "Kunsthaus Graz",
-"k": "Feste & Partys",
-"u": "https://www.museum-joanneum.at/kunsthaus-graz",
-"art": "Get-together",
-"m": [
-"NEU"
-],
-"ort_id": "kunsthausgraz"
-},
-{
-"d": "2026-12-14",
-"ti": "KUG Preisträger:innen-Konzert Martha Debelli",
-"o": "Palais Meran",
-"k": "Konzerte",
-"u": "https://www.kug.ac.at/",
-"art": "Klassik, Stipendiat:innen",
-"t": "18:00",
-"zus": "Eintritt frei",
-"ort_id": "palaismeran"
-},
-{
-"d": "2026-12-14",
-"t": "18:00",
-"ti": "Preisträger*innen-Konzert Martha-Debelli-Stipendienwettbewerb",
-"o": "KUG Palais Meran, Florentinersaal",
-"u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
-"k": "Konzerte",
-"art": "Klassik",
-"zus": "Eintritt frei",
-"ort_id": "kugpalaismeran"
-},
-{
-"d": "2026-12-14",
-"t": "18:30",
-"ti": "Rückblick Vogeljahr & Vogelquiz",
-"o": "Studienzentrum Naturkunde",
-"u": "https://www.museum-joanneum.at/unser-programm/kalender",
-"k": "Lesungen & Vorträge",
-"art": "Vortrag",
-"m": [
-"NEU"
-],
-"ort_id": "studienzentrumnaturkunde"
-},
-{
-"d": "2026-12-14",
-"t": "19:00",
-"ti": "Erika Pluhar: Es war einmal. Rückblicke im Hier und Jetzt",
-"o": "Literaturhaus Graz",
-"u": "https://www.literaturhaus-graz.at/veranstaltung/erika-pluhar-es-war-einmal-rueckblicke-im-hier-und-jetzt/",
-"m": [
-"KARTEN KNAPP",
-"NEU"
-],
-"k": "Lesungen & Vorträge",
-"art": "Lesung/Vortrag/Diskussion",
-"zus": "Premiere",
-"ort_id": "literaturhaus"
-},
-{
-"d": "2026-12-14",
-"t": "19:00",
-"ti": "Hell wie Speck | Doppelter Gast",
-"o": "KULTUM - Kulturzentrum bei den Minoriten",
-"u": "https://www.kultum.at/einrichtung/137/kalender/calendar/2591767.html",
-"k": "Konzerte",
-"art": "Lesung/Vortrag/Diskussion",
-"m": [
-"NEU"
-],
-"ort_id": "kultum"
-},
-{
-"d": "2026-12-14",
-"t": "19:00",
-"ti": "Percussion-Klassenabend (Stadler/Brugner-Luiz)",
-"o": "KUG Brandhof 21, Aula",
-"u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
-"k": "Konzerte",
-"art": "Klassik/Percussion",
-"zus": "Eintritt frei",
-"ort_id": "kugbrandhof21"
-},
-{
-"d": "2026-12-14",
-"t": "19:00",
-"ti": "Wild Christmas - Das Weihnachtskonzert der Popularmusik",
-"o": "Postgarage",
-"u": "https://www.postgarage.at/program/wild-christmas-das-weihnachtskonzert-des-fachbereichs-f%C3%BCr-popularmusik-am-jjf-konservatorium_2026-12-14/",
-"k": "Konzerte",
-"art": "Pop-Weihnachtskonzert (JJF)",
-"ort_id": "postgarage"
 },
 {
 "d": "2026-12-14",
@@ -616,7 +467,7 @@
 },
 {
 "d": "2026-12-15",
-"ti": "KUG JazzLive! Weihnachtskonzert",
+"ti": "KUG JazzLive! Weihnachtskonzert – KUG Stage Band & KUG Jazzorchester",
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/kug-stage-band-kug-jazzorchester/",
@@ -678,7 +529,7 @@
 {
 "d": "2026-12-15",
 "t": "19:30",
-"ti": "Gesang & Saxofon – Gershwin meets Renaissance und Barock",
+"ti": "Studienkonzert Gesang & Saxofon: Gershwin meets Renaissance und Barock",
 "o": "KUG Reiterkaserne, Ira-Maniuk-Saal",
 "u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
 "k": "Konzerte",
@@ -700,7 +551,7 @@
 {
 "d": "2026-12-15",
 "ti": "Kri",
-"o": "Theater am Ortweinplatz - TaO",
+"o": "TaO! Theater am Ortweinplatz",
 "k": "Theater & Oper",
 "u": "https://tao-graz.at/veranstaltungen/kri/",
 "art": "Jugendstück, Dramapreis",
@@ -709,7 +560,7 @@
 "NEU"
 ],
 "zus": "einzige Abendvorstellung im Dez.",
-"ort_id": "theateramortweinplatz"
+"ort_id": "tao"
 },
 {
 "d": "2026-12-15",
@@ -812,7 +663,7 @@
 "d": "2026-12-15",
 "t": "20:00",
 "ti": "»I AM FROM AUSTRIA« – Das Update!",
-"o": "Schauraum – Folge 2",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-11-200000-2/?lang=de",
 "auch": [
 "2026-12-30"
@@ -820,7 +671,7 @@
 "k": "Theater & Oper",
 "art": "Satirischer Theaterabend",
 "zus": "auch 30.12., 7.1.",
-"ort_id": "schauraum"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2026-12-16",
@@ -892,7 +743,7 @@
 {
 "d": "2026-12-16",
 "t": "18:00",
-"ti": "A Jazz Christmas – KUG Jazz Collective",
+"ti": "abo@MUMUTH: A Jazz Christmas – KUG Jazz Collective",
 "o": "MUMUTH - Haus für Musik und Musiktheater der Kunstuni Graz",
 "u": "https://www.grazjazz.at/event/a-jazz-christmas-with-the-kug-jazz-collective/",
 "m": [
@@ -1004,21 +855,21 @@
 {
 "d": "2026-12-16",
 "t": "19:30",
-"ti": "Andreas Vitasek „Wie es mir gefällt“",
-"o": "Komödie",
+"ti": "Andreas Vitasek: \"Wie es mir gefällt\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-16-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "AUSVERKAUFT"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "Ein Übertritt (alles auf Ende)",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/ein-uebertritt/",
 "auch": [
 "2026-12-19"
@@ -1042,23 +893,19 @@
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "KI-Pub-Quiz: Chat-Gitti vs. Publikum",
-"o": "Konsole",
+"o": "Schauspielhaus Graz - Konsole",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "k": "Kabarett & Kleinkunst",
-"art": "Quiz-Show",
+"art": "Gemischtes",
 "zus": "auch 8.1.",
-"ort_id": "konsole"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2026-12-16",
 "t": "19:30",
 "ti": "La Bohème",
-"o": "Opernhaus",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://oper-graz.buehnen-graz.com/produktion/la-boheme-2026-05-07t041238/",
-"auch": [
-"2026-12-20",
-"2026-12-27"
-],
 "k": "Theater & Oper",
 "art": "Puccini, Neuproduktion",
 "zus": "auch 20./27.12., 8.1.",
@@ -1255,31 +1102,31 @@
 {
 "d": "2026-12-17",
 "t": "19:00",
-"ti": "Sound in the City",
-"o": "Café Global (AAI)",
+"ti": "Interkultureller Musikstammtisch „Sound in the City“ – Christmas Special",
+"o": "AAI, Café Global, Leechgasse 24",
 "u": "https://www.aai-graz.at/einrichtung/215/aktivitaeten/aktuelles/artikelaktuelles/article/71605.html",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "caféglobal"
+"ort_id": "aai"
 },
 {
 "d": "2026-12-17",
 "t": "19:30",
 "ti": "Big Band Gala Sigi Feigl „A White Christmas“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-17-193000/?lang=de",
 "k": "Konzerte",
 "art": "Bigband-Weihnacht",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-17",
 "t": "19:30",
 "ti": "Die Nashörner",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/die-nashoerner/",
 "k": "Theater & Oper",
 "art": "Ionesco-Klassiker",
@@ -1415,11 +1262,11 @@
 "d": "2026-12-17",
 "t": "20:00",
 "ti": "Prima Facie",
-"o": "Schauraum",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "k": "Theater & Oper",
 "art": "Solo-Justizdrama",
-"ort_id": "schauraum"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2026-12-17",
@@ -1544,7 +1391,7 @@
 {
 "d": "2026-12-18",
 "t": "18:00",
-"ti": "PPCM: Studierende des Klangforum Wien",
+"ti": "Studienkonzert PPCM – Studierende des Klangforum Wien",
 "o": "KUG Brandhof 21, Hermann-Markus-Preßl-Saal",
 "u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
 "k": "Konzerte",
@@ -1573,9 +1420,17 @@
 "art": "Zeitgenössischer Zirkus",
 "zus": "27.12. 15:00/19:00, 29.12. 17:00 u. a.; im Jänner „Secrets“ (Compañía de Circo „Eia“, Österreichpremiere) bis 8.1.",
 "auch": [
+"2026-12-19",
+"2026-12-21",
+"2026-12-22",
+"2026-12-23",
 "2026-12-27",
+"2026-12-28",
 "2026-12-29",
-"2027-01-02"
+"2027-01-02",
+"2027-01-05",
+"2027-01-06",
+"2027-01-07"
 ],
 "m": [
 "PREMIERE",
@@ -1600,27 +1455,15 @@
 {
 "d": "2026-12-18",
 "t": "19:00",
-"ti": "Grand Hotel Schilling & Umami",
-"o": "Club Wakuum, Griesgasse 25",
-"u": "https://www.facebook.com/events/1502341611787647/",
-"m": [
-"NEU"
-],
-"k": "Konzerte",
-"art": "Konzert",
-"ort_id": "wakuum"
-},
-{
-"d": "2026-12-18",
-"t": "19:00",
 "ti": "Karambolage – Rotten To The Core",
 "o": "Club Wakuum, Griesgasse 25",
 "k": "Konzerte",
-"u": "https://www.facebook.com/events/1660720088877080/",
+"u": "https://wakmusic.at/events/karambolage-rotten-to-the-core/",
 "art": "Konzert",
 "m": [
 "NEU"
 ],
+"zus": "mit Insolaze, Miura, Kohma",
 "ort_id": "wakuum"
 },
 {
@@ -1649,8 +1492,8 @@
 },
 {
 "d": "2026-12-18",
-"ti": "ARTrio – Krenek, Volkmann, Schubert",
-"o": "Palais Meran",
+"ti": "Kammermusik: ARTrio (Krenek, Volkmann, Schubert)",
+"o": "Palais Meran, Florentinersaal",
 "k": "Konzerte",
 "u": "https://www.kug.ac.at/",
 "art": "Klaviertrio",
@@ -1729,7 +1572,7 @@
 "d": "2026-12-18",
 "t": "19:30",
 "ti": "Schwarz & Rubey „Liebe“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-18-193000/?lang=de",
 "m": [
 "KARTEN KNAPP",
@@ -1742,7 +1585,7 @@
 "k": "Kabarett & Kleinkunst",
 "art": "Vorpremiere, Kabarett",
 "zus": "auch 19./20.12.",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-18",
@@ -1767,12 +1610,12 @@
 {
 "d": "2026-12-18",
 "t": "20:00",
-"ti": "Game of Death",
-"o": "QUARTIER Theater im Bahnhof",
+"ti": "Game of Death – ein Impro-Solo von Jacob Banigan in englischer Sprache!",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
 "u": "https://www.theater-im-bahnhof.com/de/schedule/event/1332/2026-12-18",
 "k": "Kabarett & Kleinkunst",
 "art": "Impro-Solo Jacob Banigan",
-"ort_id": "quartiertheaterimbahnhof"
+"ort_id": "tib"
 },
 {
 "d": "2026-12-18",
@@ -1824,7 +1667,7 @@
 "d": "2026-12-18",
 "t": "20:30",
 "ti": "Undine geht",
-"o": "Konsole",
+"o": "Schauspielhaus Graz - Konsole",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/undine-geht/",
 "auch": [
 "2026-12-28",
@@ -1833,7 +1676,7 @@
 "k": "Theater & Oper",
 "art": "Bachmann, Solo",
 "zus": "auch 28./30.12.",
-"ort_id": "konsole"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2026-12-18",
@@ -1932,11 +1775,11 @@
 "d": "2026-12-19",
 "t": "19:00",
 "ti": "Die TiB-Weihnachtsfeier",
-"o": "QUARTIER Theater im Bahnhof",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
 "u": "https://www.theater-im-bahnhof.com/de/production/die-tib-weihnachtsfeier",
 "k": "Theater & Oper",
 "art": "Weihnachtsshow",
-"ort_id": "quartiertheaterimbahnhof"
+"ort_id": "tib"
 },
 {
 "d": "2026-12-19",
@@ -1981,7 +1824,7 @@
 {
 "d": "2026-12-19",
 "t": "19:30",
-"ti": "Gesang: Ein musikalisches Potpourri",
+"ti": "Studienkonzert Gesang – Ein musikalisches Potpourri",
 "o": "KUG Palais Meran, Florentinersaal",
 "u": "https://www.kug.ac.at/fileadmin/01_Kunstuniversitaet_Graz/04_Veranstaltungen/SJ202627/Monatsfolder/2026_12_kug_monatsfolder.pdf",
 "k": "Konzerte",
@@ -2093,7 +1936,7 @@
 "d": "2026-12-19",
 "t": "20:00",
 "ti": "Otherland",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-12-200000/?lang=de",
 "auch": [
 "2026-12-29"
@@ -2165,12 +2008,12 @@
 {
 "d": "2026-12-20",
 "t": "16:30",
-"ti": "Erwin Steinhauer „Jingle Bells!“",
-"o": "Komödie",
+"ti": "Erwin Steinhauer: \"JINGLE BELLS! - Die unheiligen drei Könige\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-20-163000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Weihnachtskabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-20",
@@ -2411,16 +2254,16 @@
 "d": "2026-12-21",
 "t": "19:30",
 "ti": "Kammerkonzert 4 »Getanzte Zeiten«",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-21-193000/?lang=de",
 "k": "Konzerte",
 "art": "Kammermusik",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2026-12-21",
 "t": "20:00",
-"ti": "JugendJazzOrchester Steiermark",
+"ti": "KUG JazzLive! Jugend Jazz Orchester Steiermark",
 "o": "WIST / mo.xx, Moserhofgasse 34",
 "u": "https://www.grazjazz.at/event/jugendjazzorchester-steiermark/",
 "k": "Konzerte",
@@ -2442,7 +2285,7 @@
 "d": "2026-12-22",
 "t": "19:30",
 "ti": "»DIE WAFFEN NIEDER!« von Bertha von Suttner",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/die-waffen-nieder/",
 "k": "Theater & Oper",
 "art": "Nach Bertha von Suttner",
@@ -2465,7 +2308,7 @@
 "d": "2026-12-23",
 "t": "18:00",
 "ti": "Das etwas andere Weihnachtskonzert",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "k": "Konzerte",
 "art": "Vesna Petković & Sosamma",
@@ -2570,7 +2413,7 @@
 "d": "2026-12-29",
 "t": "19:30",
 "ti": "Best of Poetry Slam",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/best-of-poetry-slam/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
@@ -2716,7 +2559,7 @@
 "d": "2026-12-31",
 "t": "16:00",
 "ti": "Sprenger & Seberg „Offene Zweierbeziehung“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/kristina-sprenger-gregor-seberg-offene-zweierbeziehung-orpheum-graz-22044451/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
@@ -2726,7 +2569,7 @@
 "d": "2026-12-31",
 "t": "16:30",
 "ti": "Frühere Verhältnisse | Von nun an ging's bergab",
-"o": "Schauspielhaus – Silvester",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "zus": "auch 20:30, 5.1.",
 "k": "Feste & Partys",
@@ -2736,29 +2579,43 @@
 {
 "d": "2026-12-31",
 "t": "16:30",
-"ti": "„Taxi, Taxi“",
-"o": "Komödie – Silvester",
+"ti": "\"Taxi, Taxi\" - Komödie von Ray Conney",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-08-193000/?lang=de",
 "zus": "Silvester, auch 19:30 · 8./9.1.",
 "k": "Theater & Oper",
-"art": "Ray-Cooney-Komödie",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"auch": [
+"2027-01-08",
+"2027-01-09",
+"2027-01-10",
+"2027-01-17",
+"2027-01-21",
+"2027-01-22",
+"2027-01-24",
+"2027-01-29",
+"2027-01-30"
+],
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-31",
 "t": "19:30",
-"ti": "Michael Großschädl „Silvestercocktail“",
-"o": "Orpheum",
+"ti": "Michael Großschädl | \"Silvestercocktail\" | Silvesterkabarett 2026",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/michael-grossschaedl-silvestercocktail-orpheum-graz-22044471/",
 "k": "Kabarett & Kleinkunst",
-"art": "Silvesterkabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
 "d": "2027-01-01",
 "t": "15:00",
-"ti": "Neujahrskonzert »¡España!«",
-"o": "Opernhaus",
+"ti": "Neujahrskonzert: »¡España!«",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://oper-graz.buehnen-graz.com/produktion/espana/",
 "zus": "auch 19:30",
 "k": "Konzerte",
@@ -2917,12 +2774,12 @@
 {
 "d": "2027-01-06",
 "ti": "Neujahrskonzert Landesjugendblasorchester",
-"o": "Stefaniensaal",
+"o": "Grazer Congress - Stefaniensaal",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-06-160000/?lang=de",
-"art": "Blasorchester",
+"art": "Orchesterkonzerte",
 "t": "16:00",
-"ort_id": "stefaniensaal"
+"ort_id": "grazercongress"
 },
 {
 "d": "2027-01-06",
@@ -2990,7 +2847,7 @@
 "d": "2027-01-07",
 "t": "19:00",
 "ti": "Der Schneesturm (Theater Quadrat)",
-"o": "Theaterhaus",
+"o": "Theaterhaus Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/produktion/der-schneesturm/?lang=de",
 "m": [
 "NEU",
@@ -3004,17 +2861,17 @@
 "k": "Theater & Oper",
 "art": "Theaterproduktion, Premiere",
 "zus": "auch 12./15./16.1.",
-"ort_id": "theaterhaus"
+"ort_id": "theaterhausgraz"
 },
 {
 "d": "2027-01-07",
 "t": "19:30",
-"ti": "Neujahrskonzert Girardi Ensemble",
-"o": "Komödie",
+"ti": "Neujahrskonzert Girardi Ensemble Graz",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-07-193000/?lang=de",
 "art": "Neujahrskonzert, Walzer",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-07",
@@ -3111,11 +2968,11 @@
 {
 "d": "2027-01-09",
 "t": "16:00",
-"ti": "Omar Sarsam „STIMMT“",
+"ti": "Omar Sarsam | \"STIMMT\"",
 "o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-09-160000/?lang=de",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 20:00",
 "m": [
 "NEU"
@@ -3295,8 +3152,9 @@
 "o": "Dom im Berg",
 "k": "Konzerte",
 "u": "https://www.grazjazz.at/event/jazz-redoute-ein-fest-der-szene/",
-"art": "Jazz-Fest",
-"t": "20:15",
+"art": "Ball / Gala",
+"t": "20:00",
+"zus": "Beginn: grazjazz 20:00, Ticketzentrum 20:15",
 "ort_id": "domimberg"
 },
 {
@@ -3348,8 +3206,8 @@
 {
 "d": "2027-01-10",
 "t": "20:00",
-"ti": "Discovering Morricone",
-"o": "Orpheum",
+"ti": "Discovering Morricone | Abgesagt",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/discovering-morricone-orpheum-graz-21522470/",
 "m": [
@@ -3427,15 +3285,15 @@
 {
 "d": "2027-01-11",
 "t": "19:30",
-"ti": "Tini Kainrath & Klezmer Reloaded",
-"o": "Theater der Komödie",
+"ti": "Tini Kainrath & Klezmer Reloaded Extended: „Hits von Dylan bis Winehouse“",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-11-193000/?lang=de",
 "art": "Wienerlied & Klezmer",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-11",
@@ -3459,7 +3317,7 @@
 },
 {
 "d": "2027-01-11",
-"ti": "Wir Staatskünstler „Jahresrückblick 2026“",
+"ti": "Wir Staatskünstler | \"Jahresrückblick 2026\"",
 "o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-11-200000/?lang=de",
 "m": [
@@ -3467,7 +3325,7 @@
 "NEU"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Polit-Kabarett",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "ort_id": "orpheum"
 },
@@ -3622,11 +3480,11 @@
 {
 "d": "2027-01-14",
 "t": "19:00",
-"ti": "Next Generation Poetry Slam",
-"o": "TaO!",
+"ti": "Next Generation Poetry Slam – Die Bühne für alle bis 18 Jahre",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/next-generation-poetry-slam/",
 "k": "Lesungen & Vorträge",
-"art": "Poetry Slam (bis 18 J.)",
+"art": "Lesung/Vortrag/Diskussion",
 "zus": "auch 13.5.",
 "ort_id": "tao"
 },
@@ -3660,15 +3518,15 @@
 {
 "d": "2027-01-14",
 "t": "19:30",
-"ti": "Johannes Silberschneider liest Herzmanovsky-Orlando",
-"o": "Theater der Komödie",
+"ti": "Johannes Silberschneider liest Herzmanovsky-Orlando: \"Prinz Hamlet der Osterhase\"",
+"o": "Theater der Komödie Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-14-193000-2/?lang=de",
-"art": "Lesung, skurril",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-14",
@@ -3676,7 +3534,7 @@
 "o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2026-12-18-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Musik-Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "t": "19:30",
 "m": [
 "NEU"
@@ -3782,19 +3640,16 @@
 },
 {
 "d": "2027-01-15",
-"auch": [
-"2027-01-16"
-],
 "t": "19:30",
 "ti": "Dr. Bohl – SOLO",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-15-193000/?lang=de",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-15",
@@ -3967,11 +3822,12 @@
 {
 "d": "2027-01-16",
 "ti": "Axel Milberg „live“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-16-193000-2/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Lesung mit Musik",
-"ort_id": "komoedie"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-17",
@@ -4010,41 +3866,27 @@
 },
 {
 "d": "2027-01-17",
-"t": "20:00",
-"ti": "TBS „Die lustige Spaßtour 2027“",
-"o": "Orpheum",
-"u": "https://www.regioactive.de/location/graz/orpheum-8rC1pThPvm",
-"k": "Kabarett & Kleinkunst",
-"art": "Musik-Comedy, Rock",
-"m": [
-"NEU"
-],
-"ort_id": "orpheum"
-},
-{
-"d": "2027-01-17",
-"ti": "The Butcher Sisters",
-"o": "Orpheum",
+"ti": "The Butcher Sisters – „Die lustige Spaßtour 2027“",
+"o": "Orpheum Graz",
 "k": "Konzerte",
-"u": "https://www.songkick.com/de/concerts/43097661-butcher-sisters-at-orpheum",
-"m": [
-"NEU"
-],
-"art": "Metalcore",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/the-butcher-sisters/",
+"art": "Musik-Comedy, Rock",
+"t": "20:00",
+"zus": "auch Songkick",
 "ort_id": "orpheum"
 },
 {
 "d": "2027-01-18",
 "t": "19:30",
 "ti": "Bandouba – The New Tango",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-18-193000/?lang=de",
 "art": "Konzert (Tango)",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-18",
@@ -4161,14 +4003,14 @@
 "d": "2027-01-20",
 "t": "19:30",
 "ti": "Chmelar & Prokopetz „FÜR und ZWIDER“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-20-193000/?lang=de",
-"art": "Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-20",
@@ -4289,14 +4131,15 @@
 },
 {
 "d": "2027-01-21",
-"ti": "Kernölamazonen – Sie wünschen wir spielen",
-"o": "Orpheum",
-"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"ti": "Kernölamazonen | \"Sie Wünschen, Wir Spielen\"",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/kernoelamazonen-sie-wuenschen-wir-spielen/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
+"t": "20:00",
 "ort_id": "orpheum"
 },
 {
@@ -4317,7 +4160,7 @@
 "d": "2027-01-22",
 "t": "19:30",
 "ti": "Die Enzyklopädie der Toten (LITERATUREN Miniaturen 1)",
-"o": "TaO!",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/die-enzyklopaedie-der-toten/",
 "k": "Lesungen & Vorträge",
 "art": "Theater/Literatur",
@@ -4361,8 +4204,8 @@
 {
 "d": "2027-01-22",
 "ti": "Grazer Bluestage Vol. 10",
-"o": "Orpheum",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/grazer-bluestage-vol-10/",
 "auch": [
 "2027-01-23"
 ],
@@ -4373,7 +4216,7 @@
 "m": [
 "NEU"
 ],
-"ort_id": "orpheum"
+"ort_id": "orpheumextra"
 },
 {
 "d": "2027-01-22",
@@ -4432,13 +4275,14 @@
 {
 "d": "2027-01-22",
 "ti": "Machinal",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/machinal/",
 "m": [
 "PREMIERE"
 ],
 "k": "Theater & Oper",
 "art": "Sophie Treadwell",
+"t": "19:30",
 "ort_id": "schauspielhaus"
 },
 {
@@ -4497,7 +4341,7 @@
 {
 "d": "2027-01-23",
 "ti": "Fritz Karl & Sonare „Ach, Amerika!“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-23-193000-2/?lang=de",
 "art": "Lesung mit Streichquartett",
@@ -4505,7 +4349,7 @@
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-23",
@@ -4563,13 +4407,14 @@
 {
 "d": "2027-01-23",
 "ti": "Rusalka",
-"o": "Oper",
-"u": "https://www.graztourismus.at/en/events/event-calendar/rusalka-antonin-dvorak_evt_11555",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/rusalka/",
 "m": [
 "PREMIERE"
 ],
 "k": "Theater & Oper",
-"art": "Dvořák-Oper",
+"art": "Theater & Oper",
+"t": "19:30",
 "ort_id": "oper"
 },
 {
@@ -4665,6 +4510,7 @@
 "NEU"
 ],
 "art": "Konzert",
+"t": "20:00",
 "ort_id": "orpheumextra"
 },
 {
@@ -4756,14 +4602,15 @@
 {
 "d": "2027-01-26",
 "ti": "Sonny Boys von Neil Simon (szenische Lesung)",
-"o": "Theater der Komödie",
-"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sonny-boys-von-neil-simon/",
 "k": "Lesungen & Vorträge",
-"art": "Lesung/Theater",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-27",
@@ -4812,13 +4659,13 @@
 "m": [
 "NEU"
 ],
-"art": "Konzert",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheumextra"
 },
 {
 "d": "2027-01-27",
 "ti": "Ernst Molden „Einzelgänger“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-27-193000/?lang=de",
 "auch": [
 "2027-01-28"
@@ -4829,7 +4676,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-28",
@@ -4924,13 +4772,14 @@
 {
 "d": "2027-01-28",
 "ti": "Soulful Sofa Songs",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/spielplan/",
 "m": [
 "NEU"
 ],
 "k": "Theater & Oper",
 "art": "Lopičić & Wally",
+"t": "19:30",
 "ort_id": "schauspielhaus"
 },
 {
@@ -4958,18 +4807,8 @@
 "m": [
 "NEU"
 ],
-"art": "Lehrer-Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
-},
-{
-"d": "2027-01-29",
-"t": "20:00",
-"ti": "Sebastian 23 „Zusammenhaltestelle“",
-"o": "Orpheum Extra",
-"k": "Kabarett & Kleinkunst",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-29-200000-2/?lang=de",
-"art": "Poetry-Kabarett",
-"ort_id": "orpheumextra"
 },
 {
 "d": "2027-01-29",
@@ -5107,14 +4946,15 @@
 {
 "d": "2027-01-30",
 "ti": "Inter alia",
-"o": "Schauraum",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/inter-alia/",
 "m": [
 "PREMIERE"
 ],
 "k": "Theater & Oper",
 "art": "Suzie Miller",
-"ort_id": "schauraum"
+"t": "20:00",
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-01-30",
@@ -5177,26 +5017,27 @@
 "m": [
 "NEU"
 ],
-"art": "Stand-up-Comedy",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "ort_id": "orpheumextradomimberg"
 },
 {
 "d": "2027-01-31",
 "ti": "Bernhard Murg & Stefano Bernardin – … bis einer weint!",
-"o": "Theater der Komödie",
-"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/bernhard-murg-und-stefano-bernardin/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"t": "15:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-01",
 "ti": "Szyszkowitz & Sittler „Gut gegen Nordwind“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-01-193000/?lang=de",
 "art": "Szenische Lesung, Liebe",
@@ -5208,7 +5049,7 @@
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-01",
@@ -5236,7 +5077,7 @@
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-01-193000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Impro",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheumextra"
 },
 {
@@ -5308,14 +5149,14 @@
 "d": "2027-02-03",
 "t": "19:30",
 "ti": "Aaron Karl: Beethoven '27 – Nur die Kunst hielt mich zurück",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-03-193000-3/?lang=de",
 "k": "Theater & Oper",
-"art": "Schauspielrevue",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-03",
@@ -5325,10 +5166,10 @@
 ],
 "t": "19:30",
 "ti": "La Bohème",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-03-193000/?lang=de",
 "k": "Theater & Oper",
-"art": "Oper",
+"art": "Theater & Oper",
 "ort_id": "oper"
 },
 {
@@ -5341,10 +5182,10 @@
 ],
 "t": "19:30",
 "ti": "Machinal",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-03-193000-2/?lang=de",
 "k": "Theater & Oper",
-"art": "Theater",
+"art": "Theater/Tanz",
 "ort_id": "schauspielhaus"
 },
 {
@@ -5368,11 +5209,11 @@
 ],
 "t": "20:00",
 "ti": "Inter alia",
-"o": "Schauraum",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-03-200000/?lang=de",
 "k": "Theater & Oper",
-"art": "Theater",
-"ort_id": "schauraum"
+"art": "Theater/Tanz",
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-02-03",
@@ -5411,14 +5252,14 @@
 "d": "2027-02-04",
 "t": "19:30",
 "ti": "Gernot Haas „Vip, Vip, Hurrraa!!!“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-04-193000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-04",
@@ -5490,15 +5331,15 @@
 {
 "d": "2027-02-05",
 "t": "19:30",
-"ti": "Polly Adler „Knietief im Glamour“",
-"o": "Theater der Komödie",
+"ti": "Polly Adler - \"Knietief im Glamour\" mit Angelika Hager, Sona MacDonald und Sigrid Hauser",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-05-193000-3/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-05",
@@ -5526,10 +5367,10 @@
 ],
 "t": "19:30",
 "ti": "Rusalka",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-05-193000/?lang=de",
 "k": "Theater & Oper",
-"art": "Oper",
+"art": "Theater & Oper",
 "zus": "7./14.3. 15:00",
 "ort_id": "oper"
 },
@@ -5560,11 +5401,11 @@
 {
 "d": "2027-02-05",
 "t": "20:00",
-"ti": "Elli Bauer „fAngst?“",
+"ti": "ELLI BAUER | \"fAngst?\"",
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-05-200000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 6.4. (letzte Vorstellung)",
 "ort_id": "orpheumextra"
 },
@@ -5678,21 +5519,21 @@
 {
 "d": "2027-02-06",
 "t": "16:30",
-"ti": "Katerina Jacob „Im Fettnapf steht man meist allein“",
-"o": "Theater der Komödie",
+"ti": "Katerina Jacob: \"Im Fettnapf steht man meist allein\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-06-163000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-06",
 "t": "19:00",
 "ti": "BUKSCH (Angelika Zdesar, Premiere)",
-"o": "Theaterhaus",
+"o": "Theaterhaus Graz",
 "u": "https://theaterhaus.at/event/buksch/",
 "m": [
 "PREMIERE",
@@ -5700,7 +5541,7 @@
 ],
 "k": "Theater & Oper",
 "art": "Theater",
-"ort_id": "theaterhaus"
+"ort_id": "theaterhausgraz"
 },
 {
 "d": "2027-02-06",
@@ -5719,7 +5560,7 @@
 "d": "2027-02-06",
 "t": "19:30",
 "ti": "Frühere Verhältnisse – Von nun an ging's bergab",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-06-193000-2/?lang=de",
 "k": "Theater & Oper",
 "art": "Nestroy & Knef-Songs",
@@ -5795,7 +5636,7 @@
 {
 "d": "2027-02-07",
 "ti": "Simone Kopmajer & Reinhardt Winkler „PURE“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-07-160000/?lang=de",
 "art": "Jazz-Konzert",
@@ -5804,7 +5645,7 @@
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-07",
@@ -5819,9 +5660,9 @@
 },
 {
 "d": "2027-02-07",
-"t": "19:00",
+"t": "20:00",
 "ti": "„Where Are We Now?“ – The World of David Bowie (Benefiz)",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/where-are-we-now-the-world-of-david-bowie-benefizkonzert-fuer-den-hospizverein-steiermark-orpheum-graz-22282398/",
 "m": [
@@ -5844,11 +5685,11 @@
 "d": "2027-02-08",
 "t": "19:30",
 "ti": "Kammerkonzert 6 »Opernstudiokonzert«",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-08-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2027-02-08",
@@ -5901,7 +5742,7 @@
 "d": "2027-02-10",
 "t": "19:30",
 "ti": "A room of one's own (LITERATUREN Miniaturen 2)",
-"o": "TaO!",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/a-room-of-ones-own/",
 "k": "Lesungen & Vorträge",
 "art": "Theater/Literatur",
@@ -5948,14 +5789,14 @@
 "d": "2027-02-11",
 "t": "19:30",
 "ti": "Big Band Gala Sigi Feigl „Dankeschön“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-11-193000/?lang=de",
 "k": "Konzerte",
 "art": "Jazz/Big Band",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-11",
@@ -5967,7 +5808,7 @@
 "o": "Kristallwerk",
 "u": "https://tao-graz.at/veranstaltungen/die-abklaerung/",
 "k": "Theater & Oper",
-"art": "Theater",
+"art": "Theater/Tanz",
 "ort_id": "kristallwerk"
 },
 {
@@ -6012,8 +5853,8 @@
 {
 "d": "2027-02-11",
 "t": "20:00",
-"ti": "10 Jahre Candlelight Ficus",
-"o": "Orpheum",
+"ti": "10 Jahre Candlelight Ficus | Jubiläumskonzert & Album-Release",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/10-jahre-candlelight-ficus-orpheum-graz-22282460/",
 "m": [
@@ -6083,7 +5924,7 @@
 {
 "d": "2027-02-12",
 "ti": "Die Schattenpräsidentinnen",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/die-schattenpraesidentinnen/",
 "m": [
 "PREMIERE"
@@ -6235,7 +6076,7 @@
 "d": "2027-02-14",
 "t": "20:00",
 "ti": "The Spirit of Freddie Mercury",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/the-spirit-of-freddie-mercury-orpheum-graz-21743014/",
 "m": [
@@ -6282,10 +6123,14 @@
 {
 "d": "2027-02-16",
 "ti": "„Vida“ – Nau & Pereyra",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/vida-die-showsensation-aus-argentinien-vida-argentino-nicole-nau-luis-pereyra-mit-company-orpheum-graz-21951749/",
 "k": "Konzerte",
 "art": "Tango-Tanzshow",
+"t": "20:00",
+"m": [
+"NEU"
+],
 "ort_id": "orpheum"
 },
 {
@@ -6397,12 +6242,9 @@
 {
 "d": "2027-02-20",
 "ti": "MiA. „Euphorie & Alltag“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/mia-euphorie-alltag-live-orpheum-graz-21467720/",
-"m": [
-"NEU"
-],
 "art": "Deutschpop",
 "t": "20:00",
 "ort_id": "orpheum"
@@ -6425,16 +6267,16 @@
 "2027-05-23"
 ],
 "t": "16:30",
-"ti": "Stefan Haider „Supplierstunde 2.0 – 30 Jahre“",
-"o": "Theater der Komödie",
+"ti": "Stefan Haider: \"Supplierstunde 2.0 - 30 Jahre Stefan Haider\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-21-163000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
 "zus": "23.5. auch 11:00",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-21",
@@ -6503,7 +6345,7 @@
 {
 "d": "2027-02-24",
 "ti": "Das Lumpenpack",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-24-200000/?lang=de",
 "m": [
@@ -6564,7 +6406,7 @@
 },
 {
 "d": "2027-02-25",
-"ti": "Graz Guitar Festival",
+"ti": "GRAZ GUITAR FESTIVAL 2027",
 "o": "Orpheum Extra",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-25-200000-2/?lang=de",
@@ -6579,13 +6421,13 @@
 "d": "2027-02-25",
 "t": "20:00",
 "ti": "Tricky Niki „20 Jahre“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/tricky-niki-special-edition-20-jahre-tricky-niki-orpheum-graz-21724126/",
 "m": [
 "NEU"
 ],
-"art": "Bauchredner-Comedy",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -6634,16 +6476,16 @@
 {
 "d": "2027-02-26",
 "ti": "Die Nervensäge",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Theater & Oper",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-26-193000-2/?lang=de",
 "m": [
 "PREMIERE"
 ],
-"art": "Komödie",
+"art": "Kabarett/Kleinkunst",
 "zus": "bis Mai",
 "t": "19:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-26",
@@ -6706,13 +6548,14 @@
 {
 "d": "2027-02-26",
 "ti": "Fischer-Z",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.songkick.com/de/concerts/43145035-fischerz-at-orpheum",
 "m": [
 "NEU"
 ],
 "art": "New Wave, Kultband",
+"t": "20:00",
 "ort_id": "orpheum"
 },
 {
@@ -6792,12 +6635,12 @@
 ],
 "t": "19:30",
 "ti": "Die Nervensäge",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-27-193000-2/?lang=de",
 "k": "Theater & Oper",
-"art": "Komödie",
+"art": "Kabarett/Kleinkunst",
 "zus": "teils 16:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-27",
@@ -6837,7 +6680,7 @@
 {
 "d": "2027-02-27",
 "ti": "Norbert Schneider & Band „Werkschau“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/norbert-schneider-band-werkschau-orpheum-graz-21497584/",
 "m": [
@@ -6849,7 +6692,7 @@
 },
 {
 "d": "2027-02-27",
-"ti": "SweetSpot",
+"ti": "Sweet Spot",
 "o": "Orpheum Extra",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-27-200000-2/?lang=de",
@@ -6909,27 +6752,14 @@
 "d": "2027-02-28",
 "t": "16:30",
 "ti": "Maya Hakvoort „Honoring Barbra Streisand“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-02-28-163000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
-},
-{
-"d": "2027-02-28",
-"t": "18:00",
-"ti": "Blue Wings Show 2027 (Tanz, Akrobatik, Gesang)",
-"o": "Theater am Lend",
-"k": "Theater & Oper",
-"u": "https://www.oeticket.com/event/blue-wings-show-2027-theater-am-lend-22388593/",
-"m": [
-"NEU"
-],
-"art": "Tanz & Akrobatik",
-"ort_id": "theateramlend"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-28",
@@ -6944,13 +6774,13 @@
 {
 "d": "2027-02-28",
 "ti": "Scheitz & Schreiweis „Der Lack ist ab!“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/verena-scheitz-tom-schreiweis-der-lack-ist-ab-orpheum-graz-19147865/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "ort_id": "orpheum"
 },
@@ -6982,7 +6812,7 @@
 {
 "d": "2027-03-01",
 "ti": "Ute Lemper „Paris, Paris“",
-"o": "Theater der Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-01-193000/?lang=de",
 "art": "Chansons",
@@ -6991,7 +6821,7 @@
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-02",
@@ -7033,12 +6863,12 @@
 {
 "d": "2027-03-02",
 "t": "19:30",
-"ti": "Ute Lemper singt Marlene Dietrich „Rendezvous mit Marlene“",
-"o": "Komödie",
+"ti": "Ute Lemper singt Marlene Dietrich: \"Rendezvous mit Marlene\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-02-193000/?lang=de",
 "k": "Konzerte",
 "art": "Chanson",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-02",
@@ -7070,11 +6900,11 @@
 ],
 "t": "19:00",
 "ti": "A Room of One's Own",
-"o": "Theaterhaus",
+"o": "Theaterhaus Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-03-190000/?lang=de",
 "k": "Theater & Oper",
-"art": "Theater",
-"ort_id": "theaterhaus"
+"art": "Theater/Tanz",
+"ort_id": "theaterhausgraz"
 },
 {
 "d": "2027-03-03",
@@ -7090,12 +6920,12 @@
 {
 "d": "2027-03-03",
 "t": "19:30",
-"ti": "Franz Posch & Dixielanders Hall",
-"o": "Komödie",
+"ti": "Franz Posch & Dixielanders Hall: \"Die größten Dixie-Hits aus 40 Jahren\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-03-193000/?lang=de",
 "k": "Konzerte",
 "art": "Dixie",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-03",
@@ -7161,12 +6991,12 @@
 {
 "d": "2027-03-04",
 "t": "19:30",
-"ti": "Gudrun Nikodem-Eichenhardt „Die japanische Schreivase“",
-"o": "Komödie",
+"ti": "Gudrun Nikodem-Eichenhardt: „Die japanische Schreivase“",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-04-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-04",
@@ -7267,10 +7097,10 @@
 ],
 "t": "18:00",
 "ti": "Löwenschwester",
-"o": "TaO!",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/loewenschwester/",
 "k": "Theater & Oper",
-"art": "Theater",
+"art": "Theater/Tanz",
 "zus": "13.3. 16:00",
 "ort_id": "tao"
 },
@@ -7364,12 +7194,12 @@
 ],
 "t": "19:30",
 "ti": "Millowitsch, Kremp & Gastdorf „Wie alt bist Du eigentlich?“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-06-193000/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Lesung/Theater",
 "zus": "7.3. 15:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-06",
@@ -7419,21 +7249,21 @@
 "d": "2027-03-08",
 "t": "19:30",
 "ti": "Kammerkonzert 7 »Swinging Opera«",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-08-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2027-03-08",
 "t": "19:30",
-"ti": "Weinzettl & Rudle „Statisten des Wahnsinns“",
-"o": "Komödie",
+"ti": "Weinzettl & Rudle: \"Statisten des Wahnsinns\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-08-193000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-08",
@@ -7469,21 +7299,21 @@
 "d": "2027-03-09",
 "t": "19:30",
 "ti": "Die letzten Tage der Menschlichkeit?",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-09-193000-2/?lang=de",
 "k": "Theater & Oper",
-"art": "Projekt",
+"art": "Theater/Tanz",
 "ort_id": "oper"
 },
 {
 "d": "2027-03-09",
 "t": "19:30",
 "ti": "Niedetzky & Tritscher „DOGS – kabarettistische Lesung“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-09-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-09",
@@ -7501,7 +7331,7 @@
 {
 "d": "2027-03-10",
 "ti": "Geht Gras fühlen! Oder: Eliza",
-"o": "Konsole",
+"o": "Schauspielhaus Graz - Konsole",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/geht-gras-fuehlen-oder-eliza/",
 "m": [
 "PREMIERE"
@@ -7509,7 +7339,7 @@
 "k": "Theater & Oper",
 "art": "Anja M. Wohlfahrt",
 "t": "18:00",
-"ort_id": "konsole"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-03-10",
@@ -7527,25 +7357,12 @@
 {
 "d": "2027-03-10",
 "ti": "Rubey, Grissemann & Stachel „KUNST“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-10-193000/?lang=de",
-"art": "Yasmina Reza, Lesung",
+"art": "Lesung/Vortrag/Diskussion",
 "t": "19:30",
-"ort_id": "komoedie"
-},
-{
-"d": "2027-03-10",
-"ti": "Weare",
-"o": "Orpheum",
-"k": "Konzerte",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-10-200000/?lang=de",
-"m": [
-"NEU"
-],
-"art": "Konzert",
-"t": "20:00",
-"ort_id": "orpheum"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-10",
@@ -7617,12 +7434,12 @@
 {
 "d": "2027-03-11",
 "t": "19:30",
-"ti": "Caroline Athanasiadis „Alles Sirtaki!“",
-"o": "Komödie",
+"ti": "Caroline Athanasiadis: \"Alles Sirtaki!\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-11-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-11",
@@ -7697,10 +7514,10 @@
 "d": "2027-03-12",
 "t": "19:30",
 "ti": "Ein Übertritt (alles auf Ende)",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-12-193000-3/?lang=de",
 "k": "Theater & Oper",
-"art": "Jelinek",
+"art": "Theater/Tanz",
 "ort_id": "schauspielhaus"
 },
 {
@@ -7898,7 +7715,7 @@
 "o": "Dom im Berg",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-13-200000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung mit Musik",
+"art": "Lesung/Vortrag/Diskussion",
 "ort_id": "domimberg"
 },
 {
@@ -7949,11 +7766,11 @@
 ],
 "t": "19:30",
 "ti": "Johannes Silberschneider & Stub'n Tschäss",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-15-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-15",
@@ -8006,12 +7823,12 @@
 {
 "d": "2027-03-16",
 "t": "19:30",
-"ti": "The Cover Girls „Licence to Swing“",
-"o": "Komödie",
+"ti": "The Cover Girls: \"Licence to Swing\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-16-193000/?lang=de",
 "k": "Konzerte",
 "art": "Swing",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-16",
@@ -8051,11 +7868,11 @@
 },
 {
 "d": "2027-03-18",
-"ti": "Alfred Dorfer „GLEICH“",
+"ti": "Alfred Dorfer | \"GLEICH\"",
 "o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-18-193000-3/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "t": "19:30",
 "m": [
 "NEU"
@@ -8075,13 +7892,13 @@
 },
 {
 "d": "2027-03-18",
-"ti": "Stermann & Grissemann „Das Ei ist hart!“",
-"o": "Komödie",
+"ti": "Stermann & Grissemann \"Das Ei ist hart! - Loriots beste Szenen\"",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-18-193000/?lang=de",
 "art": "Loriots beste Szenen",
 "t": "19:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-18",
@@ -8165,12 +7982,12 @@
 {
 "d": "2027-03-19",
 "t": "19:30",
-"ti": "Ina Paule Klink & Band „Weiter“ (Österreich-Premiere)",
-"o": "Komödie",
+"ti": "Ina Paule Klink & Band: \"Weiter\" (Österreich-Premiere)",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-19-193000-3/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-03-19",
@@ -8213,9 +8030,9 @@
 },
 {
 "d": "2027-03-20",
-"t": "19:15",
+"t": "20:00",
 "ti": "Thorsteinn Einarsson „Solstice Tour“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.songkick.com/de/concerts/43268997-thorsteinn-einarsson-at-orpheum",
 "m": [
@@ -8284,7 +8101,7 @@
 },
 {
 "d": "2027-03-25",
-"ti": "Three for Silver",
+"ti": "Three For Silver | Support: Huat",
 "o": "Orpheum Extra",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-03-25-200000/?lang=de",
@@ -8344,11 +8161,11 @@
 },
 {
 "d": "2027-03-31",
-"ti": "Klenk & Reiter „Es wird a Leich' sein“",
-"o": "Orpheum",
+"ti": "Klenk & Reiter | \"Es wird a Leich’ sein\"",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/florian-klenk-christian-reiter-klenk-reiter-es-wird-a-leich-sein-orpheum-graz-21937510/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "ort_id": "orpheum"
 },
@@ -8375,12 +8192,12 @@
 {
 "d": "2027-04-01",
 "t": "19:30",
-"ti": "Andreas Ferner „Bro-Fessor, checkst du!?“",
-"o": "Komödie",
+"ti": "Andreas Ferner: „Bro-Fessor, checkst du!?“",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-01-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-01",
@@ -8452,18 +8269,16 @@
 {
 "d": "2027-04-02",
 "auch": [
-"2027-04-05",
-"2027-04-06",
 "2027-05-13"
 ],
 "t": "19:30",
-"ti": "Andreas Vitasek „Wie es mir gefällt“",
-"o": "Komödie",
+"ti": "Andreas Vitasek: \"Wie es mir gefällt\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-02-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"zus": "auch 6./7.10.2027",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"zus": "5./6.4. waren 2028-Termine (korr. 15.12.2026)",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-02",
@@ -8527,7 +8342,7 @@
 {
 "d": "2027-04-03",
 "ti": "Anleitung ein anderer zu werden",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/anleitung-ein-anderer-zu-werden/",
 "m": [
 "PREMIERE"
@@ -8561,7 +8376,7 @@
 {
 "d": "2027-04-03",
 "ti": "Monster's Paradise",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-03-193000/?lang=de",
 "m": [
 "PREMIERE"
@@ -8583,7 +8398,7 @@
 "d": "2027-04-03",
 "t": "20:00",
 "ti": "Hanka Paldum „Sevdah Je Ljubav“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-03-200000-2/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
@@ -8633,7 +8448,8 @@
 "m": [
 "NEU"
 ],
-"art": "Konzert",
+"art": "Elektronische Musik",
+"t": "20:00",
 "ort_id": "domimberg"
 },
 {
@@ -8665,39 +8481,36 @@
 "o": "Orpheum Extra",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-04-200000/?lang=de",
-"m": [
-"NEU"
-],
-"art": "Pop-Sängerin",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheumextra"
 },
 {
 "d": "2027-04-05",
 "t": "19:30",
 "ti": "Kammerkonzert 8 »Progressive Tradition«",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-05-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2027-04-05",
 "t": "20:00",
-"ti": "WienOida!",
+"ti": "WienOida! LIVE",
 "o": "Dom im Berg",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-05-200000/?lang=de",
 "m": [
 "NEU"
 ],
-"art": "Wienerlied-Pop",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "domimberg"
 },
 {
 "d": "2027-04-06",
 "ti": "Der Herr Karl",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-06-193000/?lang=de",
 "art": "Qualtinger-Klassiker",
@@ -8711,12 +8524,12 @@
 {
 "d": "2027-04-06",
 "ti": "Der Nino aus Wien",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-06-193000-3/?lang=de",
 "art": "Liedermacher",
 "t": "19:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-06",
@@ -8747,18 +8560,18 @@
 {
 "d": "2027-04-07",
 "t": "19:30",
-"ti": "Gerald Fleischhacker „ALTER NICER MANN“",
-"o": "Komödie",
+"ti": "Gerald Fleischhacker: \"ALTER NICER MANN\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-07-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 25.11.2027",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-07",
 "ti": "Dubioza Kolektiv",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-07-200000/?lang=de",
 "m": [
@@ -8770,7 +8583,7 @@
 },
 {
 "d": "2027-04-07",
-"ti": "Wiener Blond",
+"ti": "Wiener Blond & Band",
 "o": "Dom im Berg",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-07-200000-2/?lang=de",
@@ -8839,25 +8652,25 @@
 {
 "d": "2027-04-08",
 "ti": "F. Zawrel – Gastspiel",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "k": "Theater & Oper",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-08-193000-3/?lang=de",
 "m": [
 "AUSVERKAUFT"
 ],
-"art": "Theater",
+"art": "Theater/Tanz",
 "t": "19:30",
 "ort_id": "schauspielhaus"
 },
 {
 "d": "2027-04-08",
 "t": "19:30",
-"ti": "Gernot Haas „Esoderrisch“",
-"o": "Komödie",
+"ti": "Gernot Haas: Esoderrisch - Zum Totlachen und Reinkarnieren",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-08-193000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-08",
@@ -8888,11 +8701,11 @@
 {
 "d": "2027-04-09",
 "t": "20:00",
-"ti": "Abdul Kader Chahin „Ehrenlos“",
+"ti": "Abdul Kader Chahin | \"Ehrenlos\"",
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-09-200000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheumextra"
 },
 {
@@ -8959,7 +8772,7 @@
 "d": "2027-04-10",
 "t": "19:30",
 "ti": "Best of Poetry Slam",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-10-193000-3/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Poetry Slam",
@@ -8982,7 +8795,7 @@
 {
 "d": "2027-04-10",
 "ti": "Sehr schön und sehr tot",
-"o": "Schauraum",
+"o": "Schauspielhaus Graz - Schauraum",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/sehr-schoen-und-sehr-tot/",
 "m": [
 "PREMIERE"
@@ -8994,7 +8807,7 @@
 "2027-04-14",
 "2027-04-15"
 ],
-"ort_id": "schauraum"
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-04-10",
@@ -9035,7 +8848,7 @@
 {
 "d": "2027-04-11",
 "ti": "Monika Roscher Bigband",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.songkick.com/de/concerts/43300559-monika-roscher-bigband-at-orpheum-graz-minoritensaal-and-andrakirche",
 "m": [
@@ -9048,12 +8861,12 @@
 {
 "d": "2027-04-12",
 "t": "19:30",
-"ti": "Nina Proll & Trio de Salón „Lieder eines armen Mädchens“",
-"o": "Komödie",
+"ti": "Nina Proll & Trio de Salón: \"Lieder eines armen Mädchens“",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-12-193000/?lang=de",
 "k": "Konzerte",
 "art": "Liederabend",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-13",
@@ -9081,11 +8894,11 @@
 {
 "d": "2027-04-13",
 "t": "20:00",
-"ti": "Barbara Blaha „Funkenschwestern“",
-"o": "Orpheum",
+"ti": "Barbara Blaha | \"Funkenschwestern\"",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-13-200000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Lesung/Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -9113,12 +8926,12 @@
 {
 "d": "2027-04-14",
 "t": "19:30",
-"ti": "Dirk Stermann „20 Spritzer bis Amstetten“",
-"o": "Komödie",
+"ti": "Dirk Stermann: \"20 Spritzer bis Amstetten\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-14-193000-3/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-14",
@@ -9141,7 +8954,7 @@
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-14-200000-3/?lang=de",
 "k": "Konzerte",
-"art": "Pop",
+"art": "Musik",
 "ort_id": "orpheumextra"
 },
 {
@@ -9160,7 +8973,7 @@
 "d": "2027-04-14",
 "t": "20:00",
 "ti": "Stefan Verra „Konfliktlöser Körpersprache“ (Vortrag)",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://www.oeticket.com/event/stefan-verra-konfliktloeser-koerpersprache-orpheum-graz-21369830/",
 "m": [
@@ -9186,11 +8999,11 @@
 "d": "2027-04-15",
 "t": "19:30",
 "ti": "Birgit Denk & Die Novaks",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-15-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett/Musik",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-15",
@@ -9223,7 +9036,7 @@
 {
 "d": "2027-04-15",
 "ti": "Christian Steiffen",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-15-200000/?lang=de",
 "m": [
@@ -9271,7 +9084,7 @@
 {
 "d": "2027-04-16",
 "ti": "Poxrucker Sisters",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-16-193000-3/?lang=de",
 "m": [
@@ -9364,12 +9177,12 @@
 {
 "d": "2027-04-17",
 "ti": "Tim Fischer „CHANSONS“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-17-193000/?lang=de",
-"art": "Chanson",
+"art": "Lesung/Vortrag/Diskussion",
 "t": "19:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-17",
@@ -9391,7 +9204,7 @@
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-17-200000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung mit Musik",
+"art": "Lesung/Vortrag/Diskussion",
 "ort_id": "orpheumextra"
 },
 {
@@ -9441,12 +9254,12 @@
 {
 "d": "2027-04-18",
 "t": "16:30",
-"ti": "Jörg Hartmann „Der Lärm des Lebens“",
-"o": "Komödie",
+"ti": "Jörg Hartmann: \"Der Lärm des Lebens\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-18-163000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-18",
@@ -9461,12 +9274,12 @@
 {
 "d": "2027-04-19",
 "t": "19:30",
-"ti": "Flo & Wisch „15 – Das Jubiläumsprogramm“",
-"o": "Komödie",
+"ti": "Flo & Wisch: \"15 - Das Jubiläumsprogramm\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-19-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-19",
@@ -9485,11 +9298,11 @@
 "d": "2027-04-20",
 "t": "19:30",
 "ti": "Max Simonischek & Simone Kopmajer „Walser meets Jazz“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-20-193000/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Lesung mit Jazz",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-20",
@@ -9498,7 +9311,7 @@
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-20-200000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
+"art": "Lesung/Vortrag/Diskussion",
 "ort_id": "orpheumextra"
 },
 {
@@ -9552,11 +9365,11 @@
 "d": "2027-04-22",
 "t": "19:30",
 "ti": "Big Band Gala Sigi Feigl „Fat Man Boogie“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-22-193000/?lang=de",
 "k": "Konzerte",
 "art": "Big Band",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-22",
@@ -9567,16 +9380,16 @@
 ],
 "t": "19:30",
 "ti": "Das große Verschwinden",
-"o": "TaO!",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/das-grosse-verschwinden/",
 "k": "Theater & Oper",
-"art": "Theater",
+"art": "Theater/Tanz",
 "ort_id": "tao"
 },
 {
 "d": "2027-04-22",
-"ti": "Sonderkonzert »Götterfunken!«",
-"o": "Oper",
+"ti": "Sonderkonzert: »Götterfunken!«",
+"o": "Oper Graz - Hauptbühne",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-22-193000-2/?lang=de",
 "art": "Beethoven 9",
@@ -9597,7 +9410,7 @@
 {
 "d": "2027-04-22",
 "ti": "Wuthering Heights | Sturmhöhe",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/wuthering-heights-i-sturmhoehe/",
 "m": [
 "PREMIERE"
@@ -9674,9 +9487,6 @@
 },
 {
 "d": "2027-04-24",
-"auch": [
-"2027-04-25"
-],
 "t": "19:30",
 "ti": "„Maskerade“ (Theater)",
 "o": "Theater am Lend",
@@ -9685,8 +9495,8 @@
 "m": [
 "NEU"
 ],
-"art": "Theater",
-"ort_id": "theateramlend"
+"art": "Theater/Tanz",
+"ort_id": "tal"
 },
 {
 "d": "2027-04-25",
@@ -9702,13 +9512,13 @@
 {
 "d": "2027-04-25",
 "t": "16:00",
-"ti": "Johann von Bülow & Walter Sittler „Ich gebe Ihnen mein Ehrenwort!“",
-"o": "Komödie",
+"ti": "Johann von Bülow & Walter Sittler: »Ich gebe Ihnen mein Ehrenwort!«",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-25-160000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
+"art": "Lesung/Vortrag/Diskussion",
 "zus": "auch 19:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-25",
@@ -9725,11 +9535,11 @@
 "d": "2027-04-26",
 "t": "19:30",
 "ti": "Alegre Corrêa TRÍADE",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-26-193000-2/?lang=de",
 "k": "Konzerte",
-"art": "Jazz",
-"ort_id": "komoedie"
+"art": "Musik",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-26",
@@ -9747,7 +9557,7 @@
 "d": "2027-04-27",
 "t": "19:30",
 "ti": "Graz is Wöd!",
-"o": "Oper Graz",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-27-193000-2/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
@@ -9763,12 +9573,12 @@
 ],
 "t": "19:30",
 "ti": "Kernölamazonen „20 Jahre Liebe & Kernöl“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-27-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 8./9.10.2027",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-27",
@@ -9839,11 +9649,11 @@
 ],
 "t": "19:30",
 "ti": "Wencke Myhre pur! – Wohnzimmerkonzert",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-29-193000-3/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-04-29",
@@ -9985,12 +9795,12 @@
 ],
 "t": "19:30",
 "ti": "Christian Kohlund & Ina Paule Klink „Lebensblues 2027“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-01-193000/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Konzert/Lesung",
 "zus": "2.5. 16:30",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-05-01",
@@ -10017,12 +9827,12 @@
 {
 "d": "2027-05-03",
 "t": "19:30",
-"ti": "Hahn singt Kreisler „Taubenvergiften für Fortgeschrittene“",
-"o": "Komödie",
+"ti": "Hahn singt Kreisler: \"Taubenvergiften für Fortgeschrittene\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-03-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-05-03",
@@ -10063,7 +9873,7 @@
 "d": "2027-05-05",
 "t": "20:00",
 "ti": "Wir4 – Bär, Lux, Fendrich, Stampfer „15 Jahre“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/wir4-baer-lux-h-fendrich-stampfer-wir4-15-jahre-jubilaeumstour-27-orpheum-graz-22050442/",
 "m": [
@@ -10098,7 +9908,7 @@
 },
 {
 "d": "2027-05-06",
-"ti": "Boots On",
+"ti": "Boots On! – The Best Of Nashville",
 "o": "Orpheum Extra",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-06-200000/?lang=de",
@@ -10137,7 +9947,7 @@
 {
 "d": "2027-05-08",
 "ti": "Voyager Golden Records",
-"o": "Schauspielhaus",
+"o": "Schauspielhaus Graz - Hauptbühne",
 "u": "https://schauspielhaus-graz.buehnen-graz.com/produktion/voyager-golden-records/",
 "m": [
 "PREMIERE"
@@ -10180,12 +9990,12 @@
 {
 "d": "2027-05-09",
 "t": "16:30",
-"ti": "Paul Sommersguter „Halbzeit“",
-"o": "Komödie",
+"ti": "Paul Sommersguter: \"Halbzeit - Staunen für Fortgeschrittene\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-09-163000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-05-10",
@@ -10266,37 +10076,24 @@
 {
 "d": "2027-05-12",
 "t": "20:00",
-"ti": "Dr. Bohl – Solo",
+"ti": "Dr.Bohl | \"SOLO\"",
 "o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-12-200000-2/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
 "ort_id": "orpheum"
 },
 {
-"d": "2027-05-12",
-"ti": "Onk Lou",
-"o": "Orpheum Extra",
-"k": "Kabarett & Kleinkunst",
-"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-12-200000/?lang=de",
-"m": [
-"NEU"
-],
-"art": "Singer-Songwriter",
-"t": "20:00",
-"ort_id": "orpheumextra"
-},
-{
 "d": "2027-05-13",
 "t": "19:00",
-"ti": "Next Generation Poetry Slam",
-"o": "TaO!",
+"ti": "Next Generation Poetry Slam – Die Bühne für alle bis 18 Jahre",
+"o": "TaO! Theater am Ortweinplatz",
 "u": "https://tao-graz.at/veranstaltungen/next-generation-poetry-slam/",
 "k": "Lesungen & Vorträge",
-"art": "Poetry Slam",
+"art": "Lesung/Vortrag/Diskussion",
 "ort_id": "tao"
 },
 {
@@ -10549,18 +10346,18 @@
 {
 "d": "2027-05-22",
 "ti": "Hochmair & Sonare „Taugenichts“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "k": "Lesungen & Vorträge",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-22-160000-2/?lang=de",
 "art": "Lesung mit Musik",
 "zus": "16:00 und 19:30",
 "t": "16:00",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-05-22",
 "ti": "Elektra",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-22-193000/?lang=de",
 "m": [
 "PREMIERE"
@@ -10633,19 +10430,19 @@
 "d": "2027-05-24",
 "t": "19:30",
 "ti": "Kammerkonzert 9 »Facettenreiche Romantik«",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-24-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2027-05-25",
-"ti": "Klaus Eckel „Es war mir eine Vorfreude“",
-"o": "Orpheum",
+"ti": "Klaus Eckel | \"Es war mir eine Vorfreude\"",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-25-193000/?lang=de",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 26.5.",
 "t": "19:30",
 "auch": [
@@ -10703,14 +10500,14 @@
 {
 "d": "2027-05-27",
 "t": "20:00",
-"ti": "Tutty Tran „Wok-Life-Balance“",
-"o": "Orpheum",
+"ti": "Tutty Tran | \"Wok-Life-Balance”",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/tutty-tran-wok-life-balance-orpheum-graz-21963937/",
 "m": [
 "NEU"
 ],
-"art": "Stand-up-Comedy",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -10724,8 +10521,8 @@
 },
 {
 "d": "2027-05-28",
-"ti": "Bibiza",
-"o": "Kasemattenbühne",
+"ti": "Bibiza | Ausverkauft",
+"o": "Schloßbergbühne Kasematten",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-28-200000/?lang=de",
 "m": [
@@ -10734,13 +10531,13 @@
 ],
 "art": "Wiener Pop",
 "t": "20:00",
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-05-29",
 "t": "20:00",
 "ti": "LEMO „höchst persönlich“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-05-29-200000/?lang=de",
 "m": [
@@ -10752,14 +10549,15 @@
 {
 "d": "2027-05-29",
 "ti": "Camo & Krooked Open Air Tour 2027",
-"o": "Kasematten",
-"u": "https://fm4.orf.at/termine",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/camo-krooked-2/",
 "k": "Konzerte",
-"art": "Konzert",
+"art": "Elektronische Musik",
 "m": [
 "NEU"
 ],
-"ort_id": "kasematten"
+"t": "20:00",
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-05-31",
@@ -10808,7 +10606,7 @@
 "d": "2027-06-03",
 "t": "20:00",
 "ti": "Pippo Pollina",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/pippo-pollina-solo-in-concerto-orpheum-graz-22464820/",
 "k": "Konzerte",
 "art": "Liedermacher",
@@ -10867,10 +10665,10 @@
 {
 "d": "2027-06-06",
 "ti": "Così fan tutte",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "k": "Theater & Oper",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-06-06-180000/?lang=de",
-"art": "Mozart-Oper",
+"art": "Theater & Oper",
 "m": [
 "PREMIERE"
 ],
@@ -10900,7 +10698,7 @@
 "d": "2027-06-09",
 "t": "19:30",
 "ti": "Traumschiff Graz",
-"o": "Oper Graz",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-06-09-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
 "art": "Musik/Kabarett",
@@ -10923,7 +10721,7 @@
 "d": "2027-06-10",
 "t": "19:00",
 "ti": "RIAN „Alltagsgeschichten“",
-"o": "Kasemattenbühne",
+"o": "Schloßbergbühne Kasematten",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/rian-alltagsgeschichten-tour-2027-kasemattenbuehne-22508065/",
 "m": [
@@ -10933,7 +10731,7 @@
 "auch": [
 "2027-06-11"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-06-11",
@@ -11000,15 +10798,15 @@
 {
 "d": "2027-06-13",
 "t": "20:00",
-"ti": "Philipp Hochmair „Hochmair wo bist du?“",
-"o": "Kasemattenbühne",
+"ti": "Philipp Hochmair | \"Hochmair, wo bist du?\"",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/philipp-hochmair-hochmair-wo-bist-du-kasemattenbuehne-22527629/",
 "k": "Lesungen & Vorträge",
 "art": "Theater/Lesung",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-06-14",
@@ -11062,20 +10860,20 @@
 "d": "2027-06-21",
 "t": "19:30",
 "ti": "Opernstudiokonzert",
-"o": "Oper Spiegelfoyer",
+"o": "Oper Graz - Spiegelfoyer",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-06-21-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "operspiegelfoyer"
+"ort_id": "oper"
 },
 {
 "d": "2027-06-22",
 "t": "19:30",
 "ti": "Berlin Comedian Harmonists",
-"o": "Oper Graz",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-06-22-193000/?lang=de",
 "k": "Konzerte",
-"art": "Konzert",
+"art": "Theater/Tanz",
 "m": [
 "NEU"
 ],
@@ -11107,14 +10905,14 @@
 "m": [
 "NEU"
 ],
-"art": "Comedy, Open Air",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "schlossbergbühnekasematten"
 },
 {
 "d": "2027-06-26",
 "t": "19:30",
-"ti": "Abschlusskonzert »Fantastique!«",
-"o": "Oper",
+"ti": "Abschlusskonzert: »Fantastique!«",
+"o": "Oper Graz - Hauptbühne",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-06-26-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
@@ -11249,11 +11047,11 @@
 "d": "2027-07-09",
 "t": "20:00",
 "ti": "Die italienische Nacht",
-"o": "Kasematten",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-07-09-200000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "kasematten"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-11",
@@ -11270,14 +11068,14 @@
 "d": "2027-07-11",
 "t": "20:00",
 "ti": "Boris Bukowski mit Band",
-"o": "Kasemattenbühne",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/boris-bukowski-mit-band-kasemattenbuehne-22451782/",
 "k": "Konzerte",
 "art": "Austropop",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-12",
@@ -11291,8 +11089,8 @@
 },
 {
 "d": "2027-07-12",
-"ti": "Thomas Gansch",
-"o": "Kasemattenbühne",
+"ti": "Thomas Gansch Blasmusik Supergroup",
+"o": "Schloßbergbühne Kasematten",
 "k": "Konzerte",
 "u": "https://www.songkick.com/de/concerts/43323151-thomas-gansch-at-kasemattenbuhne",
 "m": [
@@ -11300,20 +11098,20 @@
 ],
 "art": "Blasmusik-Jazz",
 "t": "20:00",
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-14",
 "t": "20:00",
-"ti": "Simone Kopmajer & Viktor Gernot „You Wonderful You“",
-"o": "Kasemattenbühne",
+"ti": "Simone Kopmajer & Viktor Gernot | \"You Wonderful You\"",
+"o": "Schloßbergbühne Kasematten",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-07-14-200000/?lang=de",
 "m": [
 "NEU"
 ],
 "art": "Jazz & Swing, Duo",
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-15",
@@ -11356,11 +11154,11 @@
 "d": "2027-07-18",
 "t": "19:00",
 "ti": "Cinematic Strings – Die große Filmmusikgala",
-"o": "Kasematten",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-07-18-190000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "kasematten"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-20",
@@ -11407,14 +11205,14 @@
 "d": "2027-07-27",
 "t": "20:00",
 "ti": "folkshilfe „BUNT Tour“",
-"o": "Kasemattenbühne",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/folkshilfe-bunt-tour-kasemattenbuehne-22455953/",
 "k": "Konzerte",
 "art": "Mundart-Pop",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-28",
@@ -11447,14 +11245,14 @@
 "d": "2027-07-29",
 "t": "19:30",
 "ti": "Broilers",
-"o": "Kasemattenbühne",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/broilers-banda-live-kasemattenbuehne-22451524/",
 "k": "Konzerte",
 "art": "Punkrock",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-30",
@@ -11489,7 +11287,7 @@
 "d": "2027-08-07",
 "t": "20:00",
 "ti": "The Sons of Buena Vista",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/the-sons-of-buena-vista-orpheum-graz-22490745/",
 "k": "Konzerte",
 "art": "Son Cubano",
@@ -11567,39 +11365,39 @@
 "d": "2027-08-14",
 "t": "18:00",
 "ti": "Pink Floyd's The Wall – Live in Concert",
-"o": "Kasematten",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-08-14-180000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
 "zus": "auch 21:00 Dark Side of the Moon",
-"ort_id": "kasematten"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-08-15",
 "t": "20:00",
-"ti": "The Music of Hans Zimmer & Others",
-"o": "Kasematten",
+"ti": "The Music of Hans Zimmer & Others – A Celebration of Film Music",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-08-15-200000/?lang=de",
 "k": "Konzerte",
 "art": "Filmmusik",
 "zus": "auch 16:00 Herr der Ringe-Konzert",
-"ort_id": "kasematten"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-08-18",
 "t": "19:30",
-"ti": "Gernot Kulis „Ich kann nicht anders“",
-"o": "Kasematten",
+"ti": "Gernot Kulis | \"Ich kann nicht anders\"",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-08-18-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 19.10. Orpheum",
-"ort_id": "kasematten"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-08-28",
 "ti": "Metal On The Hill 2027",
-"o": "Graz, Schlossberg",
+"o": "Schloßbergbühne Kasematten",
 "k": "Festivals",
 "u": "https://www.songkick.com/de/festivals/1550019-metal-on-the-hill/id/43497314-metal-on-the-hill-2027",
 "m": [
@@ -11607,7 +11405,7 @@
 ],
 "art": "Metal-Festival",
 "t": "14:00",
-"ort_id": "graz"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-09-01",
@@ -11722,12 +11520,12 @@
 {
 "d": "2027-09-25",
 "t": "19:30",
-"ti": "Stefan Haider „Director's Cut“",
-"o": "Komödie",
+"ti": "Stefan Haider: \"Director's Cut\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-09-25-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-09-29",
@@ -11799,14 +11597,14 @@
 {
 "d": "2027-10-07",
 "t": "19:30",
-"ti": "Lydia Prenner-Kasper „Haltbar-MILF“",
-"o": "Orpheum",
+"ti": "Lydia Prenner-Kasper | \"Haltbar-MILF\"",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/lydia-prenner-kasper-haltbar-milf-orpheum-graz-22310402/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -11823,14 +11621,14 @@
 {
 "d": "2027-10-07",
 "t": "20:00",
-"ti": "Fabio Landert „Softe Zerstörung“",
+"ti": "Fabio Landert | \"Softe Zerstörung\"",
 "o": "Dom im Berg",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/fabio-landert-softe-zerstoerung-dom-im-berg-22311378/",
 "m": [
 "NEU"
 ],
-"art": "Stand-up-Comedy",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "domimberg"
 },
 {
@@ -11919,11 +11717,11 @@
 {
 "d": "2027-10-12",
 "t": "19:30",
-"ti": "Michael Buchinger „Zutiefst oberflächlich“",
-"o": "Orpheum",
+"ti": "Michael Buchinger | \"Zutiefst oberflächlich\"",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-10-12-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -11965,7 +11763,7 @@
 "d": "2027-10-14",
 "t": "20:00",
 "ti": "Marten „Immer weiter leben – Das große Finale“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/marten-immer-weiter-leben-das-grosse-finale-orpheum-graz-22326604/",
 "m": [
@@ -11991,7 +11789,7 @@
 "d": "2027-10-16",
 "t": "18:00",
 "ti": "Mellow „Feel the Magic!“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/mellow-feel-the-magic-orpheum-graz-22128428/",
 "m": [
@@ -12054,11 +11852,11 @@
 "d": "2027-10-22",
 "t": "19:30",
 "ti": "OldSchoolBasterds „Vintage Music – spotlight on 50s“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-10-22-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-10-22",
@@ -12139,24 +11937,24 @@
 "d": "2027-10-27",
 "t": "20:00",
 "ti": "DAME „20 Jahre“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.songkick.com/de/concerts/43490407-dame-at-orpheum",
 "m": [
 "NEU"
 ],
-"art": "Rap",
+"art": "Musik",
 "ort_id": "orpheum"
 },
 {
 "d": "2027-10-29",
 "t": "19:30",
-"ti": "Thomas Maurer „Im falschen Film“",
-"o": "Komödie",
+"ti": "Thomas Maurer: \"Im falschen Film\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-10-29-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-10-29",
@@ -12174,7 +11972,7 @@
 {
 "d": "2027-10-29",
 "ti": "Eisbrecher",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-10-29-200000/?lang=de",
 "m": [
@@ -12197,7 +11995,7 @@
 {
 "d": "2027-10-31",
 "ti": "Angelo Branduardi",
-"o": "Oper",
+"o": "Oper Graz - Hauptbühne",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-10-31-193000/?lang=de",
 "m": [
@@ -12210,22 +12008,22 @@
 {
 "d": "2027-11-02",
 "t": "20:00",
-"ti": "Julia Brandner „Calm Your Tits“",
+"ti": "Julia Brandner | \"Calm Your Tits\"",
 "o": "Orpheum Extra",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-02-200000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheumextra"
 },
 {
 "d": "2027-11-03",
 "t": "19:30",
-"ti": "Martin Kosch „Männerpause“",
-"o": "Komödie",
+"ti": "Martin Kosch: \"Männerpause\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-03-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-11-03",
@@ -12255,7 +12053,7 @@
 {
 "d": "2027-11-05",
 "ti": "Caro Fux",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-05-200000/?lang=de",
 "m": [
@@ -12279,7 +12077,7 @@
 {
 "d": "2027-11-07",
 "ti": "Buntspecht",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-07-200000/?lang=de",
 "m": [
@@ -12292,12 +12090,12 @@
 {
 "d": "2027-11-10",
 "t": "19:30",
-"ti": "Boris Bukowski „Privat“",
-"o": "Komödie",
+"ti": "Boris Bukowski: \"Privat\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-10-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-11-11",
@@ -12317,14 +12115,14 @@
 "d": "2027-11-11",
 "t": "20:00",
 "ti": "Souly „Bassbaby Tour“",
-"o": "Kasemattenbühne",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/souly-bassbaby-tour-2027-kasemattenbuehne-22494485/",
 "k": "Konzerte",
-"art": "Rap",
+"art": "Musik",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-11-13",
@@ -12430,7 +12228,7 @@
 "d": "2027-11-21",
 "t": "19:30",
 "ti": "„250 Jahre Die Hektiker – Die Leser Show“",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/250-jahre-die-hektiker-die-leser-show-orpheum-graz-22302184/",
 "m": [
@@ -12446,7 +12244,7 @@
 "o": "Dom im Berg",
 "u": "https://www.oeticket.com/event/fabian-koester-reporter-fast-ohne-grenzen-dom-im-berg-22520496/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
@@ -12455,12 +12253,12 @@
 {
 "d": "2027-11-24",
 "t": "19:30",
-"ti": "Lucas Fendrich & Band „Lucas kommt!“",
-"o": "Komödie",
+"ti": "Lucas Fendrich & Band: \"Lucas kommt!\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-24-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-11-25",
@@ -12501,7 +12299,7 @@
 "d": "2027-11-25",
 "t": "20:00",
 "ti": "Mr. Yasin „Hypnose“ (Show)",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "k": "Konzerte",
 "u": "https://www.oeticket.com/event/mr-yasin-hypnose-was-wenn-es-doch-funktioniert-orpheum-graz-21680330/",
 "m": [
@@ -12513,12 +12311,12 @@
 {
 "d": "2027-11-26",
 "t": "19:30",
-"ti": "Cornelius Obonya „Die Hölle im Himmel“ – Heiteres von Fritz Grünbaum",
-"o": "Komödie",
+"ti": "Cornelius Obonya: \"Die Hölle im Himmel\" - Heiteres von Fritz Grünbaum",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-11-26-193000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
-"ort_id": "komoedie"
+"art": "Lesung/Vortrag/Diskussion",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-11-26",
@@ -12534,26 +12332,15 @@
 },
 {
 "d": "2027-11-28",
-"t": "18:00",
-"ti": "„Judenhass – Gedanken gegen alte und neue Vorurteile“ – Lesung Walter Gschanes, Musik Sandra Danzer (Sinn und Klang)",
-"o": "Erlöserkirche Liebenau",
-"u": "https://evang-liebenau.at/ek/sinn-und-klang/",
-"k": "Philosophie",
-"art": "Lesung/Vortrag",
-"zus": "Datum laut Seite 29.11.2027 – prüfen",
-"ort_id": "erlöserkircheliebenau"
-},
-{
-"d": "2027-11-28",
 "t": "19:00",
-"ti": "Filiz Tasdan „Filiz Touchdown“",
-"o": "Orpheum",
+"ti": "Filiz Tasdan | \"Filiz Touchdown\"",
+"o": "Orpheum Graz",
 "k": "Kabarett & Kleinkunst",
 "u": "https://www.oeticket.com/event/filiz-tasdan-filiz-touchdown-orpheum-graz-21415438/",
 "m": [
 "NEU"
 ],
-"art": "Stand-up-Comedy",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
@@ -12562,21 +12349,21 @@
 "2027-12-02"
 ],
 "t": "19:30",
-"ti": "Kernölamazonen „Kugel und Keks 2“",
-"o": "Theater der Komödie",
+"ti": "Kernölamazonen - Kugel und Keks 2. Wer ist Rita Rammler?",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-12-01-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-12-01",
 "t": "20:00",
 "ti": "MAYBEBOP",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-12-01-200000/?lang=de",
 "k": "Konzerte",
 "art": "A-cappella",
@@ -12607,11 +12394,11 @@
 {
 "d": "2027-12-03",
 "t": "20:00",
-"ti": "Omar Sarsam „Oh, du Andere!“",
-"o": "Orpheum",
+"ti": "Omar Sarsam | \"Oh, du Andere\"",
+"o": "Orpheum Graz",
 "u": "https://www.oeticket.com/event/omar-sarsam-oh-du-andere-orpheum-graz-22480689/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
@@ -12729,12 +12516,12 @@
 {
 "d": "2027-12-11",
 "t": "19:30",
-"ti": "Miroslav Nemec „Miroslav Yugoslav“",
-"o": "Komödie",
+"ti": "Miroslav Nemec: \"Miroslav Yugoslav - Der Nemec hinter dem Batic\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-12-11-193000/?lang=de",
 "k": "Lesungen & Vorträge",
-"art": "Lesung",
-"ort_id": "komoedie"
+"art": "Lesung/Vortrag/Diskussion",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-12-11",
@@ -12761,22 +12548,22 @@
 {
 "d": "2027-12-16",
 "t": "19:30",
-"ti": "Maria Ma PUR „Rauhnächte“",
-"o": "Komödie",
+"ti": "Maria Ma PUR: \"Rauhnächte\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-12-16-193000/?lang=de",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "komoedie"
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-12-18",
 "t": "19:30",
 "ti": "Klebow & Haas „O Pannenbaum“",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-12-18-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-12-18",
@@ -12819,27 +12606,27 @@
 "d": "2028-01-16",
 "t": "16:30",
 "ti": "„FREUD! Mein schwarzer Teufel“ (Devid Striesow, Gioia Osthoff)",
-"o": "Komödie",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-01-16-163000/?lang=de",
 "k": "Theater & Oper",
-"art": "Theater",
-"ort_id": "komoedie"
+"art": "Theater/Tanz",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2028-01-27",
 "t": "19:30",
-"ti": "Aida Loos „Freudloos“",
-"o": "Komödie",
+"ti": "Aida Loos: \"Freudloos\"",
+"o": "Theater der Komödie Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-01-27-193000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
-"ort_id": "komoedie"
+"art": "Kabarett/Kleinkunst",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2028-02-19",
 "t": "20:00",
-"ti": "Dr. Leon Windscheid „EINFACH SEIN“",
-"o": "Orpheum",
+"ti": "DR. LEON WINDSCHEID | \"EINFACH SEIN\"",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-02-19-200000/?lang=de",
 "k": "Kabarett & Kleinkunst",
 "art": "Vortrag/Show",
@@ -12849,10 +12636,10 @@
 "d": "2028-02-27",
 "t": "20:00",
 "ti": "Kamrad",
-"o": "Orpheum",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-02-27-200000/?lang=de",
 "k": "Konzerte",
-"art": "Pop",
+"art": "Musik",
 "m": [
 "NEU"
 ],
@@ -12861,17 +12648,17 @@
 {
 "d": "2028-04-09",
 "t": "19:00",
-"ti": "Fabi Rommel „Von Vorn“",
-"o": "Orpheum",
+"ti": "Fabi Rommel | \"Von Vorn\"",
+"o": "Orpheum Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2028-04-09-190000/?lang=de",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "orpheum"
 },
 {
 "d": "2026-12-20",
 "t": "15:30",
-"ti": "„O magnum mysterium …“",
+"ti": "„O magnum mysterium …“ – cappella nova graz",
 "o": "Pfarrsaal Mariahilf",
 "u": "https://kultur.graz.at/kalender/event/1767778078",
 "k": "Konzerte",
@@ -12910,65 +12697,6 @@
 "ort_id": "volkskundemuseum"
 },
 {
-"d": "2026-12-14",
-"t": "09:00",
-"ti": "Understory - Kapitel 1: Literatur, ein Ort um sich zu versammeln",
-"o": "Afro-Asiatisches Institut",
-"u": "https://kultur.graz.at/kalender/event/1778822605",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "afroasiatischesinstitut"
-},
-{
-"d": "2026-12-14",
-"t": "10:00",
-"ti": "Trembling Horizons",
-"o": "Akademie Graz",
-"u": "https://kultur.graz.at/kalender/event/1788324726",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "akademiegraz"
-},
-{
-"d": "2026-12-14",
-"ti": "GOTT HAT KEIN MUSEUM",
-"o": "KULTUM - Kulturzentrum bei den Minoriten",
-"u": "https://kultur.graz.at/kalender/event/1788358793",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "kultum"
-},
-{
-"d": "2026-12-14",
-"t": "13:00",
-"ti": "KLAUS KADA \"NUANCEN UND ATMOSPHÄREN - EIN ŒUVRE, IN FRAGMENTEN…“",
-"o": "MUWA Museum der Wahrnehmung",
-"u": "https://kultur.graz.at/kalender/event/1788766519",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "muwamuseumderwahrnehmung"
-},
-{
 "d": "2026-12-15",
 "t": "11:00",
 "ti": "Eilfried Huth: TOHOWABOHU – Stille & Gewalt",
@@ -12982,35 +12710,6 @@
 "lauf": true,
 "bis": "2026-12-15",
 "ort_id": "kultum"
-},
-{
-"d": "2026-12-14",
-"t": "13:00",
-"ti": "BETTINA PASCHKE \"Linien ziehen“",
-"o": "MUWA Museum der Wahrnehmung",
-"u": "https://kultur.graz.at/kalender/event/1789542115",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "muwamuseumderwahrnehmung"
-},
-{
-"d": "2026-12-14",
-"ti": "2. KLEINSTE BIENNALE der WELT in GRAZ",
-"o": "Graz",
-"u": "https://kultur.graz.at/kalender/event/1792050288",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "graz"
 },
 {
 "d": "2026-12-16",
@@ -13039,19 +12738,6 @@
 "ort_id": "minoritensaal"
 },
 {
-"d": "2026-12-14",
-"t": "12:00",
-"ti": "Kri",
-"o": "Theater am Ortweinplatz - TaO",
-"u": "https://kultur.graz.at/kalender/event/1793605102",
-"k": "Theater & Oper",
-"art": "Theater/Tanz",
-"m": [
-"NEU"
-],
-"ort_id": "theateramortweinplatz"
-},
-{
 "d": "2026-12-18",
 "ti": "Licht und Schatten im Fluss der Zeit",
 "o": "Atelier 12",
@@ -13064,20 +12750,6 @@
 "lauf": true,
 "bis": "2026-12-18",
 "ort_id": "atelier12"
-},
-{
-"d": "2026-12-14",
-"ti": "fantastische fenster am waldesrand",
-"o": "Graz",
-"u": "https://kultur.graz.at/kalender/event/1793624429",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "graz"
 },
 {
 "d": "2026-12-17",
@@ -13093,36 +12765,6 @@
 "lauf": true,
 "bis": "2026-12-17",
 "ort_id": "straßgangerkulturzentrum"
-},
-{
-"d": "2026-12-14",
-"t": "08:00",
-"ti": "♫♪ Fröhliche  Weihnacht …",
-"o": "Graz",
-"u": "https://kultur.graz.at/kalender/event/1793866573",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "graz"
-},
-{
-"d": "2026-12-14",
-"t": "09:30",
-"ti": "ADVENTMARKT im Steirischen Heimatwerk",
-"o": "Steirisches Heimatwerk",
-"u": "https://kultur.graz.at/kalender/event/1793867127",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "steirischesheimatwerk"
 },
 {
 "d": "2026-12-16",
@@ -13173,20 +12815,6 @@
 "lauf": true,
 "bis": "2026-12-16",
 "ort_id": "galeriebachlechner"
-},
-{
-"d": "2026-12-14",
-"ti": "Die Eigenarten dreier Herren",
-"o": "Galerie Sommer",
-"u": "https://kultur.graz.at/kalender/event/1794902975",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "galeriesommer"
 },
 {
 "d": "2026-12-16",
@@ -13275,21 +12903,6 @@
 "ort_id": "pfarrkirchestandrä"
 },
 {
-"d": "2026-12-14",
-"t": "08:00",
-"ti": "[STÜH] Holz:Scheit:Krippe",
-"o": "Pfarrkirche Graz-Mariahilf",
-"u": "https://kultur.graz.at/kalender/event/1795592043",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "pfarrkirchegrazmariahilf"
-},
-{
 "d": "2026-12-15",
 "t": "11:00",
 "ti": "FRAGMENT - Harald Mauerlechner",
@@ -13316,35 +12929,6 @@
 "NEU"
 ],
 "ort_id": "graz"
-},
-{
-"d": "2026-12-14",
-"t": "17:00",
-"ti": "VITRUBIONTEN",
-"o": "Rösselmühle",
-"u": "https://kultur.graz.at/kalender/event/1796204691",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "rösselmühle"
-},
-{
-"d": "2026-12-14",
-"ti": "Vortrag zum Werk KLAUS KADAS",
-"o": "MUWA Museum der Wahrnehmung",
-"u": "https://kultur.graz.at/kalender/event/1796206052",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "muwamuseumderwahrnehmung"
 },
 {
 "d": "2026-12-30",
@@ -13379,35 +12963,6 @@
 "ort_id": "kristallwerk"
 },
 {
-"d": "2026-12-14",
-"ti": "funke(l)n",
-"o": "esc medien kunst labor",
-"u": "https://kultur.graz.at/kalender/event/1796902293",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "escmedienkunstlabor"
-},
-{
-"d": "2026-12-14",
-"t": "10:00",
-"ti": "FOMAZEKESCH SPEZIAL",
-"o": "Galerie Transit",
-"u": "https://kultur.graz.at/kalender/event/1796904876",
-"k": "Ausstellungen",
-"art": "Ausstellungen",
-"m": [
-"NEU"
-],
-"lauf": true,
-"bis": "2026-12-14",
-"ort_id": "galerietransit"
-},
-{
 "d": "2026-12-19",
 "t": "11:15",
 "ti": "STILLE | ZEIT | JETZT",
@@ -13421,19 +12976,6 @@
 "lauf": true,
 "bis": "2026-12-19",
 "ort_id": "kultum"
-},
-{
-"d": "2027-01-09",
-"t": "20:00",
-"ti": "JAZZ REDOUTE – EIN FEST DER SZENE",
-"o": "Dom im Berg",
-"u": "https://www.grazjazz.at/event/jazz-redoute-ein-fest-der-szene/",
-"k": "Konzerte",
-"art": "Musik",
-"m": [
-"NEU"
-],
-"ort_id": "domimberg"
 },
 {
 "d": "2027-01-18",
@@ -13614,12 +13156,16 @@
 "d": "2026-12-22",
 "t": "19:30",
 "ti": "Romeo und Julia",
-"o": "Opernhaus",
-"u": "https://kultur.graz.at/kalender/event/1790751849",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/romeo-und-julia/",
 "k": "Ballett",
 "art": "Theater/Tanz",
 "m": [
 "NEU"
+],
+"auch": [
+"2027-01-09",
+"2027-02-04"
 ],
 "ort_id": "oper"
 },
@@ -13627,8 +13173,8 @@
 "d": "2026-12-26",
 "t": "18:00",
 "ti": "Romeo und Julia",
-"o": "Opernhaus",
-"u": "https://kultur.graz.at/kalender/event/1790751849",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/romeo-und-julia/",
 "k": "Ballett",
 "art": "Theater/Tanz",
 "m": [
@@ -13656,11 +13202,11 @@
 {
 "d": "2026-12-16",
 "t": "10:30",
-"ti": "Wolf oder Rotkäppchens Entscheidung",
+"ti": "Wolf oder Rotkäppchens Entscheidung aus dem Bauch heraus",
 "o": "Next Liberty",
-"u": "https://kultur.graz.at/kalender/event/1791370975",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/wolf-oder-rotkaeppchens-entscheidung-aus-dem-bauch-heraus/",
 "k": "Kinder",
-"art": "Theater/Tanz",
+"art": "Kinder/Jugend",
 "m": [
 "NEU"
 ],
@@ -13673,15 +13219,23 @@
 {
 "d": "2026-12-15",
 "t": "10:30",
-"ti": "Merlin & Merlinchen",
+"ti": "Merlin & Merlinchen. Das munter-magische Musical",
 "o": "Next Liberty",
-"u": "https://kultur.graz.at/kalender/event/1791971321",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/merlin-merlinchen/",
 "k": "Kinder",
-"art": "Theater/Tanz",
+"art": "Kinder/Jugend",
 "m": [
 "NEU"
 ],
 "vormittag": true,
+"auch": [
+"2027-01-28",
+"2027-02-12",
+"2027-02-26",
+"2027-04-02",
+"2027-04-06",
+"2027-06-04"
+],
 "ort_id": "nextliberty"
 },
 {
@@ -13700,20 +13254,6 @@
 "2026-12-27"
 ],
 "ort_id": "fridafred"
-},
-{
-"d": "2026-12-14",
-"t": "08:00",
-"ti": "DER ERSTE WINTERSCHLAF DES KLEINEN BÄREN / Wurzeltheater",
-"o": "KULTUM - Kulturzentrum bei den Minoriten",
-"u": "https://kultur.graz.at/kalender/event/1793628901",
-"k": "Kinder",
-"art": "Kinder/Jugend",
-"m": [
-"NEU"
-],
-"vormittag": true,
-"ort_id": "kultum"
 },
 {
 "d": "2026-12-15",
@@ -13862,16 +13402,21 @@
 "d": "2026-12-19",
 "t": "19:30",
 "ti": "Perfect Match",
-"o": "Opernhaus",
-"u": "https://kultur.graz.at/kalender/event/1795421901",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/perfect-match/",
 "k": "Musical & Operette",
-"art": "Theater/Tanz",
+"art": "Musical & Operette",
 "m": [
 "NEU"
 ],
 "auch": [
 "2026-12-23",
-"2026-12-31"
+"2027-01-07",
+"2027-01-15",
+"2027-02-06",
+"2027-02-13",
+"2027-02-26",
+"2027-03-10"
 ],
 "ort_id": "oper"
 },
@@ -13879,14 +13424,17 @@
 "d": "2026-12-16",
 "t": "10:30",
 "ti": "Werther & Lotte & Albert",
-"o": "Schauspielhaus",
-"u": "https://kultur.graz.at/kalender/event/1796118932",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/werther-lotte-albert/",
 "k": "Theater & Oper",
 "art": "Theater/Tanz",
 "m": [
 "NEU"
 ],
 "vormittag": true,
+"auch": [
+"2027-03-18"
+],
 "ort_id": "schauspielhaus"
 },
 {
@@ -13907,13 +13455,16 @@
 "t": "10:30",
 "ti": "Eine Weihnachtsgeschichte",
 "o": "Next Liberty",
-"u": "https://kultur.graz.at/kalender/event/1796211658",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
 "k": "Kinder",
-"art": "Theater/Tanz",
+"art": "Kinder/Jugend",
 "m": [
 "NEU"
 ],
 "vormittag": true,
+"auch": [
+"2026-12-22"
+],
 "ort_id": "nextliberty"
 },
 {
@@ -13921,9 +13472,9 @@
 "t": "15:00",
 "ti": "Eine Weihnachtsgeschichte",
 "o": "Next Liberty",
-"u": "https://kultur.graz.at/kalender/event/1796211658",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
 "k": "Kinder",
-"art": "Theater/Tanz",
+"art": "Kinder/Jugend",
 "m": [
 "NEU"
 ],
@@ -14615,19 +14166,6 @@
 "ort_id": "postgarage"
 },
 {
-"d": "2026-12-14",
-"t": "17:30",
-"ti": "Wild Christmas - das Weihnachtskonzert des Fachbereichs für Popularmusik am JJF-Konservatorium",
-"o": "Postgarage",
-"u": "http://www.postgarage.at/program/wild-christmas-das-weihnachtskonzert-des-fachbereichs-f%C3%BCr-popularmusik-am-jjf-konservatorium_2026-12-14/",
-"k": "Konzerte",
-"art": "Musik",
-"m": [
-"NEU"
-],
-"ort_id": "postgarage"
-},
-{
 "d": "2027-03-14",
 "t": "17:00",
 "ti": "Magic Sunday „MISCHEN:IMPOSSIBLE“",
@@ -14814,6 +14352,3412 @@
 "NEU"
 ],
 "ort_id": "uraniagraz"
+},
+{
+"d": "2027-01-13",
+"t": "16:00",
+"ti": "Kuratorenführung „Altersgeschichten“",
+"o": "Volkskundemuseum am Paulustor",
+"u": "https://www.museum-joanneum.at/volkskunde/unser-programm/kalender/",
+"k": "Ausstellungen",
+"art": "Kuratorenführung",
+"m": [
+"NEU"
+],
+"ort_id": "volkskundemuseumampaulustor"
+},
+{
+"d": "2027-01-28",
+"t": "15:30",
+"ti": "Erzählcafé: Umziehen leicht gemacht!",
+"o": "Volkskundemuseum am Paulustor",
+"u": "https://www.museum-joanneum.at/volkskunde/unser-programm/kalender/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "volkskundemuseumampaulustor"
+},
+{
+"d": "2027-02-25",
+"t": "15:00",
+"ti": "Erzählcafé: Am liebsten koche ich … Lieblingsrezepte und Wohlfühlessen",
+"o": "Volkskundemuseum am Paulustor",
+"u": "https://www.museum-joanneum.at/volkskunde/unser-programm/kalender/event/am-liebsten-koche-ich-lieblingsrezepte-und-wohlfuehlessen",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "volkskundemuseumampaulustor"
+},
+{
+"d": "2027-02-04",
+"t": "18:00",
+"ti": "Verantwortung leben – in Glaube, Gesellschaft und Alltag (Vortragsreihe EBS)",
+"o": "Heilandskirche Graz, Margarete-Hoffer-Saal",
+"u": "https://ebs.evang.st/veranstaltungen.html",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-09"
+],
+"ort_id": "heilandskirchegraz"
+},
+{
+"d": "2027-03-11",
+"t": "18:00",
+"ti": "Europa und seine Zukunft. Im Einsatz für Würde, Frieden und Zusammenhalt (Vortragsreihe EBS)",
+"o": "Heilandskirche Graz, Margarete-Hoffer-Saal",
+"u": "https://ebs.evang.st/veranstaltungen.html",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "heilandskirchegraz"
+},
+{
+"d": "2027-01-11",
+"t": "19:30",
+"ti": "Theater im Bahnhof | Montag - Die Improvisierte Show",
+"o": "Orpheum Extra",
+"u": "https://www.theater-im-bahnhof.com/de/production/montag",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-25"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-01-16",
+"t": "20:00",
+"ti": "Die Liebe der Volksschullehrer*innen",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
+"u": "https://www.theater-im-bahnhof.com/de/production/die-liebe-der-volksschullehrer-innen",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-21",
+"2027-01-22",
+"2027-01-23",
+"2027-01-28",
+"2027-01-30",
+"2027-02-04",
+"2027-02-05",
+"2027-02-06",
+"2027-02-12",
+"2027-02-13",
+"2027-02-18",
+"2027-02-20"
+],
+"ort_id": "tib"
+},
+{
+"d": "2027-01-31",
+"t": "17:00",
+"ti": "Die Liebe der Volksschullehrer*innen",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
+"u": "https://www.theater-im-bahnhof.com/de/production/die-liebe-der-volksschullehrer-innen",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-21"
+],
+"ort_id": "tib"
+},
+{
+"d": "2027-01-18",
+"t": "10:00",
+"ti": "Die Enzyklopädie der Toten – LITERATUREN Miniaturen 1",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/die-enzyklopaedie-der-toten/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-01-20",
+"2027-01-21",
+"2027-06-15",
+"2027-06-16",
+"2027-06-17",
+"2027-06-18"
+],
+"ort_id": "tao"
+},
+{
+"d": "2027-02-08",
+"t": "10:00",
+"ti": "A room of one’s own – LITERATUREN Miniaturen 2",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/a-room-of-ones-own/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-09",
+"2027-02-11",
+"2027-02-12",
+"2027-06-21",
+"2027-06-22",
+"2027-06-23",
+"2027-06-24"
+],
+"ort_id": "tao"
+},
+{
+"d": "2027-02-09",
+"t": "12:00",
+"ti": "Die Abklärung",
+"o": "Kristallwerk",
+"u": "https://tao-graz.at/veranstaltungen/die-abklaerung/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-10",
+"2027-02-11"
+],
+"ort_id": "kristallwerk"
+},
+{
+"d": "2027-03-09",
+"t": "10:00",
+"ti": "Löwenschwester",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/loewenschwester/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-03-12",
+"2027-03-15",
+"2027-03-17",
+"2027-06-25",
+"2027-06-28",
+"2027-06-30",
+"2027-07-02"
+],
+"ort_id": "tao"
+},
+{
+"d": "2027-04-26",
+"t": "12:00",
+"ti": "Das große Verschwinden",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/das-grosse-verschwinden/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-27"
+],
+"ort_id": "tao"
+},
+{
+"d": "2027-06-24",
+"t": "18:00",
+"ti": "Löwenschwester",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/loewenschwester/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-07-01"
+],
+"ort_id": "tao"
+},
+{
+"d": "2027-06-26",
+"t": "16:00",
+"ti": "Löwenschwester",
+"o": "TaO! Theater am Ortweinplatz",
+"u": "https://tao-graz.at/veranstaltungen/loewenschwester/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "tao"
+},
+{
+"d": "2026-12-16",
+"t": "19:30",
+"ti": "„Kalter weißer Mann“ (Jacobs/Netenjakob) – Gastspiel KiStL",
+"o": "Theater im Keller (TiK)",
+"u": "https://www.tik-graz.at/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-17",
+"2027-01-20",
+"2027-01-21",
+"2027-01-22"
+],
+"ort_id": "tik"
+},
+{
+"d": "2026-12-20",
+"t": "11:00",
+"ti": "„Kalter weißer Mann“ (Jacobs/Netenjakob) – Gastspiel KiStL",
+"o": "Theater im Keller (TiK)",
+"u": "https://www.tik-graz.at/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-24",
+"2027-01-30"
+],
+"zus": "Website nennt „Sonntag 30.01.2027“ – 30.1. ist ein Samstag, Datum vor der Ausgabe prüfen",
+"ort_id": "tik"
+},
+{
+"d": "2027-01-23",
+"t": "16:00",
+"ti": "„Kalter weißer Mann“ (Jacobs/Netenjakob) – Gastspiel KiStL",
+"o": "Theater im Keller (TiK)",
+"u": "https://www.tik-graz.at/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "tik"
+},
+{
+"d": "2026-12-15",
+"t": "19:00",
+"ti": "2 x 2 Meter – Mit Jacob Brokke",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1726665217318",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-06"
+],
+"ort_id": "tal"
+},
+{
+"d": "2026-12-19",
+"t": "18:00",
+"ti": "Yalda Nacht – Die längste Nacht des Jahres",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789169112778",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-01-08",
+"t": "19:30",
+"ti": "Las Weinberge – Eine Koproduktion mit dem klagenfurter ensemble",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168772899",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-09",
+"2027-01-15",
+"2027-01-16"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-01-29",
+"t": "20:00",
+"ti": "2 x 2 Meter – Mit Jacob Brokke",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1726665217318",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-06",
+"2027-06-16"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-01-30",
+"t": "19:30",
+"ti": "Tagebuch Slam – Stell dich deinen Jugendsünden!",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1665056266915",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-02-10",
+"t": "19:00",
+"ti": "aus der welt fressen – Von Johannes Hoffmann",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1787151509363",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-02-19",
+"t": "20:00",
+"ti": "Kandinsky vs. Klee – Zuschauen war gestern. Heute bestimmt das Publikum das Geschehen!",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168830054",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-20",
+"2027-02-21",
+"2027-02-24",
+"2027-02-25",
+"2027-02-26",
+"2027-02-27"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-02-28",
+"t": "17:30",
+"ti": "Blue Wings Show 2027 – Dance, alles außer Standard (Tanz, Akrobatik, Gesang)",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1766484524343",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"zus": "Tickets auch: https://www.oeticket.com/event/blue-wings-show-2027-theater-am-lend-22388593/",
+"ort_id": "tal"
+},
+{
+"d": "2027-04-25",
+"t": "17:30",
+"ti": "Maskerade – Ein verhängnisvolles Erbe",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168687860",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-05-23",
+"2027-06-20"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-05-06",
+"t": "20:00",
+"ti": "The Ghost And The Machine – Andi Lechner",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168889037",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-05-22",
+"t": "19:30",
+"ti": "Maskerade – Ein verhängnisvolles Erbe",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168687860",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-19"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-06-25",
+"t": "18:00",
+"ti": "Sommer Tanz Show – Eine Produktion von Dance now!",
+"o": "Theater am Lend",
+"u": "https://www.theateramlend.at/jart/prj3/theater-am-lend/main.jart?rel=de&reserve-mode=active&content-id=1490815410254&veranstaltung_id=1789168956183",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "tal"
+},
+{
+"d": "2027-12-19",
+"t": "19:30",
+"ti": "Katharina Stemberger & Julia Stemberger: \"Alle Jahre wieder!\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/katharina-stemberger-julia-stemberger-alle-jahre-wieder/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-01-10",
+"t": "11:00",
+"ti": "Vor der Premiere",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/vor-der-premiere/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-28",
+"2027-03-21",
+"2027-05-02"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-15",
+"t": "18:30",
+"ti": "Kostprobe",
+"o": "Oper Graz - Balkon",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/kostprobe/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-25",
+"2027-05-14"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-08",
+"t": "20:00",
+"ti": "Otherland",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/otherland/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-09",
+"2027-01-13"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-05-23",
+"t": "15:00",
+"ti": "Wuthering Heights I Sturmhöhe",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/wuthering-heights-i-sturmhoehe/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-26",
+"t": "19:30",
+"ti": "Machinal",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/machinal/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-04-30",
+"t": "19:30",
+"ti": "Monster’s Paradise",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/monsters-paradise/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-03",
+"t": "19:30",
+"ti": "Elektra",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/elektra/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-10",
+"2027-06-12",
+"2027-06-18",
+"2027-06-23"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-20",
+"t": "15:00",
+"ti": "Elektra",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/elektra/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-30",
+"t": "21:00",
+"ti": "Opernredoute 2027",
+"o": "Oper Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/opernredoute-2026-05-08t041135/",
+"k": "Bälle",
+"art": "Ball",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-07",
+"t": "19:30",
+"ti": "Werther & Lotte & Albert",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/werther-lotte-albert/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-09",
+"2027-01-13",
+"2027-01-16"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-02-25",
+"t": "18:30",
+"ti": "Werther & Lotte & Albert",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/werther-lotte-albert/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-17"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-31",
+"t": "15:00",
+"ti": "Werther & Lotte & Albert",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/werther-lotte-albert/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-21",
+"t": "10:00",
+"ti": "Sitzkissenkonzert »Okti Oktopus und das Geburtstagsständchen«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-okti-oktopus-und-das-geburtstagsstaendchen/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-01-22",
+"2027-01-23"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-27",
+"t": "19:30",
+"ti": "Die Nashörner",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-nashoerner/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-29"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-08",
+"t": "19:30",
+"ti": "La Bohème",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/la-boheme-2026-06-01t143037/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-14",
+"2027-01-16",
+"2027-02-24"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-22",
+"t": "17:30",
+"ti": "Perfect Match",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/perfect-match/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-05"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-10",
+"t": "15:00",
+"ti": "Perfect Match",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/perfect-match/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-28"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-31",
+"t": "18:00",
+"ti": "Perfect Match",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/perfect-match/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-07"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-14",
+"t": "20:00",
+"ti": "Prima Facie",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/prima-facie/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-04-02",
+"t": "17:30",
+"ti": "Rusalka",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/rusalka/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-27",
+"t": "19:30",
+"ti": "Rusalka",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/rusalka/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-05-12",
+"t": "20:00",
+"ti": "Onk Lou | HEAST!",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/onk-lou/",
+"k": "Konzerte",
+"art": "Singer-Songwriter",
+"m": [
+"NEU"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-02-05",
+"t": "10:30",
+"ti": "Inter alia",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/inter-alia/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-04-22",
+"t": "19:30",
+"ti": "Musiktheaterclub 2 »Rebellion der Meerjungfrauen«",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/musiktheaterclub-2-rebellion-der-meerjungfrauen/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-23"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-17",
+"t": "19:30",
+"ti": "Musiktheaterclub 1 »La Bohème - Next Generation«",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/musiktheaterclub-1-la-boheme-next-generation/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-18"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-20",
+"t": "15:00",
+"ti": "Entdecke deine Talente",
+"o": "Next Liberty Workshop",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/entdecke-deine-talente/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "nextlibertyworkshop"
+},
+{
+"d": "2028-04-29",
+"t": "20:00",
+"ti": "Jerry Vsan | \"Veni, Vidi, Vixi\"",
+"o": "Dom im Berg",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/jerry-vsan-veni-vidi-vixi/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "domimberg"
+},
+{
+"d": "2027-08-14",
+"t": "14:00",
+"ti": "The Music of Der König der Löwen - Live im Konzert",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/%f0%9d%90%93%f0%9d%90%a1%f0%9d%90%9e-%f0%9d%90%8c%f0%9d%90%ae%f0%9d%90%ac%f0%9d%90%a2%f0%9d%90%9c-%f0%9d%90%a8%f0%9d%90%9f-%f0%9d%90%83%f0%9d%90%9e%f0%9d%90%ab-%f0%9d%90%8aoe%f0%9d%90%a7%f0%9d%90%a2/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schloßbergbühnekasematten"
+},
+{
+"d": "2027-01-22",
+"t": "20:00",
+"ti": "All that Jazz",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/all-that-jazz/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-04-04",
+"t": "15:00",
+"ti": "Im Weißen Rössl",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/im-weissen-roessl/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-18",
+"2027-05-09",
+"2027-05-23"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-11",
+"t": "18:00",
+"ti": "Im Weißen Rössl",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/im-weissen-roessl/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-05-01"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-09",
+"t": "17:30",
+"ti": "Im Weißen Rössl",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/im-weissen-roessl/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-03-06",
+"t": "19:30",
+"ti": "Im Weißen Rössl",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/im-weissen-roessl/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-11",
+"2027-03-13",
+"2027-03-17",
+"2027-03-19",
+"2027-04-07",
+"2027-04-15",
+"2027-04-29",
+"2027-05-05",
+"2027-05-20"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-29",
+"t": "20:00",
+"ti": "Hits und Schmankerl Rot-Weiss-Roter Legenden | DE ZWA & Austrohadern Deluxe",
+"o": "Dom im Berg",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/hits-und-schmankerl-rot-weiss-roter-legenden-de-zwa-austrohadern-deluxe/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "domimberg"
+},
+{
+"d": "2027-01-08",
+"t": "19:30",
+"ti": "Ein Übertritt (alles auf Ende)",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ein-uebertritt/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-03-10",
+"t": "20:00",
+"ti": "#WeAre Graz - Starke Stimmen. Starke Frauen.",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/weare-graz-starke-stimmen-starke-frauen/",
+"k": "Konzerte",
+"art": "Konzert",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-06-11",
+"t": "19:30",
+"ti": "Voyager Golden Records",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/voyager-golden-records/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-06-06",
+"t": "15:00",
+"ti": "Voyager Golden Records",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/voyager-golden-records/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-02-01",
+"t": "16:00",
+"ti": "Die unendliche Geschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-unendliche-geschichte-teil-1/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-02"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-02-02",
+"t": "10:30",
+"ti": "Die unendliche Geschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-unendliche-geschichte-teil-1/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-03"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-28",
+"t": "17:00",
+"ti": "Merlin & Merlinchen. Das munter-magische Musical",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/merlin-merlinchen/",
+"k": "Musical & Operette",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-29",
+"2027-02-12",
+"2027-02-13",
+"2027-02-26",
+"2027-04-02",
+"2027-04-03",
+"2027-06-03",
+"2027-06-04"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-08-15",
+"t": "16:00",
+"ti": "Der Herr der Ringe, Der Hobbit & Die Ringe der Macht – Das Konzert",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/der-herr-der-ringe-der-hobbit-die-ringe-der-macht-das-konzert/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schloßbergbühnekasematten"
+},
+{
+"d": "2027-08-14",
+"t": "21:00",
+"ti": "50 Jahre Pink Floyd’s The Dark Side of the Moon – Live im Konzert",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/50-jahre-pink-floyds-the-dark-side-of-the-moon-live-im-konzert/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schloßbergbühnekasematten"
+},
+{
+"d": "2027-10-19",
+"t": "19:30",
+"ti": "Gernot Kulis | \"Ich kann nicht anders\"",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/gernot-kulis-ich-kann-nicht-anders-2026-11-25t105032/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-01-24",
+"t": "20:00",
+"ti": "Marriage Material",
+"o": "Postgarage Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/marriage-material/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "postgaragegraz"
+},
+{
+"d": "2027-01-21",
+"t": "20:00",
+"ti": "Die Verwandlung",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-verwandlung/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-05-30",
+"t": "11:00",
+"ti": "Theaterwagen Porcia: Figaros Hochzeit",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/theaterwagen-porcia-figaros-hochzeit/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-06-26",
+"t": "12:30",
+"ti": "#PLAYYOURPART - Block 2",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/playyourpart-block-2/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-25",
+"t": "18:00",
+"ti": "#PLAYYOURPART - Block 2",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/playyourpart-block-2/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-26",
+"t": "10:00",
+"ti": "#PLAYYOURPART - Block 1",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/playyourpart-block-1/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-25",
+"t": "15:30",
+"ti": "#PLAYYOURPART - Block 1",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/playyourpart-block-1/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-09-22",
+"t": "19:00",
+"ti": "ANNA - Das steirische Musical",
+"o": "Volkshaus Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/anna-das-steirische-musical/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-09-24",
+"2027-09-25",
+"2027-09-26",
+"2027-09-27",
+"2027-09-28",
+"2027-09-29",
+"2027-10-01",
+"2027-10-02",
+"2027-10-03",
+"2027-10-04",
+"2027-10-05",
+"2027-10-06",
+"2027-10-08",
+"2027-10-09",
+"2027-10-10",
+"2027-10-11",
+"2027-10-12",
+"2027-10-13",
+"2027-10-15"
+],
+"ort_id": "volkshausgraz"
+},
+{
+"d": "2026-12-30",
+"t": "22:00",
+"ti": "Drehbühnenbeat",
+"o": "Schauspielhaus Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/drehbuehnenbeat/",
+"k": "Ball / Gala",
+"art": "Ball / Gala",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2026-12-22",
+"t": "20:00",
+"ti": "Seniorenklub",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/seniorenklub/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-08",
+"t": "19:30",
+"ti": "KI-Pub-Quiz: Chat-Gitti vs. Publikum",
+"o": "Schauspielhaus Graz - Konsole",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ki-pub-quiz-mensch-vs-maschine/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-20",
+"t": "20:30",
+"ti": "Undine geht",
+"o": "Schauspielhaus Graz - Konsole",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/undine-geht/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-23"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2028-04-27",
+"t": "19:30",
+"ti": "Die Pubertäts-Docs | Jan Uwe Rogge & Matthias Jung",
+"o": "Dom im Berg",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-pubertaets-docs-jan-uwe-rogge-matthias-jung/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "domimberg"
+},
+{
+"d": "2027-07-04",
+"t": "14:00",
+"ti": "Mamma Mia! Das Original-Musical",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mamma-mia-das-original-musical/",
+"k": "Musical & Operette",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-07-11"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-07-03",
+"t": "15:00",
+"ti": "Mamma Mia! Das Original-Musical",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mamma-mia-das-original-musical/",
+"k": "Musical & Operette",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-07-10"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-07-01",
+"t": "19:30",
+"ti": "Mamma Mia! Das Original-Musical",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mamma-mia-das-original-musical/",
+"k": "Musical & Operette",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-07-02",
+"2027-07-03",
+"2027-07-06",
+"2027-07-07",
+"2027-07-08",
+"2027-07-09",
+"2027-07-10"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-27",
+"t": "20:00",
+"ti": "ABBA - Mamma Mia and much more",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/abba-mamma-mia-and-much-more-2026-09-23t094031/",
+"k": "Musical & Operette",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-01-07",
+"t": "20:00",
+"ti": "»I AM FROM AUSTRIA«",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/i-am-from-austria-2026-09-07t141059/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-05-22",
+"t": "19:30",
+"ti": "Philipp Hochmair & Streichquartett Sonare \"Aus dem Leben eines Taugenichts\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/philipp-hochmair-streichquartett-sonare-aus-dem-leben-eines-taugenichts/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2026-12-16",
+"t": "11:00",
+"ti": "»I AM FROM AUSTRIA«",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/i-am-from-austria-2026-09-07t141059/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2026-12-20",
+"t": "16:30",
+"ti": "Grazer Kasperltheater",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/grazer-kasperltheater/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-21",
+"2026-12-22",
+"2026-12-23",
+"2027-01-05",
+"2027-01-10",
+"2027-01-17",
+"2027-01-20",
+"2027-01-26",
+"2027-01-31",
+"2027-02-07",
+"2027-02-16",
+"2027-02-17",
+"2027-02-21",
+"2027-02-28",
+"2027-03-02",
+"2027-03-19",
+"2027-03-21",
+"2027-03-23",
+"2027-03-26",
+"2027-04-01",
+"2027-04-04",
+"2027-04-11",
+"2027-04-13",
+"2027-05-04",
+"2027-05-16",
+"2027-05-23"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-05-02",
+"t": "16:30",
+"ti": "Christian Kohlund und Ina Paule Klink: \"Lebensblues 2027\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/christian-kohlund-und-ina-paule-klink-lebensblues-2027/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-03-20",
+"t": "19:30",
+"ti": "\"Las hermanas\" (Flamenco)",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/las-hermanas-flamenco/",
+"k": "Tanz, Ballett",
+"art": "Tanz, Ballett",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-01-23",
+"t": "15:30",
+"ti": "Fritz Karl & Streichquartett Sonare: \"Ach, Amerika!\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/fritz-karl-streichquartett-sonare-ach-amerika/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-01-03",
+"t": "17:00",
+"ti": "Cirque Noel - Compañía De Circo „eia“ - SECRETS",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/cirque-noel-compania-de-circo-eia-secrets/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-08"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2026-12-20",
+"t": "17:00",
+"ti": "Cirque Noel - Gravity & Other Myths - CANON",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/cirque-noel-gravity-other-myths-canon/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-25",
+"2026-12-26",
+"2026-12-29"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2026-12-27",
+"t": "15:00",
+"ti": "Cirque Noel - Gravity & Other Myths - CANON",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/cirque-noel-gravity-other-myths-canon/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-04-09",
+"t": "10:30",
+"ti": "F. Zawrel - Erbbiologisch und sozial minderwertig",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/f-zawrel-erbbiologisch-und-sozial-minderwertig/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-04-23",
+"t": "14:00",
+"ti": "Entdecke deine Talente",
+"o": "Next Liberty Workshop",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/entdecke-deine-talente/",
+"k": "Kinder",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "nextlibertyworkshop"
+},
+{
+"d": "2027-01-12",
+"t": "20:00",
+"ti": "Die Nacht der Musicals",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/nacht-der-musicals-2026-05-21t165030/",
+"k": "Musical & Operette",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-13"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-10-06",
+"t": "19:30",
+"ti": "Andreas Vitasek: \"Wie es mir gefällt\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/andreas-vitasek-spaetlese/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-10-07",
+"2028-04-05",
+"2028-04-06"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-10-08",
+"t": "19:30",
+"ti": "Kernölamazonen - 20 Jahre Liebe & Kernöl",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/kernoelamazonen-20-jahre-liebe-kernoel/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-10-09"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-11-25",
+"t": "19:30",
+"ti": "Gerald Fleischhacker: \"ALTER NICER MANN\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/gerald-fleischhacker/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-05-19",
+"t": "10:30",
+"ti": "Pezi & die Science Busters. Fliegen lernen mit dem Bär-Noulli-Effekt!",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/pezi-die-science-busters/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-05-20"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-05-19",
+"t": "16:00",
+"ti": "Pezi & die Science Busters. Fliegen lernen mit dem Bär-Noulli-Effekt!",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/pezi-die-science-busters/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-14",
+"t": "18:30",
+"ti": "Die Nashörner",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-nashoerner/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-05",
+"t": "19:30",
+"ti": "Frühere Verhältnisse | Von nun an ging’s bergab",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/fruehere-verhaeltnisse-von-nun-an-gings-bergab/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-03-10",
+"t": "18:30",
+"ti": "Frühere Verhältnisse | Von nun an ging’s bergab",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/fruehere-verhaeltnisse-von-nun-an-gings-bergab/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-15",
+"t": "19:30",
+"ti": "Die Waffen nieder!",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-waffen-nieder/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-23"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-06-22",
+"t": "19:30",
+"ti": "Anleitung ein anderer zu werden",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/anleitung-ein-anderer-zu-werden/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-01-16",
+"t": "09:30",
+"ti": "Kostprobe",
+"o": "Oper Graz - Balkon",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/kostprobe/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-27"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-31",
+"t": "15:00",
+"ti": "Bühne frei!",
+"o": "Oper Graz - Bühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/buehne-frei-2026-05-08t041135/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-16",
+"t": "19:30",
+"ti": "concerTeen",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/concerteen-2026-05-08t041135/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-20",
+"t": "11:00",
+"ti": "Sitzkissenkonzert »Die versunkene Stadt«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-die-versunkene-stadt/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "oper"
+},
+{
+"d": "2027-04-07",
+"t": "11:00",
+"ti": "concerTeen",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/concerteen-2026-05-08t041135/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "oper"
+},
+{
+"d": "2027-06-17",
+"t": "10:00",
+"ti": "Sitzkissenkonzert »Die versunkene Stadt«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-die-versunkene-stadt/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-06-18",
+"2027-06-19"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-18",
+"t": "15:00",
+"ti": "Sitzkissenkonzert »Die versunkene Stadt«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-die-versunkene-stadt/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-19"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-24",
+"t": "11:00",
+"ti": "Sitzkissenkonzert »Okti Oktopus und das Geburtstagsständchen«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-okti-oktopus-und-das-geburtstagsstaendchen/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "oper"
+},
+{
+"d": "2027-01-22",
+"t": "15:00",
+"ti": "Sitzkissenkonzert »Okti Oktopus und das Geburtstagsständchen«",
+"o": "Oper Graz - Galeriefoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/sitzkissenkonzert-okti-oktopus-und-das-geburtstagsstaendchen/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-23"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-09",
+"t": "11:00",
+"ti": "Familienkonzert »Symphony of Woodwinds - Mitspielen erwünscht!«",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/familienkonzert-symphony-of-woodwinds-mitspielen-erwuenscht/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-06-13"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-27",
+"t": "11:00",
+"ti": "Familienkonzert »Rhythmus in Gefahr!«",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/familienkonzert-rhythmus-in-gefahr/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-07"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-11",
+"t": "19:30",
+"ti": "Kammerkonzert 5 »Solistische Sinfonie«",
+"o": "Oper Graz - Spiegelfoyer",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/kammerkonzert-5-solistische-sinfonie/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-13",
+"t": "19:30",
+"ti": "Florian Klenk & Florian Scheuba: \"SAG DU, FLORIAN...\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/florian-klenk-florian-scheuba-sag-du-florian/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-03-07",
+"t": "15:30",
+"ti": "Mariele Millowitsch, Jan-Gregor Kremp & Johanna Gastdorf: \"Wie alt bist Du eigentlich?\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mariele-millowitsch-jan-gregor-kremp-johanna-gastdorf-wie-alt-bist-du-eigentlich/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-06-10",
+"t": "20:00",
+"ti": "Next Generation",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/next-generation/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-12",
+"2027-06-18",
+"2027-06-20",
+"2027-06-22",
+"2027-06-23",
+"2027-06-26"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-02-27",
+"t": "20:00",
+"ti": "Fremde Heimat",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/fremde-heimat/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-03",
+"2027-03-04",
+"2027-03-06",
+"2027-03-11",
+"2027-03-12",
+"2027-03-17",
+"2027-03-18",
+"2027-04-02",
+"2027-04-04"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-02-11",
+"t": "20:00",
+"ti": "Ballett Inside",
+"o": "Oper Graz - Studiobühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ballett-inside/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-12"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-03-21",
+"t": "18:00",
+"ti": "Musical Moments",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/musical-moments/",
+"k": "Musical & Operette",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-20",
+"t": "10:30",
+"ti": "Simon Schwarz & Manuel Rubey: \"Liebe\" (Vorpremiere!)",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/simon-schwarz-manuel-rubey-liebe-vorpremiere/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-04-30",
+"t": "16:00",
+"ti": "PALLAWATSCH - POETRY SLAM FOR KIDS",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/pallawatsch-poetry-slam-for-kids/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-30",
+"t": "19:30",
+"ti": "Poetry Slam DEAD OR ALIVE",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/poetry-slam-dead-or-alive/",
+"k": "Kinder",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2026-12-22",
+"t": "16:00",
+"ti": "Eine Weihnachtsgeschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2026-12-21",
+"t": "11:00",
+"ti": "Eine Weihnachtsgeschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2026-12-23"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-23",
+"t": "18:00",
+"ti": "Stolz und Vorurteil* (*oder so)",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/stolz-und-vorurteil-oder-so/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-26",
+"2027-02-10"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-22",
+"t": "10:30",
+"ti": "Stolz und Vorurteil* (*oder so)",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/stolz-und-vorurteil-oder-so/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-01-26",
+"2027-01-27",
+"2027-02-10",
+"2027-02-11"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-05-12",
+"t": "10:30",
+"ti": "Heidi",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/heidi/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-05-13",
+"2027-05-14",
+"2027-06-10",
+"2027-06-11",
+"2027-06-15",
+"2027-06-16"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-24",
+"t": "16:00",
+"ti": "Heidi",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/heidi/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-05-13",
+"2027-05-14",
+"2027-06-11",
+"2027-06-12",
+"2027-06-15"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-23",
+"t": "17:00",
+"ti": "Heidi",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/heidi/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-03-31",
+"t": "17:00",
+"ti": "Der Koffer der Adele Kurzweil",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/der-koffer-der-adele-kurzweil/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-07"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-03-31",
+"t": "10:30",
+"ti": "Der Koffer der Adele Kurzweil",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/der-koffer-der-adele-kurzweil/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-04-01",
+"2027-04-07",
+"2027-04-08"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-27",
+"t": "19:00",
+"ti": "Faust. Der Tragödie erster Teil",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/faust-der-tragoedie-erster-teil/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-02-23",
+"t": "10:30",
+"ti": "Faust. Der Tragödie erster Teil",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/faust-der-tragoedie-erster-teil/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-24",
+"2027-02-25",
+"2027-04-28",
+"2027-04-29"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-05",
+"t": "15:00",
+"ti": "Merlin & Merlinchen. Das munter-magische Musical",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/merlin-merlinchen/",
+"k": "Musical & Operette",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-02-13",
+"t": "11:00",
+"ti": "Merlin & Merlinchen. Das munter-magische Musical",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/merlin-merlinchen/",
+"k": "Musical & Operette",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-19",
+"t": "10:30",
+"ti": "Mein ziemlich seltsamer Freund Walter",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mein-ziemlich-seltsamer-freund-walter/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-02-04",
+"2027-02-05",
+"2027-05-04",
+"2027-05-05",
+"2027-05-10",
+"2027-05-11"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-01-16",
+"t": "17:00",
+"ti": "Mein ziemlich seltsamer Freund Walter",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mein-ziemlich-seltsamer-freund-walter/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-05",
+"2027-02-06"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-09",
+"t": "16:00",
+"ti": "Drei Wasserschweine brennen durch",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/drei-wasserschweine-brennen-durch/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-05-21",
+"2027-05-22",
+"2027-05-25",
+"2027-06-01",
+"2027-06-02",
+"2027-06-08",
+"2027-06-17"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-18",
+"t": "10:00",
+"ti": "Drei Wasserschweine brennen durch",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/drei-wasserschweine-brennen-durch/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-04-09",
+"t": "10:30",
+"ti": "Drei Wasserschweine brennen durch",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/drei-wasserschweine-brennen-durch/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-04-13",
+"2027-05-21",
+"2027-05-25",
+"2027-05-31",
+"2027-06-01",
+"2027-06-02",
+"2027-06-09",
+"2027-06-17"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-03-19",
+"t": "17:00",
+"ti": "Drei Wasserschweine brennen durch",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/drei-wasserschweine-brennen-durch/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-10"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-05-21",
+"t": "17:30",
+"ti": "Ikarus",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ikarus/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-24",
+"t": "19:30",
+"ti": "Ikarus",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ikarus/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-28",
+"2027-05-13",
+"2027-06-04",
+"2027-06-16",
+"2027-06-17",
+"2027-06-25"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-05-02",
+"t": "15:00",
+"ti": "Ikarus",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/ikarus/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-17",
+"t": "15:00",
+"ti": "Romeo und Julia",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/romeo-und-julia/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-24"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-06-19",
+"t": "19:00",
+"ti": "Così fan tutte",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/cosi-fan-tutte/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-06-24"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-02-07",
+"t": "19:30",
+"ti": "Simone Kopmajer und Reinhardt Winkler",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/simone-kopmajer-und-reinhardt-winkler/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-04-06",
+"t": "20:00",
+"ti": "ELLI BAUER | \"fAngst?\" - letzte Vorstellung des Erfolgsprogamms",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/elli-bauer-fangst-letzte-vorstellung-des-erfolgsprogamms/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-01-29",
+"t": "20:00",
+"ti": "Simon Stäblein",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/simon-staeblein/",
+"k": "Kabarett",
+"art": "Kabarett",
+"m": [
+"NEU"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-01-16",
+"t": "11:00",
+"ti": "Dr. Bohl – SOLO",
+"o": "Theater der Komödie Graz",
+"k": "Kabarett & Kleinkunst",
+"u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-15-193000/?lang=de",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2026-12-20",
+"t": "15:00",
+"ti": "La Bohème",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://oper-graz.buehnen-graz.com/produktion/la-boheme-2026-05-07t041238/",
+"k": "Theater & Oper",
+"art": "Puccini, Neuproduktion",
+"zus": "auch 20./27.12., 8.1.",
+"ort_id": "oper"
+},
+{
+"d": "2026-12-27",
+"t": "15:00",
+"ti": "La Bohème",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://oper-graz.buehnen-graz.com/produktion/la-boheme-2026-05-07t041238/",
+"k": "Theater & Oper",
+"art": "Puccini, Neuproduktion",
+"zus": "auch 20./27.12., 8.1.",
+"ort_id": "oper"
+},
+{
+"d": "2027-04-25",
+"t": "15:00",
+"ti": "Monster’s Paradise",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/monsters-paradise/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-05-30",
+"t": "18:00",
+"ti": "Elektra",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/elektra/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-03-07",
+"t": "15:00",
+"ti": "Rusalka",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/rusalka/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-03-14"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-01-01",
+"t": "19:30",
+"ti": "Neujahrskonzert: »¡España!«",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/espana/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2027-04-28",
+"t": "16:00",
+"ti": "Jazzwerkstatt Graz Vol.21",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/jazzwerkstatt-graz-vol-21/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-07-04",
+"t": "18:30",
+"ti": "Mamma Mia! Das Original-Musical",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mamma-mia-das-original-musical/",
+"k": "Musical & Operette",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-07-11"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-20",
+"t": "15:00",
+"ti": "Grazer Kasperltheater",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/grazer-kasperltheater/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-21",
+"2026-12-22",
+"2026-12-23",
+"2027-01-05",
+"2027-01-10",
+"2027-01-17",
+"2027-01-20",
+"2027-01-26",
+"2027-01-31",
+"2027-02-07",
+"2027-02-16",
+"2027-02-17",
+"2027-02-21",
+"2027-02-28",
+"2027-03-02",
+"2027-03-19",
+"2027-03-21",
+"2027-03-23",
+"2027-03-26",
+"2027-04-01",
+"2027-04-04",
+"2027-04-11",
+"2027-04-13",
+"2027-05-04",
+"2027-05-16",
+"2027-05-23"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2026-12-20",
+"t": "11:00",
+"ti": "Grazer Kasperltheater",
+"o": "Orpheum Extra",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/grazer-kasperltheater/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2027-01-10",
+"2027-01-17",
+"2027-01-31",
+"2027-02-07",
+"2027-02-21",
+"2027-02-28",
+"2027-03-21",
+"2027-03-26",
+"2027-04-04",
+"2027-04-11",
+"2027-05-16",
+"2027-05-23"
+],
+"ort_id": "orpheumextra"
+},
+{
+"d": "2027-03-14",
+"t": "16:30",
+"ti": "Die Nervensäge",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-nervensaege/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-03",
+"2027-04-04",
+"2027-04-11"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-05-23",
+"t": "11:00",
+"ti": "Stefan Haider: \"Supplierstunde 2.0 - 30 Jahre Stefan Haider\"",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/stefan-haider-supplierstunde-2-0-30-jahre-stefan-haider/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-04-25",
+"t": "19:30",
+"ti": "Johann von Bülow & Walter Sittler: »Ich gebe Ihnen mein Ehrenwort!«",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/johann-von-buelow-walter-sittler-ich-gebe-ihnen-mein-ehrenwort/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2026-12-31",
+"t": "20:30",
+"ti": "Frühere Verhältnisse | Von nun an ging’s bergab",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/fruehere-verhaeltnisse-von-nun-an-gings-bergab/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2026-12-21",
+"t": "09:00",
+"ti": "Eine Weihnachtsgeschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"auch": [
+"2026-12-23"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2026-12-20",
+"t": "17:00",
+"ti": "Eine Weihnachtsgeschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2026-12-18",
+"t": "14:00",
+"ti": "Eine Weihnachtsgeschichte",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-weihnachtsgeschichte/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2026-12-16",
+"t": "16:00",
+"ti": "Wolf oder Rotkäppchens Entscheidung aus dem Bauch heraus",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/wolf-oder-rotkaeppchens-entscheidung-aus-dem-bauch-heraus/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-02-04",
+"t": "16:00",
+"ti": "Mein ziemlich seltsamer Freund Walter",
+"o": "Next Liberty",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/mein-ziemlich-seltsamer-freund-walter/",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-05-04",
+"2027-05-05",
+"2027-05-10"
+],
+"ort_id": "nextliberty"
+},
+{
+"d": "2027-06-11",
+"t": "17:30",
+"ti": "Così fan tutte",
+"o": "Oper Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/cosi-fan-tutte/",
+"k": "Theater & Oper",
+"art": "Theater & Oper",
+"m": [
+"NEU"
+],
+"ort_id": "oper"
+},
+{
+"d": "2026-12-31",
+"t": "19:30",
+"ti": "\"Taxi, Taxi\" - Komödie von Ray Conney",
+"o": "Theater der Komödie Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/taxi-taxi-komoedie-von-ray-conney/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-01-08",
+"2027-01-09",
+"2027-01-10",
+"2027-01-17",
+"2027-01-21",
+"2027-01-22",
+"2027-01-24",
+"2027-01-29",
+"2027-01-30"
+],
+"ort_id": "theaterderkomödiegraz"
+},
+{
+"d": "2027-01-09",
+"t": "20:00",
+"ti": "Omar Sarsam | \"STIMMT\"",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/omar-sarsam-stimmt-2026-01-05t094023/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2026-12-16",
+"t": "19:30",
+"ti": "Studienkonzert Gesang & Saxofon: Gershwin meets Renaissance und Barock",
+"o": "Reiterkaserne, Ira-Malaniuk-Saal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "reiterkaserne"
+},
+{
+"d": "2026-12-15",
+"t": "09:00",
+"ti": "Graz Dialogues on Early Music – Forschungsdiskurs (Vorträge & Konzerte)",
+"o": "Brandhof 21, Vera-Schwarz-Saal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-16",
+"t": "09:00",
+"ti": "Graz Dialogues on Early Music – Forschungsdiskurs (Vorträge & Konzerte)",
+"o": "Brandhof 21, Vera-Schwarz-Saal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-15",
+"t": "18:00",
+"ti": "Studienkonzert „Augmented Sounds“ – Post-Instrumental Performance Practice",
+"o": "MUMUTH, Proberaum",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "mumuth"
+},
+{
+"d": "2026-12-15",
+"t": "19:30",
+"ti": "Studienkonzert Viola (Klasse Ori Kam)",
+"o": "Palais Meran, Florentinersaal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaismeran"
+},
+{
+"d": "2026-12-15",
+"t": "15:30",
+"ti": "Studienkonzert Gitarre",
+"o": "Palais Meran, Florentinersaal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaismeran"
+},
+{
+"d": "2026-12-15",
+"t": "11:30",
+"ti": "Studienkonzert Bassklarinette",
+"o": "Brandhof 21, Saal des Instituts 4",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-16",
+"t": "14:00",
+"ti": "Workshop „Unmasking Metal“ – Dominic Deane (Anmeldung)",
+"o": "Palais Meran, Seminarraum 221",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Kurse & Workshops",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "palaismeran"
+},
+{
+"d": "2026-12-16",
+"t": "15:30",
+"ti": "Studienkonzert Posaune",
+"o": "Brandhof 21, Aula",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-16",
+"t": "17:00",
+"ti": "meet4music: Chor",
+"o": "Reiterkaserne, Performancesaal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "reiterkaserne"
+},
+{
+"d": "2026-12-16",
+"t": "19:00",
+"ti": "Studienkonzert Trompete",
+"o": "Brandhof 21, Saal des Instituts 4",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-16",
+"t": "19:00",
+"ti": "Studienkonzert Violine (Klasse Barnabás Kelemen)",
+"o": "Brandhof 21, Aula",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-17",
+"t": "15:30",
+"ti": "Studienkonzert Violine (Klasse Priya Mitchell)",
+"o": "Brandhof 21, Aula",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-17",
+"t": "19:00",
+"ti": "Studienkonzert Viola (Klasse Ori Kam)",
+"o": "Brandhof 21, Aula",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-17",
+"t": "19:30",
+"ti": "Studienkonzert Gesang (Klasse Matjaž Robavs)",
+"o": "Reiterkaserne, Ira-Malaniuk-Saal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "reiterkaserne"
+},
+{
+"d": "2026-12-17",
+"t": "19:30",
+"ti": "Studienkonzert Kammermusik Violine",
+"o": "Palais Meran, Florentinersaal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaismeran"
+},
+{
+"d": "2026-12-18",
+"t": "15:00",
+"ti": "Kooperationskonzert „Junge Sterne“ – KUG & Musikakademie Koper",
+"o": "Palais Meran, Florentinersaal",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaismeran"
+},
+{
+"d": "2026-12-18",
+"t": "19:00",
+"ti": "Studienkonzert Klavier (Klasse Til Fellner)",
+"o": "Brandhof 21, Aula",
+"u": "https://kultur.graz.at/kalender/event/1796812219",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "brandhof21"
+},
+{
+"d": "2026-12-18",
+"t": "18:00",
+"ti": "Musik im Advent: Simon Brandlechner (Innsbruck) – Orgelkonzert",
+"o": "Stadtpfarrkirche Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "stadtpfarrkirchegraz"
+},
+{
+"d": "2026-12-19",
+"t": "16:00",
+"ti": "Kleine Adventkonzerte – 30 Minuten Orgelmusik (Konservatorium für Kirchenmusik)",
+"o": "Mariahilferkirche",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "mariahilferkirche"
+},
+{
+"d": "2026-12-19",
+"t": "18:00",
+"ti": "Weihnachtsliederabend der Grazer Kapellknaben",
+"o": "Schutzengelkirche",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schutzengelkirche"
+},
+{
+"d": "2026-12-19",
+"t": "18:15",
+"ti": "„O Spross aus Isais Wurzel“ – Adventvesper mit Orgelmusik (DomResonanzen)",
+"o": "Grazer Dom",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "grazerdom"
+},
+{
+"d": "2026-12-19",
+"t": "18:15",
+"ti": "Nacht der 1000 Lichter – „Stille Nacht“, spirituelle Wanderung durch die Basilika",
+"o": "Basilika Mariatrost",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "basilikamariatrost"
+},
+{
+"d": "2026-12-20",
+"t": "17:00",
+"ti": "Adventkonzert der Chorgemeinschaft Cantichorum",
+"o": "Pfarrkirche Straßgang",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "pfarrkirchestraßgang"
+},
+{
+"d": "2026-12-20",
+"t": "17:00",
+"ti": "Mariatroster Advent – Mariatroster Männervokalwirtschaft",
+"o": "Basilika Mariatrost",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "basilikamariatrost"
+},
+{
+"d": "2026-12-24",
+"t": "14:00",
+"ti": "Kantatengottesdienst: Bach, Weihnachtsoratorium Teil 2 (Grazer Kapellknaben, Capella Calliope)",
+"o": "Herz-Jesu-Kirche Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "herzjesukirchegraz"
+},
+{
+"d": "2026-12-29",
+"t": "20:00",
+"ti": "Konzert zum Jahresschluss – „Rhapsody in Blue“ (Küchler-Blessing, Orgel / Reinhold Friedrich, Trompete)",
+"o": "Grazer Dom",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "grazerdom"
+},
+{
+"d": "2026-12-31",
+"t": "19:00",
+"ti": "Silvesterkonzert: Händel „Messias“ – Grazer Evangelische Kantorei",
+"o": "Evangelische Heilandskirche",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "evangelischeheilandskirche"
+},
+{
+"d": "2026-12-31",
+"t": "23:30",
+"ti": "Orgelmusik zum Jahreswechsel – Matthias Unterkofler",
+"o": "Herz-Jesu-Kirche Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "herzjesukirchegraz"
+},
+{
+"d": "2026-12-15",
+"t": "19:00",
+"ti": "„Across the Universe“ – Sternenlicht und Ewigkeit (Astrophysik, Theologie & Piano)",
+"o": "Bildungsforum bei den Minoriten",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "bildungsforumbeidenminoriten"
+},
+{
+"d": "2026-12-18",
+"t": "15:00",
+"ti": "Die Brauttruhen der Paola Gonzaga im Grazer Dom – Spezialführung mit Tosca Purr",
+"o": "Diözesanmuseum Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "diözesanmuseumgraz"
+},
+{
+"d": "2026-12-23",
+"t": "17:00",
+"ti": "Friedenslicht 2026 – Klänge, die innehalten lassen (Olena Mishchii, Cello)",
+"o": "Stadtpfarrkirche Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "stadtpfarrkirchegraz"
+},
+{
+"d": "2027-01-22",
+"t": "18:00",
+"ti": "Midissage Gemeinschaftsausstellung der Freien Galerie Graz",
+"o": "Café Restaurant Rondo, Marienplatz 1",
+"u": "https://kultur.graz.at/kalender/event/1796212508",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"ort_id": "caférestaurantrondo"
+},
+{
+"d": "2026-11-01",
+"ti": "Weihnachten kann man riechen. Eine Ausstellung für die Sinne",
+"o": "Diözesanmuseum Graz",
+"u": "https://kultur.graz.at/kalender/event/1796290184",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-10",
+"ort_id": "diözesanmuseumgraz"
+},
+{
+"d": "2026-11-28",
+"ti": "Advent in Mariatrost – Adventausstellung",
+"o": "Basilika Mariatrost",
+"u": "https://www.kirchego.at/dl/rqmnJKJNKNOKJqx4kJK/",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-06",
+"ort_id": "basilikamariatrost"
+},
+{
+"d": "2027-08-06",
+"ti": "Sunny Days Festival 2027 (bis 7.8.)",
+"o": "Dietersdorf (Graz-Umgebung)",
+"u": "https://wakmusic.at/",
+"k": "Festivals",
+"art": "Festivals",
+"m": [
+"NEU"
+],
+"um": true,
+"bis": "2027-08-07",
+"auch": [
+"2027-08-07"
+],
+"ort_id": "dietersdorf"
 }
 ]
 }
