@@ -1705,19 +1705,9 @@
 },
 {
 "d": "2026-12-19",
-"t": "11:00",
-"ti": "Führung „Alt erzählt! Alter zählt!“",
-"o": "Volkskundemuseum",
-"u": "https://www.museum-joanneum.at/volkskunde/unser-programm/kalender/event/19.12.2026_64857/alt-erzaehlt-alter-zaehlt-1",
-"k": "Ausstellungen",
-"art": "Führung",
-"ort_id": "volkskundemuseum"
-},
-{
-"d": "2026-12-19",
 "t": "11:15",
 "ti": "„STILLE | ZEIT | JETZT“ – Rauchenberger im Gespräch mit Elisabeth Gschiel",
-"o": "KULTUM",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
 "u": "https://www.kultum.at/einrichtung/137/kalender",
 "m": [
 "NEU"
@@ -12693,8 +12683,72 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-16",
+"bis": "2027-01-06",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "volkskundemuseum"
+},
+{
+"d": "2026-12-14",
+"t": "09:00",
+"ti": "Understory - Kapitel 1: Literatur, ein Ort um sich zu versammeln",
+"o": "Afro-Asiatisches Institut",
+"u": "https://kultur.graz.at/kalender/event/1778822605",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-31",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "afroasiatischesinstitut"
+},
+{
+"d": "2026-12-14",
+"t": "10:00",
+"ti": "Trembling Horizons",
+"o": "Akademie Graz",
+"u": "https://kultur.graz.at/kalender/event/1788324726",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-17",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "akademiegraz"
+},
+{
+"d": "2026-12-14",
+"ti": "GOTT HAT KEIN MUSEUM",
+"o": "KULTUM - Kulturzentrum bei den Minoriten",
+"u": "https://kultur.graz.at/kalender/event/1788358793",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-31",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "kultum"
+},
+{
+"d": "2026-12-14",
+"t": "13:00",
+"ti": "KLAUS KADA \"NUANCEN UND ATMOSPHÄREN - EIN ŒUVRE, IN FRAGMENTEN…“",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://kultur.graz.at/kalender/event/1788766519",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-22",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "muwamuseumderwahrnehmung"
 },
 {
 "d": "2026-12-15",
@@ -12708,8 +12762,40 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-15",
+"bis": "2027-07-10",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "kultum"
+},
+{
+"d": "2026-12-14",
+"t": "13:00",
+"ti": "BETTINA PASCHKE \"Linien ziehen“",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://kultur.graz.at/kalender/event/1789542115",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-10",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "muwamuseumderwahrnehmung"
+},
+{
+"d": "2026-12-14",
+"ti": "2. KLEINSTE BIENNALE der WELT in GRAZ",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1792050288",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-31",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "graz"
 },
 {
 "d": "2026-12-16",
@@ -12747,14 +12833,27 @@
 "m": [
 "NEU"
 ],
-"lauf": true,
-"bis": "2026-12-18",
 "ort_id": "atelier12"
+},
+{
+"d": "2026-12-14",
+"ti": "fantastische fenster am waldesrand",
+"o": "Graz",
+"u": "https://kultur.graz.at/kalender/event/1793624429",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-10",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "graz"
 },
 {
 "d": "2026-12-17",
 "t": "15:00",
-"ti": "Vernissage Camouflage",
+"ti": "Vernissage „Camouflage“",
 "o": "Straßganger Kulturzentrum",
 "u": "https://kultur.graz.at/kalender/event/1793865718",
 "k": "Ausstellungen",
@@ -12762,26 +12861,39 @@
 "m": [
 "NEU"
 ],
-"lauf": true,
-"bis": "2026-12-17",
 "ort_id": "straßgangerkulturzentrum"
 },
 {
-"d": "2026-12-16",
-"t": "17:00",
-"ti": "Weihnachtszauber in den versteckten Innenhöfen der Grazer Altstadt",
+"d": "2026-12-14",
+"t": "08:00",
+"ti": "♫♪ Fröhliche  Weihnacht …",
 "o": "Graz",
-"u": "https://kultur.graz.at/kalender/event/1794389336",
+"u": "https://kultur.graz.at/kalender/event/1793866573",
 "k": "Ausstellungen",
-"art": "Führungen",
+"art": "Ausstellungen",
 "m": [
 "NEU"
 ],
-"auch": [
-"2026-12-18",
-"2026-12-22"
-],
+"lauf": true,
+"bis": "2026-12-22",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "graz"
+},
+{
+"d": "2026-12-14",
+"t": "09:30",
+"ti": "ADVENTMARKT im Steirischen Heimatwerk",
+"o": "Steirisches Heimatwerk",
+"u": "https://kultur.graz.at/kalender/event/1793867127",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-24",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "steirischesheimatwerk"
 },
 {
 "d": "2026-12-14",
@@ -12813,8 +12925,24 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-16",
+"bis": "2027-01-02",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "galeriebachlechner"
+},
+{
+"d": "2026-12-14",
+"ti": "Die Eigenarten dreier Herren",
+"o": "Galerie Sommer",
+"u": "https://kultur.graz.at/kalender/event/1794902975",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-02",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "galeriesommer"
 },
 {
 "d": "2026-12-16",
@@ -12828,7 +12956,8 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-16",
+"bis": "2026-12-19",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "galeriecentrumgraz"
 },
 {
@@ -12843,7 +12972,8 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-15",
+"bis": "2026-12-30",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "galeriereicherarts"
 },
 {
@@ -12858,7 +12988,8 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-15",
+"bis": "2027-02-12",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "hda"
 },
 {
@@ -12886,7 +13017,8 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-17",
+"bis": "2027-01-29",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "galeriegrill"
 },
 {
@@ -12903,6 +13035,22 @@
 "ort_id": "pfarrkirchestandrä"
 },
 {
+"d": "2026-12-14",
+"t": "08:00",
+"ti": "[STÜH] Holz:Scheit:Krippe",
+"o": "Pfarrkirche Graz-Mariahilf",
+"u": "https://kultur.graz.at/kalender/event/1795592043",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-20",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "pfarrkirchegrazmariahilf"
+},
+{
 "d": "2026-12-15",
 "t": "11:00",
 "ti": "FRAGMENT - Harald Mauerlechner",
@@ -12914,7 +13062,8 @@
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-15",
+"bis": "2027-01-30",
+"zus": "Ende laut kultur.graz.at",
 "ort_id": "gewürzhausvandenberg"
 },
 {
@@ -12929,6 +13078,22 @@
 "NEU"
 ],
 "ort_id": "graz"
+},
+{
+"d": "2026-12-14",
+"t": "17:00",
+"ti": "VITRUBIONTEN",
+"o": "Rösselmühle",
+"u": "https://kultur.graz.at/kalender/event/1796204691",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2026-12-22",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "rösselmühle"
 },
 {
 "d": "2026-12-30",
@@ -12963,19 +13128,35 @@
 "ort_id": "kristallwerk"
 },
 {
-"d": "2026-12-19",
-"t": "11:15",
-"ti": "STILLE | ZEIT | JETZT",
-"o": "KULTUM - Kulturzentrum bei den Minoriten",
-"u": "https://kultur.graz.at/kalender/event/1797234493",
+"d": "2026-12-14",
+"ti": "funke(l)n",
+"o": "esc medien kunst labor",
+"u": "https://kultur.graz.at/kalender/event/1796902293",
 "k": "Ausstellungen",
 "art": "Ausstellungen",
 "m": [
 "NEU"
 ],
 "lauf": true,
-"bis": "2026-12-19",
-"ort_id": "kultum"
+"bis": "2027-01-17",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "escmedienkunstlabor"
+},
+{
+"d": "2026-12-14",
+"t": "10:00",
+"ti": "FOMAZEKESCH SPEZIAL",
+"o": "Galerie Transit",
+"u": "https://kultur.graz.at/kalender/event/1796904876",
+"k": "Ausstellungen",
+"art": "Ausstellungen",
+"m": [
+"NEU"
+],
+"lauf": true,
+"bis": "2027-01-15",
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "galerietransit"
 },
 {
 "d": "2027-01-18",
