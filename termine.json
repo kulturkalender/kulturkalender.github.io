@@ -11,6 +11,9 @@
 "lauf": true,
 "bis": "2027-02-14",
 "t": "10:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "grazmuseumsackstraße"
 },
 {
@@ -46,6 +49,9 @@
 "lauf": true,
 "bis": "2027-04-18",
 "t": "10:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "grazmuseumsackstraße"
 },
 {
@@ -171,6 +177,9 @@
 "art": "Ausstellungen",
 "lauf": true,
 "bis": "2027-01-23",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "forumstadtpark"
 },
 {
@@ -238,6 +247,9 @@
 "art": "Ausstellungen",
 "o": "Flughafen Graz Thalerhof",
 "lauf": true,
+"auch": [
+"2026-12-15"
+],
 "ort_id": "flughafengrazthalerhof"
 },
 {
@@ -253,6 +265,9 @@
 "k": "Ausstellungen",
 "lauf": true,
 "art": "Ausstellungen",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "querort"
 },
 {
@@ -279,6 +294,20 @@
 "ort_id": "grazmuseumsackstraße"
 },
 {
+"d": "2026-12-12",
+"ti": "Seiichi Furuya: Mémoires",
+"o": "Camera Austria (Kunsthaus Graz)",
+"u": "https://camera-austria.at/",
+"k": "Ausstellungen",
+"art": "Ausstellung (Fotografie)",
+"lauf": true,
+"bis": "2027-02-21",
+"auch": [
+"2026-12-15"
+],
+"ort_id": "cameraaustria"
+},
+{
 "d": "2026-12-11",
 "ti": "Space Race. Outer Spaces",
 "o": "Kunsthaus Graz",
@@ -301,6 +330,9 @@
 ],
 "lauf": true,
 "bis": "2027-03-25",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "galerieschnitzlerundlindsberger"
 },
 {
@@ -315,6 +347,9 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "kunstgarten"
 },
 {
@@ -329,6 +364,9 @@
 ],
 "lauf": true,
 "bis": "2027-02-28",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "graz"
 },
 {
@@ -341,6 +379,9 @@
 "lauf": true,
 "bis": "2026-12-17",
 "t": "09:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "quartierleech"
 },
 {
@@ -383,6 +424,9 @@
 "lauf": true,
 "bis": "2027-01-09",
 "t": "10:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "rotor"
 },
 {
@@ -398,6 +442,9 @@
 "lauf": true,
 "bis": "2027-01-01",
 "t": "08:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "rathaus"
 },
 {
@@ -410,6 +457,9 @@
 "lauf": true,
 "bis": "2027-01-29",
 "t": "08:00",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "galeriezwischenbilderimsozialamtderstadtgraz"
 },
 {
@@ -571,7 +621,7 @@
 "k": "Konzerte",
 "art": "Swing-Weihnacht",
 "m": [
-"NEU"
+"ABGESAGT"
 ],
 "ort_id": "orpheum"
 },
@@ -631,7 +681,7 @@
 "2026-12-17"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 16./17.12.",
 "ort_id": "hlh"
 },
@@ -710,6 +760,7 @@
 "k": "Ausstellungen",
 "art": "Ausstellungen",
 "auch": [
+"2026-12-15",
 "2026-12-16",
 "2027-01-13",
 "2027-02-24",
@@ -719,7 +770,7 @@
 "m": [
 "NEU"
 ],
-"bis": "2026-12-14",
+"bis": "2026-12-15",
 "ort_id": "steiermärkischelandesbibliothek"
 },
 {
@@ -766,9 +817,10 @@
 "NEU"
 ],
 "auch": [
+"2026-12-15",
 "2026-12-16"
 ],
-"bis": "2026-12-14",
+"bis": "2026-12-15",
 "ort_id": "steirischesvolksbildungswerk"
 },
 {
@@ -837,20 +889,6 @@
 "NEU"
 ],
 "ort_id": "lendhafen"
-},
-{
-"d": "2026-12-16",
-"t": "19:15",
-"ti": "Swing-Café (The Lindy Cats)",
-"o": "Postgarage Café",
-"u": "https://www.postgarage.at/program/the-lindy-cats-pres-swing-caf%C3%A9_2026-12-16/",
-"k": "Tanzen",
-"art": "Swingtanz, Lindy Hop",
-"zus": "auch 13.1., 27.1.2027 (Postgarage: 18:15 inkl. Schnupperstunde)",
-"m": [
-"NEU"
-],
-"ort_id": "postgarage"
 },
 {
 "d": "2026-12-16",
@@ -1173,7 +1211,7 @@
 {
 "d": "2026-12-17",
 "t": "20:00",
-"ti": "Archive Pleasure Social Club",
+"ti": "Archive Pleasure Social Club – „Weiß wie Schnee, is des schee“",
 "o": "Café Wolf, Annenstraße 18",
 "k": "Konzerte",
 "u": "https://www.facebook.com/events/988464640678708/",
@@ -1833,7 +1871,7 @@
 ],
 "zus": "„special“-Kontingent frei",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -2361,9 +2399,9 @@
 {
 "d": "2026-12-28",
 "t": "19:00",
-"ti": "Science Busters „Bauernsilvester“",
+"ti": "Science Busters – Bauernsilvester 2026 – special",
 "o": "Helmut List Halle, Detroit Room",
-"u": "https://www.oeticket.com/event/science-busters-bauernsilvester-2026-helmut-list-halle-21325130/",
+"u": "https://www.helmut-list-halle.com/event/science-busters-bauernsilvester-2026/",
 "k": "Kabarett & Kleinkunst",
 "art": "Wissenschaftskabarett",
 "m": [
@@ -2378,7 +2416,7 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/gernot-kulis-7/",
 "k": "Kabarett & Kleinkunst",
-"art": "Comedy-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -2422,7 +2460,7 @@
 "2026-12-31"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "zus": "auch 31.12.",
 "ort_id": "hlh"
 },
@@ -3497,7 +3535,7 @@
 "ti": "Brovtsyn, Várdai, Goloubitskaia",
 "o": "Kammermusiksaal, congress graz",
 "k": "Konzerte",
-"u": "https://www.eventfinder.at/graz/veranstaltungen/naechsten-monat/",
+"u": "https://musikverein-graz.at/konzerte/14-01-2027-kammerkonzert-boris-brovtsyn-istvan-vardai-alexandra-goloubitskaia/",
 "art": "Kammermusik, Klassik",
 "t": "19:30",
 "m": [
@@ -3882,7 +3920,7 @@
 "d": "2027-01-18",
 "ti": "Leleux, Bruckner Orchester Linz, Liya Petrova",
 "o": "Musikverein",
-"u": "https://musikverein-graz.at/kalender/",
+"u": "https://musikverein-graz.at/konzerte/18-01-2027-orchesterkonzert-francois-leleux-bruckner-orchester-linz-liya-petrova/",
 "auch": [
 "2027-01-19"
 ],
@@ -3927,9 +3965,10 @@
 "art": "Ausstellungen",
 "zus": "Datum laut Seite widersprüchlich",
 "auch": [
+"2026-12-15",
 "2027-01-19"
 ],
-"bis": "2026-12-14",
+"bis": "2026-12-15",
 "ort_id": "bildungscampusgraz"
 },
 {
@@ -3972,7 +4011,7 @@
 ],
 "zus": "auch 21.1.",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "t": "19:30",
 "ort_id": "hlh"
 },
@@ -4247,10 +4286,10 @@
 },
 {
 "d": "2027-01-22",
-"ti": "maschek „Das war 2026“",
+"ti": "maschek – Das war 2026 – special",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/maschek-das-war-2026-der-jahresrueckblick-helmut-list-halle-21855930/",
+"u": "https://www.helmut-list-halle.com/event/maschek-das-war-2026-2/",
 "art": "Satire-Jahresrückblick",
 "zus": "auch 23.1.",
 "t": "20:00",
@@ -4617,7 +4656,7 @@
 },
 {
 "d": "2027-01-27",
-"ti": "Les Machines Molles",
+"ti": "Les Machines Molles (A)",
 "o": "Café Wolf (auch 16.1. Bluegarage)",
 "u": "https://www.facebook.com/events/1961917797851231/",
 "k": "Konzerte",
@@ -4689,7 +4728,7 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/peter-filzmaier-armin-wolf-4/",
 "k": "Lesungen & Vorträge",
-"art": "Kabarett/Politik",
+"art": "Kabarett/Kleinkunst",
 "t": "19:30",
 "m": [
 "NEU"
@@ -4749,7 +4788,7 @@
 {
 "d": "2027-01-28",
 "t": "20:00",
-"ti": "Orange Gone",
+"ti": "Orange Gone (A)",
 "o": "Café Wolf, Annenstraße 18",
 "k": "Konzerte",
 "u": "https://www.facebook.com/events/4589241277887018/",
@@ -4814,9 +4853,9 @@
 "d": "2027-01-29",
 "ti": "Till Reiners",
 "o": "Helmut List Halle",
-"u": "https://www.eventfinder.at/graz/veranstaltungen/naechsten-monat/",
+"u": "https://www.helmut-list-halle.com/event/till-reiners/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "m": [
 "NEU"
@@ -4878,11 +4917,11 @@
 },
 {
 "d": "2027-01-30",
-"ti": "Benedikt Mitmannsgruber „1996“",
+"ti": "Benedikt Mitmannsgruber – 1996 – special",
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/benedikt-mitmannsgruber-1996-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "m": [
 "NEU"
@@ -5077,7 +5116,7 @@
 "o": "Stadtbibliothek Schillerplatz",
 "u": "https://www.grazmuseum.at/event/",
 "k": "Lesungen & Vorträge",
-"art": "Vortrag",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
@@ -5125,14 +5164,16 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/michael-niavarani/2027-02-02/",
 "auch": [
+"2027-02-03",
 "2027-02-04"
 ],
 "zus": "bis 4.2.",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "AUSVERKAUFT"
 ],
+"t": "19:30",
 "ort_id": "hlh"
 },
 {
@@ -5207,7 +5248,7 @@
 },
 {
 "d": "2027-02-03",
-"ti": "Les Fleurs",
+"ti": "Les Fleurs (SK, I, A)",
 "o": "Café Wolf, Annenstraße 18",
 "k": "Konzerte",
 "art": "Café Wolf · 2027-02-17 Strom",
@@ -5572,11 +5613,11 @@
 "ti": "Tahnee „Ein Touch too much“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"u": "https://www.helmut-list-halle.com/event/tahnee/",
 "m": [
 "NEU"
 ],
-"art": "Comedy-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -5693,6 +5734,7 @@
 "m": [
 "NEU"
 ],
+"t": "19:30",
 "ort_id": "hlh"
 },
 {
@@ -5888,14 +5930,15 @@
 },
 {
 "d": "2027-02-11",
-"ti": "Stefan Jürgens",
+"ti": "Stefan Jürgens – Liebe! …erstmals dich selbst",
 "o": "Helmut List Halle Detroit Room",
 "k": "Konzerte",
-"u": "https://www.songkick.com/de/concerts/43389550-stefan-jurgens-at-helmut-list-halle-detroit-room",
+"u": "https://www.helmut-list-halle.com/event/stefan-juergens/",
 "m": [
 "NEU"
 ],
 "art": "Liedermacher",
+"t": "20:00",
 "ort_id": "helmutlisthalledetroitroom"
 },
 {
@@ -5994,7 +6037,7 @@
 "d": "2027-02-13",
 "ti": "Loriot „Szenen einer Ehe“",
 "o": "Helmut List Halle",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"u": "https://www.helmut-list-halle.com/event/loriot-szenen-einer-ehe/",
 "k": "Theater & Oper",
 "art": "Senta Berger, F. v. Thun",
 "t": "19:30",
@@ -6347,7 +6390,7 @@
 },
 {
 "d": "2027-02-24",
-"ti": "Jezzinecht",
+"ti": "Jezzinecht (A)",
 "o": "Café Wolf, Annenstraße 18",
 "u": "https://www.facebook.com/events/5830638537161160/",
 "k": "Konzerte",
@@ -6391,7 +6434,7 @@
 "m": [
 "NEU"
 ],
-"art": "ABBA-Tribute-Show",
+"art": "Musical & Operette",
 "ort_id": "hlh"
 },
 {
@@ -6424,7 +6467,7 @@
 "d": "2027-02-25",
 "ti": "Rudolf Buchbinder – Beethoven-Gala",
 "o": "Musikverein",
-"u": "https://musikverein-graz.at/kalender/",
+"u": "https://musikverein-graz.at/konzerte/25-02-2027-festkonzert-rudolf-buchbinder-beethoven-gala/",
 "m": [
 "KARTEN SICHERN"
 ],
@@ -6550,11 +6593,12 @@
 },
 {
 "d": "2027-02-26",
-"ti": "Grupo Compay Segundo",
+"ti": "Grupo Compay Segundo de Buena Vista Social Club",
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/grupo-compay-segundo-de-buena-vista-social-club/",
 "k": "Konzerte",
 "art": "Buena Vista Social Club",
+"t": "20:00",
 "ort_id": "hlh"
 },
 {
@@ -6649,11 +6693,11 @@
 "ti": "Petutschnig Hons „Hons im Glück“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/petutschnig-hons-hons-im-glueck-helmut-list-halle-21709426/",
+"u": "https://www.helmut-list-halle.com/event/petutschnig-hons-2/",
 "m": [
 "NEU"
 ],
-"art": "Kärntner Kabarett",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -7643,9 +7687,13 @@
 "d": "2027-03-12",
 "ti": "Toxische Pommes „Wunschlos unglücklich“",
 "o": "Helmut List Halle",
-"u": "https://www.oeticket.com/event/toxische-pommes-wunschlos-ungluecklich-helmut-list-halle-22038168/",
+"u": "https://www.helmut-list-halle.com/event/toxische-pommes/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
+"t": "20:00",
+"m": [
+"AUSVERKAUFT"
+],
 "ort_id": "hlh"
 },
 {
@@ -7662,7 +7710,7 @@
 },
 {
 "d": "2027-03-13",
-"ti": "„Chocolat“",
+"ti": "Chocolat – special",
 "o": "Helmut List Halle",
 "k": "Lesungen & Vorträge",
 "u": "https://www.helmut-list-halle.com/event/chocolat/",
@@ -7793,7 +7841,7 @@
 "o": "ABC Andritzer Begegnungs-Centrum",
 "u": "https://www.grazmuseum.at/event/",
 "k": "Lesungen & Vorträge",
-"art": "Vortrag",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
@@ -8033,12 +8081,13 @@
 },
 {
 "d": "2027-03-20",
-"ti": "Science Busters „Weltuntergang …“",
+"ti": "Science Busters – Weltuntergang für Fortgeschrittene",
 "o": "Helmut List Halle",
-"u": "https://www.oeticket.com/event/science-busters-weltuntergang-fuer-fortgeschrittene-die-wissenschaft-vom-ende-helmut-list-halle-22217368/",
+"u": "https://www.helmut-list-halle.com/event/science-busters-weltuntergang-fuer-fortgeschrittene-5/",
 "k": "Kabarett & Kleinkunst",
 "art": "Wissenschaftskabarett",
 "zus": "19.3. Greith-Haus",
+"t": "20:00",
 "ort_id": "hlh"
 },
 {
@@ -8310,7 +8359,7 @@
 "ti": "Martin Moder „Superintelligenz oder Sautrottel“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/martin-moder-superintelligenz-oder-sautrottel-helmut-list-halle-21960781/",
+"u": "https://www.helmut-list-halle.com/event/martin-moder/",
 "m": [
 "NEU"
 ],
@@ -8400,11 +8449,11 @@
 "ti": "Isabell Pannagl „Zeitverschwendung“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/isabell-pannagl-zeitverschwendung-helmut-list-halle-22179071/",
+"u": "https://www.helmut-list-halle.com/event/isabell-pannagl/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -8717,7 +8766,7 @@
 "ti": "Katharina Straßer & Band „Meine Kindheit auf Kassette“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://concerts50.com/show/katharina-strasser-band-in-graz-tickets-apr-09-2027",
+"u": "https://www.helmut-list-halle.com/event/katharina-strasser/",
 "m": [
 "NEU"
 ],
@@ -8861,11 +8910,11 @@
 {
 "d": "2027-04-13",
 "t": "17:30",
-"ti": "Vortrag: Wie gelang die Sanierung der Mur?",
+"ti": "Vortrag: Wie gelang die Sanierung der Mur? (Graz Museum)",
 "o": "Stadtbibliothek Gösting",
 "u": "https://www.grazmuseum.at/event/",
 "k": "Lesungen & Vorträge",
-"art": "Vortrag",
+"art": "Lesung/Vortrag/Diskussion",
 "m": [
 "NEU"
 ],
@@ -9151,7 +9200,8 @@
 ],
 "zus": "auch 17.4.",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
+"t": "19:30",
 "ort_id": "hlh"
 },
 {
@@ -9223,11 +9273,11 @@
 "ti": "„Schlamassel“ – Neuhauser & Dolezal",
 "o": "Helmut List Halle",
 "k": "Theater & Oper",
-"u": "https://www.oeticket.com/event/schlamassel-adele-neuhauser-und-christian-dolezal-helmut-list-halle-21938545/",
+"u": "https://www.helmut-list-halle.com/event/schlamassel-special/",
 "m": [
 "NEU"
 ],
-"art": "Theater-Duo",
+"art": "Kabarett/Kleinkunst",
 "t": "20:00",
 "ort_id": "hlh"
 },
@@ -9324,6 +9374,7 @@
 "u": "https://www.helmut-list-halle.com/event/songs-stories-ein-abend-mit-viktor-gernot/",
 "k": "Kabarett & Kleinkunst",
 "art": "Musik-Kabarett",
+"t": "19:30",
 "ort_id": "hlh"
 },
 {
@@ -9536,7 +9587,7 @@
 "ti": "10 Jahre LJSO Steiermark (Festkonzert)",
 "o": "Musikverein",
 "k": "Konzerte",
-"u": "https://musikverein-graz.at/kalender/",
+"u": "https://musikverein-graz.at/konzerte/26-04-2027-festkonzert-10-jahre-ljso-steiermark/",
 "m": [
 "NEU"
 ],
@@ -9618,7 +9669,8 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/was-lachen-sie/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
+"t": "19:30",
 "ort_id": "hlh"
 },
 {
@@ -9672,14 +9724,15 @@
 },
 {
 "d": "2027-04-29",
-"ti": "Olaf Schubert",
+"ti": "Olaf Schubert – special",
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/olaf-schubert/",
 "m": [
 "AUSVERKAUFT"
 ],
 "k": "Kabarett & Kleinkunst",
-"art": "Comedy",
+"art": "Kabarett/Kleinkunst",
+"t": "20:00",
 "ort_id": "hlh"
 },
 {
@@ -9734,11 +9787,11 @@
 "ti": "Christiane Rösinger liest „Joy of Ageing“",
 "o": "Helmut List Halle",
 "k": "Lesungen & Vorträge",
-"u": "https://www.oeticket.com/event/christiane-roesinger-liest-aus-joy-of-ageing-helmut-list-halle-22076957/",
+"u": "https://www.helmut-list-halle.com/event/christiane-roesinger/",
 "m": [
 "NEU"
 ],
-"art": "Lesung, Pop-Autorin",
+"art": "Lesung/Vortrag/Diskussion",
 "ort_id": "hlh"
 },
 {
@@ -10131,7 +10184,7 @@
 "d": "2027-05-14",
 "ti": "Riccardo Muti & Wiener Philharmoniker",
 "o": "Stefaniensaal",
-"u": "https://musikverein-graz.at/kalender/",
+"u": "https://musikverein-graz.at/konzerte/14-05-2027-riccardo-muti-wiener-philharmoniker/",
 "m": [
 "KARTEN SICHERN"
 ],
@@ -10296,7 +10349,8 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/alain-frei/",
 "k": "Kabarett & Kleinkunst",
-"art": "Comedy",
+"art": "Kabarett/Kleinkunst",
+"t": "20:00",
 "ort_id": "hlh"
 },
 {
@@ -10506,7 +10560,8 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/herr-schroeder/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
+"t": "20:00",
 "ort_id": "hlh"
 },
 {
@@ -10645,7 +10700,7 @@
 "ti": "The Simon & Garfunkel Story",
 "o": "Helmut List Halle",
 "k": "Konzerte",
-"u": "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender",
+"u": "https://www.helmut-list-halle.com/event/the-simon-garfunkel-story/",
 "m": [
 "NEU"
 ],
@@ -10782,7 +10837,7 @@
 "m": [
 "NEU"
 ],
-"art": "Stand-up-Comedy",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -10914,7 +10969,7 @@
 "ti": "Osees (US)",
 "o": "Helmut List Halle",
 "k": "Konzerte",
-"u": "https://www.oeticket.com/event/osees-us-helmut-list-halle-22211108/",
+"u": "https://www.helmut-list-halle.com/event/osees/",
 "m": [
 "NEU"
 ],
@@ -11653,7 +11708,7 @@
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "waagnerbirostraße98a"
 },
 {
@@ -11674,11 +11729,11 @@
 "ti": "Monica Weinzettl & Gerold Rudle „Statisten des Wahnsinns“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/weinzettl-rudle-statisten-des-wahnsinns-helmut-list-halle-21952566/",
+"u": "https://www.helmut-list-halle.com/event/weinzettl-rudle/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -11742,11 +11797,11 @@
 "ti": "Roland Düringer „Regenerationsabend 3.0“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/roland-dueringer-regenerationsabend-3-0-helmut-list-halle-21637929/",
+"u": "https://www.helmut-list-halle.com/event/roland-dueringer-3/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -11809,7 +11864,7 @@
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -11832,7 +11887,7 @@
 "o": "Helmut List Halle",
 "u": "https://www.helmut-list-halle.com/event/benedikt-mitmannsgruber-1996-4/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
@@ -11854,9 +11909,9 @@
 "2027-10-23"
 ],
 "t": "19:30",
-"ti": "Stipsits & Band „Energieferien“",
+"ti": "THOMAS STIPSITS & Band – ENERGIEFERIEN – TOUR",
 "o": "Helmut List Halle",
-"u": "https://www.oeticket.com/event/thomas-stipsits-stipsits-band-energieferien-tour-helmut-list-halle-22432556/",
+"u": "https://www.helmut-list-halle.com/event/thomas-stipsits-band-energieferien-tour/2027-10-22/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett & Musik",
 "m": [
@@ -11876,9 +11931,9 @@
 "u": "https://www.helmut-list-halle.com/event/emmvee-2/",
 "m": [
 "NEU",
-"KARTEN KNAPP"
+"AUSVERKAUFT"
 ],
-"art": "Comedy",
+"art": "Kabarett/Kleinkunst",
 "zus": "25.10. ausverkauft, 26.10. noch Karten",
 "ort_id": "hlh"
 },
@@ -12032,7 +12087,7 @@
 "t": "20:00",
 "ti": "Chilly Gonzales",
 "o": "Helmut List Halle",
-"u": "https://www.oeticket.com/event/chilly-gonzales-helmut-list-halle-22462714/",
+"u": "https://www.helmut-list-halle.com/event/chilly-gonzales/",
 "k": "Konzerte",
 "art": "Piano-Entertainer",
 "m": [
@@ -12092,7 +12147,7 @@
 "t": "19:30",
 "ti": "Hubert von Goisern X Lungau Big Band",
 "o": "Congress Graz",
-"u": "https://www.oeticket.com/event/hubert-von-goisern-x-lungau-big-band-congress-graz-22502731/",
+"u": "https://musikverein-graz.at/konzerte/11-11-2027-hubert-von-goisern-x-lungau-big-band/",
 "k": "Konzerte",
 "art": "Alpenrock & Bigband",
 "m": [
@@ -12143,9 +12198,9 @@
 "t": "20:00",
 "ti": "Toxische Pommes „Wunschlos unglücklich“",
 "o": "Helmut List Halle",
-"u": "https://www.oeticket.com/event/toxische-pommes-wunschlos-ungluecklich-helmut-list-halle-22038168/",
+"u": "https://www.helmut-list-halle.com/event/toxische-pommes-2/",
 "k": "Kabarett & Kleinkunst",
-"art": "Kabarett",
+"art": "Kabarett/Kleinkunst",
 "m": [
 "NEU"
 ],
@@ -12183,11 +12238,11 @@
 "ti": "Mike Supancic „Traumhafte Zeiten“",
 "o": "Helmut List Halle",
 "k": "Kabarett & Kleinkunst",
-"u": "https://www.oeticket.com/event/mike-supancic-traumhafte-zeiten-helmut-list-halle-22448214/",
+"u": "https://www.helmut-list-halle.com/event/mike-supancic-traumhafte-zeiten/",
 "m": [
 "NEU"
 ],
-"art": "Kabarett-Solo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -12282,7 +12337,7 @@
 "m": [
 "NEU"
 ],
-"art": "Musik-Kabarett-Duo",
+"art": "Kabarett/Kleinkunst",
 "ort_id": "hlh"
 },
 {
@@ -12701,6 +12756,9 @@
 "lauf": true,
 "bis": "2026-12-31",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "afroasiatischesinstitut"
 },
 {
@@ -12717,6 +12775,9 @@
 "lauf": true,
 "bis": "2026-12-17",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "akademiegraz"
 },
 {
@@ -12732,6 +12793,9 @@
 "lauf": true,
 "bis": "2026-12-31",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "kultum"
 },
 {
@@ -12748,6 +12812,9 @@
 "lauf": true,
 "bis": "2027-01-22",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-16"
+],
 "ort_id": "muwamuseumderwahrnehmung"
 },
 {
@@ -12780,6 +12847,9 @@
 "lauf": true,
 "bis": "2027-01-10",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-16"
+],
 "ort_id": "muwamuseumderwahrnehmung"
 },
 {
@@ -12795,6 +12865,9 @@
 "lauf": true,
 "bis": "2026-12-31",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "graz"
 },
 {
@@ -12848,6 +12921,9 @@
 "lauf": true,
 "bis": "2027-01-10",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "graz"
 },
 {
@@ -12877,6 +12953,9 @@
 "lauf": true,
 "bis": "2026-12-22",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "graz"
 },
 {
@@ -12893,6 +12972,9 @@
 "lauf": true,
 "bis": "2026-12-24",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "steirischesheimatwerk"
 },
 {
@@ -12909,6 +12991,7 @@
 "lauf": true,
 "bis": "2026-12-18",
 "auch": [
+"2026-12-15",
 "2026-12-18"
 ],
 "ort_id": "schlossberg"
@@ -12942,6 +13025,9 @@
 "lauf": true,
 "bis": "2027-01-02",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "galeriesommer"
 },
 {
@@ -13048,6 +13134,9 @@
 "lauf": true,
 "bis": "2026-12-20",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "pfarrkirchegrazmariahilf"
 },
 {
@@ -13093,6 +13182,9 @@
 "lauf": true,
 "bis": "2026-12-22",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "rösselmühle"
 },
 {
@@ -13140,6 +13232,9 @@
 "lauf": true,
 "bis": "2027-01-17",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "escmedienkunstlabor"
 },
 {
@@ -13156,6 +13251,9 @@
 "lauf": true,
 "bis": "2027-01-15",
 "zus": "Ende laut kultur.graz.at",
+"auch": [
+"2026-12-15"
+],
 "ort_id": "galerietransit"
 },
 {
@@ -13231,7 +13329,8 @@
 "2026-12-31",
 "2027-01-01",
 "2027-01-02",
-"2027-01-03"
+"2027-01-03",
+"2027-01-04"
 ],
 "ort_id": "fridafred"
 },
@@ -13265,7 +13364,8 @@
 "2026-12-31",
 "2027-01-01",
 "2027-01-02",
-"2027-01-03"
+"2027-01-03",
+"2027-01-04"
 ],
 "ort_id": "fridafred"
 },
@@ -13299,7 +13399,8 @@
 "2026-12-31",
 "2027-01-01",
 "2027-01-02",
-"2027-01-03"
+"2027-01-03",
+"2027-01-04"
 ],
 "ort_id": "fridafred"
 },
@@ -13325,7 +13426,7 @@
 "t": "19:00",
 "ti": "Der Nussknacker",
 "o": "Helmut List Halle",
-"u": "https://kultur.graz.at/kalender/event/1787726561",
+"u": "https://www.helmut-list-halle.com/event/der-nussknacker-3/",
 "k": "Ballett",
 "art": "Theater/Tanz",
 "m": [
@@ -13803,6 +13904,7 @@
 "NEU"
 ],
 "auch": [
+"2027-03-19",
 "2027-11-13"
 ],
 "ort_id": "postgarage"
@@ -13947,6 +14049,9 @@
 "art": "Musik",
 "m": [
 "NEU"
+],
+"auch": [
+"2027-08-27"
 ],
 "ort_id": "postgarage"
 },
@@ -14256,19 +14361,6 @@
 "ort_id": "postgarage"
 },
 {
-"d": "2026-12-30",
-"t": "19:00",
-"ti": "Community1632 pres. Bauernsilvester Edition",
-"o": "Postgarage",
-"u": "http://www.postgarage.at/program/community1632-pres-bauernsilvester-edition_2026-12-30/",
-"k": "Partys",
-"art": "Musik",
-"m": [
-"NEU"
-],
-"ort_id": "postgarage"
-},
-{
 "d": "2026-12-26",
 "t": "22:00",
 "ti": "NOCTURNAL VORTEX presents TEENAGE MUTANTS",
@@ -14327,19 +14419,6 @@
 "o": "Postgarage",
 "u": "http://www.postgarage.at/program/popella-pres-suli-puschban-kiri-rakete_2026-12-18/",
 "k": "Partys",
-"art": "Musik",
-"m": [
-"NEU"
-],
-"ort_id": "postgarage"
-},
-{
-"d": "2026-12-16",
-"t": "18:15",
-"ti": "The Lindy Cats pres. Swing-Café",
-"o": "Postgarage",
-"u": "http://www.postgarage.at/program/the-lindy-cats-pres-swing-caf%C3%A9_2026-12-16/",
-"k": "Konzerte",
 "art": "Musik",
 "m": [
 "NEU"
@@ -16303,7 +16382,8 @@
 "NEU"
 ],
 "auch": [
-"2027-01-23"
+"2027-01-23",
+"2027-02-27"
 ],
 "ort_id": "schauspielhaus"
 },
@@ -17488,20 +17568,9 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "brandhof21"
-},
-{
-"d": "2026-12-16",
-"t": "09:00",
-"ti": "Graz Dialogues on Early Music – Forschungsdiskurs (Vorträge & Konzerte)",
-"o": "Brandhof 21, Vera-Schwarz-Saal",
-"u": "https://kultur.graz.at/kalender/event/1796812219",
-"k": "Lesungen & Vorträge",
-"art": "Lesung/Vortrag/Diskussion",
-"m": [
-"NEU"
+"auch": [
+"2026-12-16"
 ],
-"vormittag": true,
 "ort_id": "brandhof21"
 },
 {
@@ -17939,6 +18008,1300 @@
 "2027-08-07"
 ],
 "ort_id": "dietersdorf"
+},
+{
+"d": "2026-12-19",
+"t": "10:30",
+"ti": "Der präparierten Natur auf der Spur – Pflanzenpräparation (Einblicke mit der Präparatorin)",
+"o": "Naturkundemuseum (Joanneumsviertel)",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "naturkundemuseum"
+},
+{
+"d": "2027-01-15",
+"t": "16:30",
+"ti": "Insekten zeichnen mit Tuschestift (Workshop)",
+"o": "Studienzentrum Naturkunde",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Kurse & Workshops",
+"art": "Kurse & Workshops",
+"m": [
+"NEU"
+],
+"ort_id": "studienzentrumnaturkunde"
+},
+{
+"d": "2026-12-20",
+"t": "13:00",
+"ti": "Wir verschlafen den Winter (Kinderprogramm)",
+"o": "Naturkundemuseum (Joanneumsviertel)",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Kinder",
+"art": "Kinder/Jugend",
+"m": [
+"NEU"
+],
+"ort_id": "naturkundemuseum"
+},
+{
+"d": "2027-01-28",
+"t": "11:00",
+"ti": "Eva Kranenburg liest aus „Freunde“ (Junges Literaturhaus, Lesung für Schulklassen ab 14)",
+"o": "Literaturhaus Graz",
+"u": "https://literaturhaus-graz.at/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-03-04",
+"t": "11:00",
+"ti": "Daniela Dröscher liest aus „Mädchen allein zu zweit“ (Junges Literaturhaus, Lesung für Schulklassen ab 14)",
+"o": "Literaturhaus Graz",
+"u": "https://literaturhaus-graz.at/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "literaturhaus"
+},
+{
+"d": "2026-04-24",
+"ti": "Blümchensex. Das bunte Treiben der Pflanzen",
+"o": "Naturkundemuseum (Joanneumsviertel)",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-09-12",
+"m": [
+"NEU"
+],
+"ort_id": "naturkundemuseum"
+},
+{
+"d": "2026-04-24",
+"ti": "Eisenrose und Chrysanthemen-Stein",
+"o": "Naturkundemuseum (Joanneumsviertel)",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-04-18",
+"m": [
+"NEU"
+],
+"ort_id": "naturkundemuseum"
+},
+{
+"d": "2026-06-01",
+"ti": "Walter Langhammer. Graz–Indien",
+"o": "Museum für Geschichte",
+"u": "https://www.museum-joanneum.at/museum-fuer-geschichte",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-01-06",
+"m": [
+"NEU"
+],
+"ort_id": "museumfürgeschichte"
+},
+{
+"d": "2026-06-01",
+"ti": "Nach dem Krieg. Humanitäre Hilfe und Wiederaufbau für die Steiermark",
+"o": "Museum für Geschichte",
+"u": "https://www.museum-joanneum.at/museum-fuer-geschichte",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-01-06",
+"m": [
+"NEU"
+],
+"ort_id": "museumfürgeschichte"
+},
+{
+"d": "2026-06-01",
+"ti": "Aufbruch! Steiermark ↔ Kärnten",
+"o": "Museum für Geschichte",
+"u": "https://www.museum-joanneum.at/museum-fuer-geschichte",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-01-06",
+"m": [
+"NEU"
+],
+"ort_id": "museumfürgeschichte"
+},
+{
+"d": "2027-01-15",
+"t": "16:00",
+"ti": "Tag der offenen Sammlung – Kurzführungen durch die naturkundlichen Sammlungen (Anmeldung bis 14.1.)",
+"o": "Studienzentrum Naturkunde",
+"u": "https://www.museum-joanneum.at/naturkundemuseum",
+"k": "Ausstellungen",
+"art": "Aktionstag",
+"m": [
+"NEU"
+],
+"ort_id": "studienzentrumnaturkunde"
+},
+{
+"d": "2026-12-01",
+"ti": "Gemeinschaftsausstellung der Freien Galerie Graz",
+"o": "FÄRBEREI, Färbergasse 7",
+"u": "https://freiegalerie.org/",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2026-12-19",
+"m": [
+"NEU"
+],
+"ort_id": "färberei"
+},
+{
+"d": "2027-05-20",
+"t": "18:00",
+"ti": "Indiepartment presents FJØRT",
+"o": "Postgarage",
+"u": "http://www.postgarage.at/program/indiepartment-presents-fj%C3%B8rt_2027-05-20/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "postgarage"
+},
+{
+"d": "2026-12-30",
+"t": "21:00",
+"ti": "LOWKEY WEDNESDAY - Pre-NYE Edition",
+"o": "Postgarage",
+"u": "http://www.postgarage.at/program/lowkey-wednesday-pre-nye-edition_2026-12-30/",
+"k": "Partys",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "postgarage"
+},
+{
+"d": "2027-01-11",
+"t": "18:30",
+"ti": "Offenes Impro",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/offenes-impro-2027",
+"k": "Kabarett & Kleinkunst",
+"art": "Impro",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-01-21",
+"t": "19:00",
+"ti": "Iris hört zu",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/iris-hoert-zu-xmas-special-2026",
+"k": "Lesungen & Vorträge",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-03-11",
+"t": "20:00",
+"ti": "Andrew Collett",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/andrew-collett-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-03-13",
+"t": "20:00",
+"ti": "Tango Nuevo",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/tango-nuevo-2027",
+"k": "Konzerte",
+"art": "Tango Nuevo (Konzert)",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-06-17",
+"t": "20:00",
+"ti": "Aniada a Noar & Martin Moro – Open Air (Murwärts 2027)",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/aniada-a-noar-martin-moro-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-07-02",
+"t": "20:00",
+"ti": "Austropop Open Air (Murwärts 2027)",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/austropop-open-air-murwaerts-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-07-23",
+"t": "20:00",
+"ti": "Charlie & die Kaischlabuam – Open Air (Murwärts 2027)",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/charlie-und-die-kaischlabuam-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-10-02",
+"t": "20:00",
+"ti": "Flo Ertl & Robin Resch",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/flo-ertl-robin-resch-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-11-03",
+"t": "20:00",
+"ti": "Soko Dixie",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/soko-dixie-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-11-11",
+"t": "20:00",
+"ti": "Cradle Collective",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/cradle-collective-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-11-12",
+"t": "20:00",
+"ti": "Crossing Strings",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/crossing-strings-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-07-17",
+"t": "20:00",
+"ti": "Eine Italienische Sommernacht 2027",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-italienische-sommernacht-2027/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schloßbergbühnekasematten"
+},
+{
+"d": "2027-03-11",
+"t": "18:30",
+"ti": "Symphonie",
+"o": "Schauspielhaus Graz - Redoutensaal",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/symphonie/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-03-11",
+"t": "11:00",
+"ti": "Symphonie",
+"o": "Schauspielhaus Graz - Redoutensaal",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/symphonie/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-03-13",
+"t": "20:00",
+"ti": "Zwillingswelten",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/zwillingswelten/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-02-26",
+"t": "11:30",
+"ti": "Die Waffen nieder!",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-waffen-nieder/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-02-24",
+"t": "19:30",
+"ti": "Die Schattenpräsidentinnen",
+"o": "Schauspielhaus Graz - Hauptbühne",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/die-schattenpraesidentinnen/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-26"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2026-12-25",
+"t": "19:30",
+"ti": "FACK JU GÖHTE – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/fack-ju-goehte-das-musical/2026-12-25/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2026-12-26"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2026-12-27",
+"t": "14:00",
+"ti": "FACK JU GÖHTE – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/fack-ju-goehte-das-musical/2026-12-27/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2026-12-30",
+"t": "19:30",
+"ti": "Monika Gruber",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/monika-gruber-2-4/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"AUSVERKAUFT",
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-01-24",
+"t": "11:00",
+"ti": "Die Schöne und das Biest – special",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/die-schoene-und-das-biest/2027-01-24/1/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "hlh"
+},
+{
+"d": "2027-01-24",
+"t": "15:00",
+"ti": "Die Schöne und das Biest – special",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/die-schoene-und-das-biest/2027-01-24/2/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-01-29",
+"t": "20:30",
+"ti": "Thomas Bernhard Machine",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/thomas-bernhard-machine/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-01-31",
+"t": "19:00",
+"ti": "Schwanensee – International Ballet Company Italia",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/schwanensee-international-ballet-company-italia-2/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-02-08",
+"t": "18:45",
+"ti": "impuls Festival 2027 | Komponist:innengespräch",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/impuls-festival-2027/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-02-19",
+"t": "17:30",
+"ti": "Titanic",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/titanic/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-02-19",
+"t": "19:30",
+"ti": "Drei Haselnüsse für Aschenbrödel – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/drei-haselnuesse-fuer-aschenbroedel-das-musica/2027-02-19/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-20"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-02-19",
+"t": "20:45",
+"ti": "Crime Night",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/crime-night-3-2/2027-02-19/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-20"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-02-20",
+"t": "14:00",
+"ti": "ÄGYPTEN – Pyramiden, Pharaonen und das Reich der Götter",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/aegypten-pyramiden-pharaonen-und-das-reich-der-goetter/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-02-20",
+"t": "15:00",
+"ti": "Drei Haselnüsse für Aschenbrödel – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/drei-haselnuesse-fuer-aschenbroedel-das-musica/2027-02-20/1/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-02-20",
+"t": "18:00",
+"ti": "Crime Night",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/crime-night-3-2/2027-02-20/1/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-02-21",
+"t": "14:00",
+"ti": "Drei Haselnüsse für Aschenbrödel – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/drei-haselnuesse-fuer-aschenbroedel-das-musica/2027-02-21/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-03-02",
+"t": "20:00",
+"ti": "Das Phantom der Oper",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/das-phantom-der-oper-4/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-03-10",
+"t": "19:00",
+"ti": "Dornröschen",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/dornroeschen/",
+"k": "Ballett",
+"art": "Ballett",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-03-20",
+"t": "16:00",
+"ti": "Science Busters for Kids",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/science-busters-for-kids-6/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-04-03",
+"t": "20:00",
+"ti": "Musical Rock",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/musical-rock/",
+"k": "Musical & Operette",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-04-09",
+"t": "20:00",
+"ti": "Katharina Strasser & Band – special",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/katharina-strasser/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-04-11",
+"t": "15:00",
+"ti": "In 80 Tagen um die Welt – Familienmusical – special",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/in-80-tagen-um-die-welt-kindermusical/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-04-14",
+"t": "20:00",
+"ti": "Elvis – Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/elvis-das-musical-3/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-04-16",
+"t": "20:30",
+"ti": "David Scheid – The Kabarettist",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/david-scheid-the-kabarettist/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-04-23",
+"t": "19:00",
+"ti": "Die Schöne und das Biest",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/rapunzel/2027-04-23/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-04-24",
+"2027-04-25"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-05-26",
+"t": "19:30",
+"ti": "Martin Frank",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/martin-frank-2/",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-06-09",
+"t": "20:00",
+"ti": "Rocket Man – Das Elton John Biopical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/rocket-man-das-elton-john-biopical/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-06-11",
+"t": "20:45",
+"ti": "NACHTS IM WELTALL – Eine Reise ans Ende des Alls",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/nachtsimweltall-2/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-11-05",
+"t": "20:00",
+"ti": "roaming pedals 2.0",
+"o": "Detroit Room",
+"u": "https://www.helmut-list-halle.com/event/roaming-pedals-2-0/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "detroitroom"
+},
+{
+"d": "2027-12-02",
+"t": "16:30",
+"ti": "Lichterkinder – special",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/lichterkinder/",
+"k": "Kinder",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-12-07",
+"t": "20:00",
+"ti": "Kruder & Dorfmeister – special",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/kruder-dorfmeister/",
+"k": "Partys",
+"art": "Club",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2028-01-21",
+"t": "19:30",
+"ti": "Dracula | Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/dracula-das-musical-3/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"auch": [
+"2028-01-22"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2028-01-22",
+"t": "14:30",
+"ti": "Dracula | Das Musical",
+"o": "Helmut List Halle",
+"u": "https://www.helmut-list-halle.com/event/dracula-das-musical-4/",
+"k": "Musical & Operette",
+"art": "Musical & Operette",
+"m": [
+"NEU"
+],
+"ort_id": "hlh"
+},
+{
+"d": "2027-01-12",
+"t": "19:00",
+"ti": "Anna Kim: Das verlorene Jahr",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/anna-kim-das-verlorene-jahr/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-13",
+"t": "19:00",
+"ti": "Mithu Sanyal: Nein. Gegen die Militarisierung der Gegenwart",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/mithu-sanyal-nein/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-14",
+"t": "19:00",
+"ti": "Neue Bücher von Evelyn Bubich und Caro Reichl",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/neue-buecher-von-evelyn-bubich-und-caro-reichl/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-20",
+"t": "19:00",
+"ti": "80. Geburtstag: Reinhard P. Gruber & Hödlmoser-Blech: Aus dem Leben Hödlmosers",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/80-geburtstag-reinhard-p-gruber/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-25",
+"t": "19:00",
+"ti": "Robert Menasse: Der Schein trügt",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/robert-menasse-der-schein-truegt/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-26",
+"t": "19:00",
+"ti": "Federica Manzon: Alma",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/federica-manzon-alma/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-01-27",
+"t": "19:00",
+"ti": "Stefanie Sargnagel: Opernball und Oktoberfest",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/stefanie-sargnagel-opernball-und-oktoberfest/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-01",
+"t": "19:00",
+"ti": "Neue Bücher von Bettina Balàka und Jan Wilm",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/neue-buecher-von-bettina-balaka-und-jan-wilm/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-02",
+"t": "19:00",
+"ti": "Eva Rossmann: Licht brennt. Ein Mira-Valensky-Krimi",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/eva-rossmann-licht-brennt/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-03",
+"t": "19:00",
+"ti": "Poetry Slam. Städte Battle: Graz vs. Frankfurt",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/poetry-slam-staedte-battle-graz-vs-frankfurt/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-11",
+"t": "19:00",
+"ti": "Peter Sloterdijk: Der Fürst und seine Erben. Über große Männer im Zeitalter der gewöhnlichen Leute",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/peter-sloterdijk-der-fuerst-und-seine-erben/",
+"k": "Philosophie",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-15",
+"t": "19:00",
+"ti": "Michael Köhlmeier: Dem Wahren, Schönen und Guten",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/michael-koehlmeier-dem-wahren-schoenen-und-guten/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-22",
+"t": "19:00",
+"ti": "Neue Bücher von Stephan Roiss und Jaroslav Rudiš",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/neue-buecher-von-stephan-roiss-und-jaroslav-rudis/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-23",
+"t": "19:00",
+"ti": "Günter Eichberger & Bettina von Minnigerode: Ausfahrt Niemandsmeer",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/guenter-eichberger-bettina-von-minnigerode-ausfahrt-niemandsmeer/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-24",
+"t": "19:00",
+"ti": "Bernhard Aichner: Totenfrau – Die Rückkehr",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/bernhard-aichner-totenfrau-rueckkehr/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2027-02-25",
+"t": "19:00",
+"ti": "Wolfgang Eismann: Eine Barackenkindheit",
+"o": "Literaturhaus Graz",
+"u": "https://www.literaturhaus-graz.at/veranstaltung/wolfgang-eismann-eine-barackenkindheit/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"PREMIERE",
+"NEU"
+],
+"ort_id": "literaturhaus"
+},
+{
+"d": "2026-12-18",
+"ti": "Greynote pres. ANTISPACE",
+"o": "Forum Stadtpark",
+"u": "https://forumstadtpark.at/de/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "forumstadtpark"
+},
+{
+"d": "2027-01-23",
+"ti": "Robodog Workshop mit Blanka Hedvig (Haustiermesse Graz)",
+"o": "Forum Stadtpark",
+"u": "https://forumstadtpark.at/de/programm/haustiermesse-graz",
+"k": "Kurse & Workshops",
+"art": "Kurse & Workshops",
+"m": [
+"NEU"
+],
+"ort_id": "forumstadtpark"
+},
+{
+"d": "2027-05-04",
+"ti": "Literatur aus queerer Sicht",
+"o": "Forum Stadtpark",
+"u": "https://forumstadtpark.at/de/programm",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "forumstadtpark"
+},
+{
+"d": "2027-01-19",
+"t": "10:00",
+"ti": "Schulkonzert „Rocking Ludwig“",
+"o": "Musikverein",
+"u": "https://musikverein-graz.at/konzerte/19-01-2027-schulkonzert-rocking-ludwig/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "musikverein"
+},
+{
+"d": "2027-05-18",
+"ti": "Tugan Sokhiev & The Philharmonic Brass",
+"o": "Musikverein",
+"u": "https://musikverein-graz.at/konzerte/18-05-2027-tugan-sokhiev-the-philharmonic-brass/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "musikverein"
+},
+{
+"d": "2027-01-14",
+"t": "20:00",
+"ti": "Amadea (A)",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-01-20",
+"t": "20:00",
+"ti": "Susana Sawoff (A)",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-01-21",
+"t": "20:00",
+"ti": "Archive Pleasure Social Club",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"auch": [
+"2027-02-25"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-02-04",
+"t": "20:00",
+"ti": "Nick Acorne",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-02-10",
+"t": "20:00",
+"ti": "Deadorgone (A)",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-02-18",
+"t": "20:00",
+"ti": "Alex Miksch (A)",
+"o": "Café Wolf",
+"u": "https://www.cafewolf.at/programm",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "cafewolf"
+},
+{
+"d": "2027-03-03",
+"t": "09:00",
+"ti": "Schule schaut Museum 2027 (Aktionstag für Schulklassen)",
+"o": "Graz Museum Sackstraße",
+"u": "https://www.grazmuseum.at/event/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "grazmuseumsackstraße"
+},
+{
+"d": "2027-01-21",
+"ti": "Günter Schimunek: Die Wirklichkeit kommt später",
+"o": "Halle für Kunst Steiermark",
+"u": "https://halle-fuer-kunst.at/",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-02-28",
+"m": [
+"NEU"
+],
+"ort_id": "hallefürkunststeiermark"
+},
+{
+"d": "2027-03-18",
+"ti": "Head in the Clouds",
+"o": "Halle für Kunst Steiermark",
+"u": "https://halle-fuer-kunst.at/",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-06-06",
+"m": [
+"NEU"
+],
+"ort_id": "hallefürkunststeiermark"
+},
+{
+"d": "2027-03-18",
+"ti": "Leroy Johnson: The Urban Expressionist",
+"o": "Halle für Kunst Steiermark",
+"u": "https://halle-fuer-kunst.at/",
+"k": "Ausstellungen",
+"art": "Ausstellung",
+"lauf": true,
+"bis": "2027-06-06",
+"m": [
+"NEU"
+],
+"ort_id": "hallefürkunststeiermark"
+},
+{
+"d": "2026-09-01",
+"ti": "Frank Wasser (Artist Placement)",
+"o": "Grazer Kunstverein, Palais Trauttmansdorff",
+"u": "https://www.grazerkunstverein.org/",
+"k": "Ausstellungen",
+"art": "Ausstellung/Projekt",
+"lauf": true,
+"bis": "2026-12-31",
+"m": [
+"NEU"
+],
+"ort_id": "grazerkunstverein"
+},
+{
+"d": "2026-12-16",
+"t": "19:15",
+"ti": "Swing-Café (The Lindy Cats)",
+"o": "Postgarage Café",
+"u": "https://www.postgarage.at/program/the-lindy-cats-pres-swing-caf%C3%A9_2026-12-16/",
+"k": "Tanzen",
+"art": "Swingtanz, Lindy Hop",
+"zus": "auch 13.1., 27.1.2027 (Postgarage: 18:15 inkl. Schnupperstunde)",
+"m": [
+"NEU"
+],
+"ort_id": "postgarage"
 }
 ]
 }
