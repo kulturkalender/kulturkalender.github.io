@@ -11,10 +11,10 @@
 "lauf": true,
 "bis": "2027-02-14",
 "t": "10:00",
-"ort_id": "grazmuseumsackstraße",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "grazmuseumsackstraße"
 },
 {
 "d": "2026-03-25",
@@ -49,10 +49,10 @@
 "lauf": true,
 "bis": "2027-04-18",
 "t": "10:00",
-"ort_id": "grazmuseumsackstraße",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "grazmuseumsackstraße"
 },
 {
 "d": "2026-09-24",
@@ -177,10 +177,10 @@
 "art": "Ausstellungen",
 "lauf": true,
 "bis": "2027-01-23",
-"ort_id": "forumstadtpark",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "forumstadtpark"
 },
 {
 "d": "2026-11-20",
@@ -226,14 +226,14 @@
 "k": "Festivals",
 "art": "Kunst, Klang & Stille im Advent",
 "zus": "bis 20.12.",
-"ort_id": "minoritenzentrum",
 "t": "19:30",
 "auch": [
 "2026-12-19"
 ],
 "m": [
 "NEU"
-]
+],
+"ort_id": "minoritenzentrum"
 },
 {
 "d": "2026-12-03",
@@ -247,10 +247,10 @@
 "art": "Ausstellungen",
 "o": "Flughafen Graz Thalerhof",
 "lauf": true,
-"ort_id": "flughafengrazthalerhof",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "flughafengrazthalerhof"
 },
 {
 "d": "2026-12-08",
@@ -265,10 +265,10 @@
 "k": "Ausstellungen",
 "lauf": true,
 "art": "Ausstellungen",
-"ort_id": "querort",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "querort"
 },
 {
 "d": "2026-12-08",
@@ -302,10 +302,10 @@
 "art": "Ausstellung (Fotografie)",
 "lauf": true,
 "bis": "2027-02-21",
-"ort_id": "cameraaustria",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "cameraaustria"
 },
 {
 "d": "2026-12-11",
@@ -330,10 +330,10 @@
 ],
 "lauf": true,
 "bis": "2027-03-25",
-"ort_id": "galerieschnitzlerundlindsberger",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "galerieschnitzlerundlindsberger"
 },
 {
 "d": "2026-12-13",
@@ -347,10 +347,10 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
-"ort_id": "kunstgarten",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "kunstgarten"
 },
 {
 "d": "2026-12-13",
@@ -364,10 +364,10 @@
 ],
 "lauf": true,
 "bis": "2027-02-28",
-"ort_id": "graz",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "graz"
 },
 {
 "d": "2026-12-13",
@@ -379,10 +379,10 @@
 "lauf": true,
 "bis": "2026-12-17",
 "t": "09:00",
-"ort_id": "quartierleech",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "quartierleech"
 },
 {
 "d": "2026-12-14",
@@ -410,10 +410,10 @@
 "lauf": true,
 "bis": "2027-01-09",
 "t": "10:00",
-"ort_id": "rotor",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "rotor"
 },
 {
 "d": "2026-12-14",
@@ -428,10 +428,10 @@
 "lauf": true,
 "bis": "2027-01-01",
 "t": "08:00",
-"ort_id": "rathaus",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "rathaus"
 },
 {
 "d": "2026-12-14",
@@ -443,10 +443,10 @@
 "lauf": true,
 "bis": "2027-01-29",
 "t": "08:00",
-"ort_id": "galeriezwischenbilderimsozialamtderstadtgraz",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "galeriezwischenbilderimsozialamtderstadtgraz"
 },
 {
 "d": "2026-12-15",
@@ -475,10 +475,10 @@
 "k": "Ausstellungen",
 "art": "Ausstellungen",
 "zus": "bis 19.12.",
-"ort_id": "rhizom",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "rhizom"
 },
 {
 "d": "2026-12-15",
@@ -844,8 +844,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/iris-hoert-zu-xmas-special-2026",
 "art": "Musik & Gespräch",
-"ort_id": "bruecke",
-"t": "19:00"
+"t": "19:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2026-12-17",
@@ -1161,9 +1161,9 @@
 {
 "d": "2026-12-18",
 "t": "15:00",
-"ti": "White Christmas",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
 "o": "Palais Attems Graz",
-"u": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Veranstaltungen",
+"u": "https://www.styriarte.com/",
 "auch": [
 "2026-12-19",
 "2026-12-20"
@@ -1288,8 +1288,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "wakuum",
-"zus": "mit Insolaze, Miura, Kohma"
+"zus": "mit Insolaze, Miura, Kohma",
+"ort_id": "wakuum"
 },
 {
 "d": "2026-12-18",
@@ -2008,7 +2008,8 @@
 "o": "Die Scherbe (Scherbenkeller), Stockergasse 2",
 "k": "Lesungen & Vorträge",
 "u": "https://www.scherbe.com/",
-"art": "Lesung",
+"art": "Lesung/Vortrag/Diskussion",
+"t": "19:00",
 "ort_id": "diescherbe"
 },
 {
@@ -2024,9 +2025,9 @@
 {
 "d": "2026-12-21",
 "t": "18:00",
-"ti": "Bachs WEIHNACHTSORATORIUM",
+"ti": "Bachs WEIHNACHTSORATORIUM (Orchester Recreation, Michael Hofstetter)",
 "o": "Congress Graz, Stefaniensaal",
-"u": "https://kultur.graz.at/kalender/event/1797236496",
+"u": "https://www.styriarte.com/",
 "auch": [
 "2026-12-22"
 ],
@@ -2046,10 +2047,10 @@
 "u": "https://kultur.graz.at/kalender/event/1793277002",
 "k": "Konzerte",
 "art": "Konzert",
-"ort_id": "minoritensaal",
 "m": [
 "NEU"
-]
+],
+"ort_id": "minoritensaal"
 },
 {
 "d": "2026-12-21",
@@ -2396,7 +2397,6 @@
 "zus": "Silvester, auch 19:30 · 8./9.1.",
 "k": "Theater & Oper",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "theaterderkomödiegraz",
 "auch": [
 "2027-01-08",
 "2027-01-09",
@@ -2410,7 +2410,8 @@
 ],
 "m": [
 "NEU"
-]
+],
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-31",
@@ -2579,8 +2580,8 @@
 "k": "Konzerte",
 "art": "Offene Bühne",
 "zus": "auch 2.3.",
-"ort_id": "bruecke",
-"t": "19:00"
+"t": "19:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-01-06",
@@ -2965,8 +2966,8 @@
 "u": "https://www.grazjazz.at/event/jazz-redoute-ein-fest-der-szene/",
 "art": "Ball / Gala",
 "t": "20:00",
-"ort_id": "domimberg",
-"zus": "Beginn: grazjazz 20:00, Ticketzentrum 20:15"
+"zus": "Beginn: grazjazz 20:00, Ticketzentrum 20:15",
+"ort_id": "domimberg"
 },
 {
 "d": "2027-01-10",
@@ -3285,8 +3286,8 @@
 "k": "Kabarett & Kleinkunst",
 "u": "https://diebruecke.social/events",
 "art": "Impro-Krimi",
-"ort_id": "bruecke",
-"t": "19:00"
+"t": "19:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-01-14",
@@ -3395,10 +3396,10 @@
 "NEU"
 ],
 "art": "Konzert",
-"ort_id": "artists",
 "auch": [
 "2027-01-16"
-]
+],
+"ort_id": "artists"
 },
 {
 "d": "2027-01-14",
@@ -3513,7 +3514,6 @@
 "zus": "🎟 Lieblingsort, neue Produktion",
 "t": "20:00",
 "bis": "2027-01-29",
-"ort_id": "kristallwerk",
 "auch": [
 "2027-01-17",
 "2027-01-18",
@@ -3524,7 +3524,8 @@
 "2027-01-26",
 "2027-01-27",
 "2027-01-29"
-]
+],
+"ort_id": "kristallwerk"
 },
 {
 "d": "2027-01-15",
@@ -3637,8 +3638,8 @@
 "u": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-01-16-193000-2/?lang=de",
 "k": "Lesungen & Vorträge",
 "art": "Lesung mit Musik",
-"ort_id": "theaterderkomödiegraz",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-17",
@@ -3682,9 +3683,9 @@
 "k": "Konzerte",
 "u": "https://ticketzentrum.buehnen-graz.com/produktion/the-butcher-sisters/",
 "art": "Musik-Comedy, Rock",
-"ort_id": "orpheum",
 "t": "20:00",
-"zus": "auch Songkick"
+"zus": "auch Songkick",
+"ort_id": "orpheum"
 },
 {
 "d": "2027-01-18",
@@ -3855,7 +3856,6 @@
 "k": "Theater & Oper",
 "u": "https://art.ists.at/",
 "art": "Freies Theater",
-"ort_id": "artists",
 "auch": [
 "2027-01-22",
 "2027-01-23",
@@ -3863,7 +3863,8 @@
 "2027-01-28",
 "2027-01-29",
 "2027-01-30"
-]
+],
+"ort_id": "artists"
 },
 {
 "d": "2027-01-21",
@@ -3951,8 +3952,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "orpheum",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "orpheum"
 },
 {
 "d": "2027-01-22",
@@ -4094,8 +4095,8 @@
 ],
 "k": "Theater & Oper",
 "art": "Sophie Treadwell",
-"ort_id": "schauspielhaus",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-01-22",
@@ -4226,8 +4227,8 @@
 ],
 "k": "Theater & Oper",
 "art": "Theater & Oper",
-"ort_id": "oper",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "oper"
 },
 {
 "d": "2027-01-23",
@@ -4322,8 +4323,8 @@
 "NEU"
 ],
 "art": "Konzert",
-"ort_id": "orpheumextra",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "orpheumextra"
 },
 {
 "d": "2027-01-25",
@@ -4421,8 +4422,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "theaterderkomödiegraz",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-27",
@@ -4488,8 +4489,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "theaterderkomödiegraz",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-01-28",
@@ -4591,8 +4592,8 @@
 ],
 "k": "Theater & Oper",
 "art": "Lopičić & Wally",
-"ort_id": "schauspielhaus",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-01-29",
@@ -4765,8 +4766,8 @@
 ],
 "k": "Theater & Oper",
 "art": "Suzie Miller",
-"ort_id": "schauspielhaus",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2027-01-30",
@@ -4843,8 +4844,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "theaterderkomödiegraz",
-"t": "15:30"
+"t": "15:30",
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2027-02-01",
@@ -4956,8 +4957,8 @@
 "m": [
 "AUSVERKAUFT"
 ],
-"ort_id": "hlh",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "hlh"
 },
 {
 "d": "2027-02-03",
@@ -5422,8 +5423,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/rock-the-dog-2026",
 "art": "Rockkonzert",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-02-06",
@@ -5517,8 +5518,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "hlh",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "hlh"
 },
 {
 "d": "2027-02-09",
@@ -5721,8 +5722,8 @@
 "NEU"
 ],
 "art": "Liedermacher",
-"ort_id": "helmutlisthalledetroitroom",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "helmutlisthalledetroitroom"
 },
 {
 "d": "2027-02-12",
@@ -5943,11 +5944,11 @@
 "u": "https://www.oeticket.com/event/vida-die-showsensation-aus-argentinien-vida-argentino-nicole-nau-luis-pereyra-mit-company-orpheum-graz-21951749/",
 "k": "Konzerte",
 "art": "Tango-Tanzshow",
-"ort_id": "orpheum",
 "t": "20:00",
 "m": [
 "NEU"
-]
+],
+"ort_id": "orpheum"
 },
 {
 "d": "2027-02-17",
@@ -6371,8 +6372,8 @@
 "NEU"
 ],
 "art": "New Wave, Kultband",
-"ort_id": "orpheum",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "orpheum"
 },
 {
 "d": "2027-02-26",
@@ -6381,8 +6382,8 @@
 "u": "https://www.helmut-list-halle.com/event/grupo-compay-segundo-de-buena-vista-social-club/",
 "k": "Konzerte",
 "art": "Buena Vista Social Club",
-"ort_id": "hlh",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "hlh"
 },
 {
 "d": "2027-02-26",
@@ -6551,8 +6552,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/sanjin-banic-bane-2027",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-02-28",
@@ -6707,8 +6708,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/un-plugged-ungefiltert-musikstammtisch-2027",
 "art": "Offener Musikabend",
-"ort_id": "bruecke",
-"t": "19:00"
+"t": "19:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-03-03",
@@ -6938,8 +6939,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/3-bengel-und-charly-2027",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-03-05",
@@ -7025,8 +7026,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/corry-gass-soul-sisters-2027",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-03-06",
@@ -7463,8 +7464,8 @@
 "u": "https://diebruecke.social/events/gunther-schuller-group-2027",
 "k": "Konzerte",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-03-12",
@@ -7473,11 +7474,11 @@
 "u": "https://www.helmut-list-halle.com/event/toxische-pommes/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
 "t": "20:00",
 "m": [
 "AUSVERKAUFT"
-]
+],
+"ort_id": "hlh"
 },
 {
 "d": "2027-03-12",
@@ -7773,8 +7774,8 @@
 "u": "https://diebruecke.social/events/die-neffen-von-tante-eleonor-2027",
 "k": "Konzerte",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-03-18",
@@ -7870,8 +7871,8 @@
 "k": "Kabarett & Kleinkunst",
 "art": "Wissenschaftskabarett",
 "zus": "19.3. Greith-Haus",
-"ort_id": "hlh",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "hlh"
 },
 {
 "d": "2027-03-21",
@@ -8271,8 +8272,8 @@
 "NEU"
 ],
 "art": "Elektronische Musik",
-"ort_id": "domimberg",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "domimberg"
 },
 {
 "d": "2027-04-03",
@@ -8293,8 +8294,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/son-of-the-velvet-rat-2027",
 "art": "Americana, Singer-Songwriter",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-04-04",
@@ -8563,8 +8564,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/raphael-wressnig-2027",
 "art": "Hammond-Blues & Soul",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-04-09",
@@ -8970,8 +8971,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events/dominik-plangger-claudia-fenzl-2027",
 "art": "Liedermacher-Konzert",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-04-16",
@@ -8984,8 +8985,8 @@
 "zus": "auch 17.4.",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "hlh"
 },
 {
 "d": "2027-04-17",
@@ -9157,8 +9158,8 @@
 "u": "https://www.helmut-list-halle.com/event/songs-stories-ein-abend-mit-viktor-gernot/",
 "k": "Kabarett & Kleinkunst",
 "art": "Musik-Kabarett",
-"ort_id": "hlh",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "hlh"
 },
 {
 "d": "2027-04-21",
@@ -9453,8 +9454,8 @@
 "u": "https://www.helmut-list-halle.com/event/was-lachen-sie/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
-"t": "19:30"
+"t": "19:30",
+"ort_id": "hlh"
 },
 {
 "d": "2027-04-29",
@@ -9515,8 +9516,8 @@
 ],
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "hlh"
 },
 {
 "d": "2027-04-29",
@@ -10133,8 +10134,8 @@
 "u": "https://www.helmut-list-halle.com/event/alain-frei/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "hlh"
 },
 {
 "d": "2027-05-21",
@@ -10344,8 +10345,8 @@
 "u": "https://www.helmut-list-halle.com/event/herr-schroeder/",
 "k": "Kabarett & Kleinkunst",
 "art": "Kabarett/Kleinkunst",
-"ort_id": "hlh",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "hlh"
 },
 {
 "d": "2027-05-28",
@@ -10384,8 +10385,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "schloßbergbühnekasematten",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-05-31",
@@ -10474,8 +10475,8 @@
 "k": "Konzerte",
 "u": "https://diebruecke.social/events",
 "art": "Konzerte",
-"ort_id": "bruecke",
-"t": "20:00"
+"t": "20:00",
+"ort_id": "bruecke"
 },
 {
 "d": "2027-06-05",
@@ -10968,15 +10969,15 @@
 {
 "d": "2027-07-17",
 "t": "20:00",
-"ti": "Sommernacht der italienischen Klassiker – Teatro d'Opera",
-"o": "Kasemattenbühne",
+"ti": "Sommernacht der italienischen Klassiker | Teatro d´Opera Italiana",
+"o": "Schloßbergbühne Kasematten",
 "u": "https://www.oeticket.com/event/sommernacht-der-italienischen-klassiker-teatro-dopera-italiana-kasemattenbuehne-22508488/",
 "k": "Konzerte",
 "art": "Oper-Gala",
 "m": [
 "NEU"
 ],
-"ort_id": "kasemattenbühne"
+"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-07-18",
@@ -12522,8 +12523,8 @@
 ],
 "lauf": true,
 "bis": "2027-01-06",
-"ort_id": "volkskundemuseum",
-"zus": "Ende laut kultur.graz.at"
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "volkskundemuseum"
 },
 {
 "d": "2026-12-14",
@@ -12538,11 +12539,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
-"ort_id": "afroasiatischesinstitut",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "afroasiatischesinstitut"
 },
 {
 "d": "2026-12-14",
@@ -12557,11 +12558,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-17",
-"ort_id": "akademiegraz",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "akademiegraz"
 },
 {
 "d": "2026-12-14",
@@ -12575,11 +12576,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
-"ort_id": "kultum",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "kultum"
 },
 {
 "d": "2026-12-14",
@@ -12594,11 +12595,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-22",
-"ort_id": "muwamuseumderwahrnehmung",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "muwamuseumderwahrnehmung"
 },
 {
 "d": "2026-12-15",
@@ -12613,11 +12614,11 @@
 ],
 "lauf": true,
 "bis": "2027-07-10",
-"ort_id": "kultum",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "kultum"
 },
 {
 "d": "2026-12-14",
@@ -12632,11 +12633,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-10",
-"ort_id": "muwamuseumderwahrnehmung",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "muwamuseumderwahrnehmung"
 },
 {
 "d": "2026-12-14",
@@ -12650,11 +12651,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-31",
-"ort_id": "graz",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "graz"
 },
 {
 "d": "2026-12-16",
@@ -12706,11 +12707,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-10",
-"ort_id": "graz",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "graz"
 },
 {
 "d": "2026-12-17",
@@ -12738,11 +12739,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-22",
-"ort_id": "graz",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "graz"
 },
 {
 "d": "2026-12-16",
@@ -12757,8 +12758,8 @@
 ],
 "lauf": true,
 "bis": "2027-01-02",
-"ort_id": "galeriebachlechner",
-"zus": "Ende laut kultur.graz.at"
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "galeriebachlechner"
 },
 {
 "d": "2026-12-14",
@@ -12772,11 +12773,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-02",
-"ort_id": "galeriesommer",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "galeriesommer"
 },
 {
 "d": "2026-12-16",
@@ -12791,8 +12792,8 @@
 ],
 "lauf": true,
 "bis": "2026-12-19",
-"ort_id": "galeriecentrumgraz",
-"zus": "Ende laut kultur.graz.at"
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "galeriecentrumgraz"
 },
 {
 "d": "2026-12-15",
@@ -12807,11 +12808,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-30",
-"ort_id": "galeriereicherarts",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "galeriereicherarts"
 },
 {
 "d": "2026-12-15",
@@ -12826,11 +12827,11 @@
 ],
 "lauf": true,
 "bis": "2027-02-12",
-"ort_id": "hda",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "hda"
 },
 {
 "d": "2026-12-19",
@@ -12858,8 +12859,8 @@
 ],
 "lauf": true,
 "bis": "2027-01-29",
-"ort_id": "galeriegrill",
-"zus": "Ende laut kultur.graz.at"
+"zus": "Ende laut kultur.graz.at",
+"ort_id": "galeriegrill"
 },
 {
 "d": "2026-12-24",
@@ -12887,11 +12888,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-20",
-"ort_id": "pfarrkirchegrazmariahilf",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "pfarrkirchegrazmariahilf"
 },
 {
 "d": "2026-12-15",
@@ -12906,11 +12907,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-30",
-"ort_id": "gewürzhausvandenberg",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "gewürzhausvandenberg"
 },
 {
 "d": "2026-12-18",
@@ -12938,11 +12939,11 @@
 ],
 "lauf": true,
 "bis": "2026-12-22",
-"ort_id": "rösselmühle",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-21"
-]
+],
+"ort_id": "rösselmühle"
 },
 {
 "d": "2026-12-30",
@@ -12955,10 +12956,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "graz",
 "auch": [
 "2026-12-31"
-]
+],
+"ort_id": "graz"
 },
 {
 "d": "2026-12-19",
@@ -12971,10 +12972,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "kristallwerk",
 "auch": [
 "2026-12-20"
-]
+],
+"ort_id": "kristallwerk"
 },
 {
 "d": "2026-12-14",
@@ -12988,11 +12989,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-17",
-"ort_id": "escmedienkunstlabor",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "escmedienkunstlabor"
 },
 {
 "d": "2026-12-14",
@@ -13007,11 +13008,11 @@
 ],
 "lauf": true,
 "bis": "2027-01-15",
-"ort_id": "galerietransit",
 "zus": "Ende laut kultur.graz.at",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "galerietransit"
 },
 {
 "d": "2027-01-18",
@@ -13202,11 +13203,11 @@
 "m": [
 "NEU"
 ],
-"ort_id": "oper",
 "auch": [
 "2027-01-09",
 "2027-02-04"
-]
+],
+"ort_id": "oper"
 },
 {
 "d": "2026-12-26",
@@ -13267,7 +13268,6 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "nextliberty",
 "auch": [
 "2027-01-28",
 "2027-02-12",
@@ -13275,7 +13275,8 @@
 "2027-04-02",
 "2027-04-06",
 "2027-06-04"
-]
+],
+"ort_id": "nextliberty"
 },
 {
 "d": "2026-12-20",
@@ -13471,10 +13472,10 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "schauspielhaus",
 "auch": [
 "2027-03-18"
-]
+],
+"ort_id": "schauspielhaus"
 },
 {
 "d": "2026-12-18",
@@ -13488,10 +13489,10 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "nextliberty",
 "auch": [
 "2026-12-22"
-]
+],
+"ort_id": "nextliberty"
 },
 {
 "d": "2026-12-20",
@@ -13794,10 +13795,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "postgarage",
 "auch": [
 "2027-08-27"
-]
+],
+"ort_id": "postgarage"
 },
 {
 "d": "2027-07-10",
@@ -14992,7 +14993,7 @@
 "o": "Oper Graz",
 "u": "https://ticketzentrum.buehnen-graz.com/produktion/opernredoute-2026-05-08t041135/",
 "k": "Bälle",
-"art": "Ball",
+"art": "Gemischtes",
 "m": [
 "NEU"
 ],
@@ -15140,10 +15141,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "oper",
 "auch": [
 "2027-02-07"
-]
+],
+"ort_id": "oper"
 },
 {
 "d": "2027-01-14",
@@ -15459,10 +15460,10 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "nextliberty",
 "auch": [
 "2027-02-03"
-]
+],
+"ort_id": "nextliberty"
 },
 {
 "d": "2027-01-28",
@@ -16057,10 +16058,10 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "nextliberty",
 "auch": [
 "2027-05-20"
-]
+],
+"ort_id": "nextliberty"
 },
 {
 "d": "2027-05-19",
@@ -16244,10 +16245,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "oper",
 "auch": [
 "2027-06-19"
-]
+],
+"ort_id": "oper"
 },
 {
 "d": "2027-01-24",
@@ -16274,10 +16275,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "oper",
 "auch": [
 "2027-01-23"
-]
+],
+"ort_id": "oper"
 },
 {
 "d": "2027-06-09",
@@ -16872,10 +16873,10 @@
 "m": [
 "NEU"
 ],
-"ort_id": "oper",
 "auch": [
 "2027-06-24"
-]
+],
+"ort_id": "oper"
 },
 {
 "d": "2027-02-07",
@@ -16927,8 +16928,8 @@
 "m": [
 "NEU"
 ],
-"ort_id": "theaterderkomödiegraz",
-"vormittag": true
+"vormittag": true,
+"ort_id": "theaterderkomödiegraz"
 },
 {
 "d": "2026-12-20",
@@ -17312,10 +17313,10 @@
 "NEU"
 ],
 "vormittag": true,
-"ort_id": "brandhof21",
 "auch": [
 "2026-12-16"
-]
+],
+"ort_id": "brandhof21"
 },
 {
 "d": "2026-12-16",
@@ -18020,19 +18021,6 @@
 "NEU"
 ],
 "ort_id": "bruecke"
-},
-{
-"d": "2027-07-17",
-"t": "20:00",
-"ti": "Eine Italienische Sommernacht 2027",
-"o": "Schloßbergbühne Kasematten",
-"u": "https://ticketzentrum.buehnen-graz.com/produktion/eine-italienische-sommernacht-2027/",
-"k": "Konzerte",
-"art": "Musik",
-"m": [
-"NEU"
-],
-"ort_id": "schloßbergbühnekasematten"
 },
 {
 "d": "2027-03-11",
@@ -19122,6 +19110,254 @@
 "k": "Theater & Oper",
 "art": "Goethe, neu erzählt",
 "ort_id": "schauspielhaus"
+},
+{
+"d": "2027-05-20",
+"t": "17:00",
+"ti": "Indiepartment presents FJØRT",
+"o": "Postgarage",
+"u": "http://www.postgarage.at/program/indiepartment-presents-fj%C3%B8rt_2027-05-20/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "postgarage"
+},
+{
+"d": "2027-03-04",
+"t": "20:00",
+"ti": "JOLEK & Friends",
+"o": "Die Brücke",
+"u": "https://diebruecke.social/events/jolek-ahnungslos-2027",
+"k": "Konzerte",
+"art": "Konzerte",
+"m": [
+"NEU"
+],
+"ort_id": "bruecke"
+},
+{
+"d": "2027-01-29",
+"t": "20:00",
+"ti": "Game of Death – ein Impro-Solo von Jacob Banigan in englischer Sprache!",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
+"u": "https://www.theater-im-bahnhof.com/de/production/game-of-death",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "tib"
+},
+{
+"d": "2027-02-19",
+"t": "20:00",
+"ti": "Game of Death – ein Impro-Solo von Jacob Banigan in englischer Sprache!",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
+"u": "https://www.theater-im-bahnhof.com/de/production/game-of-death",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "tib"
+},
+{
+"d": "2027-04-02",
+"t": "20:00",
+"ti": "Game of Death – ein Impro-Solo von Jacob Banigan in englischer Sprache!",
+"o": "TiB – Theater im Bahnhof (QUARTIER)",
+"u": "https://www.theater-im-bahnhof.com/de/production/game-of-death",
+"k": "Kabarett & Kleinkunst",
+"art": "Kabarett/Kleinkunst",
+"m": [
+"NEU"
+],
+"ort_id": "tib"
+},
+{
+"d": "2027-05-14",
+"t": "18:00",
+"ti": "K-POP LIVE!",
+"o": "Orpheum Graz",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/k-pop-live/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "orpheum"
+},
+{
+"d": "2027-03-11",
+"t": "20:00",
+"ti": "Die Geißel des Himmels",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/geissel-des-himmels/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-03-10",
+"t": "20:00",
+"ti": "Die Geißel des Himmels",
+"o": "Schauspielhaus Graz - Schauraum",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/geissel-des-himmels/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "schauspielhaus"
+},
+{
+"d": "2027-07-31",
+"t": "15:00",
+"ti": "CORE&MORE 2027",
+"o": "Schloßbergbühne Kasematten",
+"u": "https://ticketzentrum.buehnen-graz.com/produktion/coremore-2027/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "schloßbergbühnekasematten"
+},
+{
+"d": "2026-12-18",
+"t": "18:00",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
+"o": "Palais Attems Graz",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaisattemsgraz"
+},
+{
+"d": "2026-12-19",
+"t": "11:00",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
+"o": "Palais Attems Graz",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "palaisattemsgraz"
+},
+{
+"d": "2026-12-19",
+"t": "18:00",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
+"o": "Palais Attems Graz",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaisattemsgraz"
+},
+{
+"d": "2026-12-20",
+"t": "11:00",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
+"o": "Palais Attems Graz",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"vormittag": true,
+"ort_id": "palaisattemsgraz"
+},
+{
+"d": "2026-12-20",
+"t": "18:00",
+"ti": "White Christmas – Lukas Meißl Trio (American Songbook)",
+"o": "Palais Attems Graz",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "palaisattemsgraz"
+},
+{
+"d": "2026-12-21",
+"t": "20:00",
+"ti": "Bachs WEIHNACHTSORATORIUM (Orchester Recreation, Michael Hofstetter)",
+"o": "Congress Graz, Stefaniensaal",
+"u": "https://www.styriarte.com/",
+"k": "Konzerte",
+"art": "Musik",
+"m": [
+"NEU"
+],
+"ort_id": "congressgraz"
+},
+{
+"d": "2026-12-23",
+"t": "22:00",
+"ti": "ADLEND SPECIAL – Das DJing II",
+"o": "Die Scherbe",
+"u": "https://scherbe.com/",
+"k": "Feste & Partys",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "diescherbe"
+},
+{
+"d": "2026-12-19",
+"t": "15:00",
+"ti": "Blumenworkshop",
+"o": "Die Scherbe",
+"u": "https://scherbe.com/",
+"k": "Kurse & Workshops",
+"art": "Gemischtes",
+"m": [
+"NEU"
+],
+"ort_id": "diescherbe"
+},
+{
+"d": "2027-01-22",
+"t": "18:00",
+"ti": "Vortrag von Thomas Macho zur Ausstellung Klaus Kada",
+"o": "MUWA Museum der Wahrnehmung",
+"u": "https://www.muwa.at/",
+"k": "Lesungen & Vorträge",
+"art": "Lesung/Vortrag/Diskussion",
+"m": [
+"NEU"
+],
+"ort_id": "muwamuseumderwahrnehmung"
+},
+{
+"d": "2027-01-16",
+"ti": "KUG-Schauspiel: Hotel Savoy",
+"o": "KUG",
+"u": "https://www.kug.ac.at/veranstaltungen/",
+"k": "Theater & Oper",
+"art": "Theater/Tanz",
+"m": [
+"NEU"
+],
+"ort_id": "kug"
 }
 ]
 }
