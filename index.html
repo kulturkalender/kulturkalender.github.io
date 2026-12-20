@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <style>body{margin:0}[hidden]{display:none!important}</style>
-</head>
-<body>
 <title>Chrisi's Kulturradar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -65,6 +63,8 @@ h2 small{font-family:var(--sans);font-size:12px;font-weight:normal;color:var(--l
 .datumwahl input,.datumwahl select{font-family:var(--sans);font-size:14px;padding:4px 6px;border:1px solid var(--linie);background:var(--chip);color:var(--ink)}
 .pfeil{font-family:var(--sans);font-size:16px;font-weight:bold;padding:4px 12px;border:1px solid var(--linie);background:var(--chip);color:var(--ink);cursor:pointer}
 .datumwahl[data-aktiv="true"] input{border-color:var(--ink);outline:1px solid var(--ink)}
+.altersel{font-family:var(--sans);font-size:14px;padding:4px 6px;border:1px solid var(--linie);background:var(--chip);color:var(--ink)}
+.hilfe{font-family:var(--sans);font-size:12px;color:var(--leise)}
 footer{margin-top:32px;background:var(--ink);color:var(--bg)}
 footer .spalte{padding-block:18px 24px;font-family:var(--sans);font-size:13px}
 footer p{margin:0 0 6px}
@@ -92,8 +92,14 @@ footer p{margin:0 0 6px}
         <select id="dauer" aria-label="Wie viele Tage"><option value="1">1 Tag</option><option value="2">2 Tage</option><option value="3">3 Tage</option><option value="4">4 Tage</option><option value="7">1 Woche</option></select>
       </div>
     </div>
-    <div class="reihe" id="sparten"><span class="label">Sparte</span></div>
     <div class="reihe" id="region"><span class="label">Wo</span></div>
+    <div class="reihe" id="bezirke" hidden><span class="label">Bezirk</span></div>
+    <div class="reihe" id="sparten"><span class="label">Sparte</span></div>
+    <div class="reihe" id="alterbox" hidden><span class="label">Kinder</span>
+      <label class="hilfe" for="alter">bis Alter</label>
+      <select id="alter" class="altersel" aria-label="Kinder bis Alter"><option value="">egal</option></select>
+      <span class="hilfe">zeigt Angebote für dieses Alter und jüngere – ohne Altersangabe immer</span>
+    </div>
     <div class="haken">
       <label><input type="checkbox" id="ohneAus"> Ausverkaufte ausblenden</label>
       <label><input type="checkbox" id="nurMerk"> Nur meine Merkliste</label>
@@ -107,22 +113,27 @@ footer p{margin:0 0 6px}
 <footer><div class="spalte">
   <p id="stand">Zusammengestellt von Chrisi mit Claude.</p>
   <p>Wird täglich aktualisiert. Die Merkliste ☆ bleibt nur in deinem Browser gespeichert.</p>
-  <p>Feedback oder eine Spielstätte vorschlagen: kulturkalender.chrisi26@outlook.com</p>
+  <p>Feedback oder eine Spielstätte vorschlagen: info@kulturradar.at</p>
 </div></footer>
 
 <script>
 (function(){
 const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Philosophie','Festivals','Tanzen','Feste & Partys','Ausstellungen','Ballett','Musical & Operette','Volksmusik & Schlager','Kinder','Film','Partys','Bälle','Kurse & Workshops'];
 const ZEITRAUM=[['heute','Heute'],['morgen','Morgen'],['wochenende','Wochenende'],['7','7 Tage'],['28','4 Wochen'],['alle','Alles']];
-const REGION=[['alle','Überall'],['graz','Graz'],['umland','Umland']];
+const REGION=[['alle','Graz + Umland'],['graz','Graz'],['umland','Graz-Umland'],['wien','Wien']];
+const REGION_WERTE=REGION.map(r=>r[0]);
+const BEZIRKE=[['alle','Alle'],['innen','Innere Bezirke (1–9)']].concat(Array.from({length:23},(_,i)=>[String(i+1),String(i+1)+'.']));
+const INNEN=['1','2','3','4','5','6','7','8','9'];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
 const MONATE=['Jänner','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), region:'alle', q:'', ohneAus:false, nurMerk:false, nurNeu:false};
+let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), region:'alle', bez:new Set(), alter:null, q:'', ohneAus:false, nurMerk:false, nurNeu:false};
 let merk=new Set();
 try{merk=new Set(JSON.parse(localStorage.getItem('kk_merk')||'[]'))}catch(e){}
-try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=s.region||f.region; f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=REGION_WERTE.includes(s.region)?s.region:f.region; f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));
+  f.bez=new Set((s.bez||[]).map(String).filter(x=>/^\d+$/.test(x))); f.alter=(s.alter===0||s.alter>0)?Number(s.alter):null;}}catch(e){}
 if(f.zeit==='datum')f.zeit='7';
-const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,region:f.region,sparten:[...f.sparten]}))}catch(e){}};
+if(/^#wien$/i.test(location.hash)) f.region='wien';
+const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,region:f.region,sparten:[...f.sparten],bez:[...f.bez],alter:f.alter}))}catch(e){}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const ausIso=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const plus=(s,n)=>{const d=ausIso(s);d.setDate(d.getDate()+n);return iso(d)};
@@ -157,10 +168,20 @@ function kalender(e,tag){
   const p=new URLSearchParams({action:'TEMPLATE',text:e.ti,dates:dates,ctz:'Europe/Vienna',location:e.o||'',details:e.u||''});
   return 'https://calendar.google.com/calendar/render?'+p.toString();
 }
+// Region: "Graz + Umland" (Standard) enthält nie Wien
+function regionOk(e){
+  const wien=e.region==='wien';
+  if(f.region==='wien') return wien;
+  if(wien) return false;
+  if(f.region==='graz') return !e.um;
+  if(f.region==='umland') return !!e.um;
+  return true;
+}
 function passt(e){
+  if(!regionOk(e)) return false;
   if(f.sparten.size && !f.sparten.has(e.k)) return false;
-  if(f.region==='graz'&&e.um) return false;
-  if(f.region==='umland'&&!e.um) return false;
+  if(f.region==='wien'&&f.bez.size&&!f.bez.has(String(e.bezirk))) return false;
+  if(f.alter!==null&&e.k==='Kinder'&&e.alter!=null&&e.alter>f.alter) return false;
   if(f.ohneAus&&(e.m||[]).includes('AUSVERKAUFT')) return false;
   if(f.nurNeu&&!(e.m||[]).includes('NEU')) return false;
   if(f.nurMerk&&!merk.has(id(e))) return false;
@@ -172,20 +193,37 @@ function zeileHtml(e,tag,mitDatum){
   const mk=(e.m||[]).map(x=>'<span class="mk">'+esc(x)+'</span>').join('');
   const zeit=mitDatum?(e.bis?'bis '+kurz(e.bis).split(' ')[1]:''):(esc((e.t||'').replace(/^ab /,'')) || '–');
   const andere=termineVon(e).filter(x=>x!==tag&&x>=heute);
-  let rest=[esc(e.o)];
+  const ort=e.bezirk?esc(e.o)+' ('+esc(e.bezirk)+'.)':esc(e.o);
+  let rest=[ort];
   if(e.zus) rest.push(esc(e.zus));
   else if(andere.length&&andere.length<8&&!e.bis) rest.push('auch '+andere.map(kurz).join(', '));
   if(e.bis&&!mitDatum) rest.push('bis '+kurz(e.bis));
+  if(e.k==='Kinder'&&e.alter!=null) rest.push('ab '+e.alter+' J.');
   const titel=e.u?'<a class="titel" href="'+esc(e.u)+'" target="_blank" rel="noopener">'+esc(e.ti)+'<span class="pf"> ›</span></a>':'<span class="titel">'+esc(e.ti)+'</span>';
   const preis=e.p?'<span class="preis'+(e.p==='Eintritt frei'?' frei':'')+'"> · '+esc(e.p)+'</span>':'';
   const st=merk.has(id(e));
-  const art=e.art?'<span class="art"> · '+esc(e.art)+'</span>':'';
+  const art=(e.art&&!(e.region==='wien'&&e.art===e.k))?'<span class="art"> · '+esc(e.art)+'</span>':'';
   return '<div class="zeile'+(aus?' ausverkauft':'')+'"><span class="zeit">'+zeit+'</span><div>'+titel+art+mk+
     '<div><span class="rest">'+rest.filter(Boolean).join(' – ')+'</span>'+preis+' <span class="kat">· '+esc(e.k)+(e.um?' · Umland':'')+'</span></div></div>'+
     '<div class="aktion">'+(mitDatum?'':'<a href="'+esc(kalender(e,tag))+'" target="_blank" rel="noopener" title="In den Kalender" aria-label="In den Kalender">📅</a>')+
     '<button class="stern" data-id="'+esc(id(e))+'" aria-pressed="'+st+'" title="Merken" aria-label="Merken">'+(st?'★':'☆')+'</button></div></div>';
 }
+// Bedienelemente je nach Region/Sparte ein- und ausblenden
+function oberflaeche(){
+  const wien=f.region==='wien';
+  document.getElementById('bezirke').hidden=!wien;
+  document.getElementById('alterbox').hidden=!f.sparten.has('Kinder');
+  document.getElementById('kicker').textContent=wien?'Alle Termine · Wien':'Alle Termine · Graz und eine Stunde rundum';
+  if(daten.length){
+    const da=new Set(daten.filter(regionOk).map(e=>e.k));
+    [...f.sparten].forEach(s=>{if(!da.has(s))f.sparten.delete(s)});
+    document.querySelectorAll('#sparten .chip').forEach(c=>{const w=SPARTEN.find(x=>c.id==='sparten-'+x.replace(/\W/g,'')); if(w) c.hidden=!da.has(w)});
+    document.querySelectorAll('#sparten .chip').forEach((c,i)=>{const w=i===0?'alle':SPARTEN[i-1]; c.setAttribute('aria-pressed',w==='alle'?f.sparten.size===0:f.sparten.has(w))});
+  }
+  document.querySelectorAll('#bezirke .chip').forEach((c,i)=>c.setAttribute('aria-pressed',bezAktiv(BEZIRKE[i][0])));
+}
 function zeichnen(){
+  oberflaeche();
   const [von,bis]=bereich();
   const tage={}; const laufend=[]; let n=0;
   for(const e of daten){ if(!passt(e)) continue;
@@ -201,7 +239,9 @@ function zeichnen(){
     let umSeit=false;
     for(const e of l){ if(e.um&&!umSeit){umSeit=true;h+='<div class="zwischen">Im Grazer Umland</div>'} h+=zeileHtml(e,t,false) }
   }
-  if(laufend.length){h+='<h2>Läuft gerade<small>Ausstellungen & Märkte</small></h2>'+laufend.map(e=>zeileHtml(e,heute,true)).join('')}
+  const lKinder=laufend.filter(e=>e.k==='Kinder'), lAndere=laufend.filter(e=>e.k!=='Kinder');
+  if(lAndere.length){h+='<h2>Läuft gerade<small>Ausstellungen & Märkte</small></h2>'+lAndere.map(e=>zeileHtml(e,heute,true)).join('')}
+  if(lKinder.length){h+='<h2>Läuft für Kinder<small>Kindermuseen & Dauerangebote</small></h2>'+lKinder.map(e=>zeileHtml(e,heute,true)).join('')}
   if(!h) h='<p class="leer">Keine Termine für diese Auswahl. Zeitraum auf „Alles“ stellen oder Filter lockern.</p>';
   document.getElementById('liste').innerHTML=h;
   document.getElementById('zahl').textContent=n+' Veranstaltungen'+(f.zeit==='alle'?' insgesamt':f.zeit==='datum'?' am '+kurz(von)+(bis!==von?' bis '+kurz(bis):''):' im gewählten Zeitraum');
@@ -212,11 +252,16 @@ function chips(boxId,liste,aktiv,klick){
   liste.forEach(([wert,text])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=text;b.id=boxId+'-'+wert.replace(/\W/g,'');
     b.setAttribute('aria-pressed',aktiv(wert));b.onclick=()=>{klick(wert);box.querySelectorAll('.chip').forEach((c,i)=>c.setAttribute('aria-pressed',aktiv(liste[i][0])));speichern();zeichnen()};box.appendChild(b)});
 }
+const bezAktiv=w=>w==='alle'?f.bez.size===0:w==='innen'?(f.bez.size===INNEN.length&&INNEN.every(x=>f.bez.has(x))):f.bez.has(w);
 chips('zeitraum',ZEITRAUM,w=>f.zeit===w,w=>f.zeit=w);
 document.getElementById('datum').min=heute;
+chips('region',REGION,w=>f.region===w,w=>{f.region=w});
+chips('bezirke',BEZIRKE,bezAktiv,w=>{if(w==='alle')f.bez.clear();else if(w==='innen'){f.bez=new Set(INNEN)}else f.bez.has(w)?f.bez.delete(w):f.bez.add(w)});
 chips('sparten',[['alle','Alle']].concat(SPARTEN.map(s=>[s,s==='Philosophie'?'🤔 Philosophie':s])),w=>w==='alle'?f.sparten.size===0:f.sparten.has(w),
   w=>{if(w==='alle')f.sparten.clear();else f.sparten.has(w)?f.sparten.delete(w):f.sparten.add(w)});
-chips('region',REGION,w=>f.region===w,w=>f.region=w);
+(function(){const s=document.getElementById('alter');for(let a=0;a<=14;a++){const o=document.createElement('option');o.value=a;o.textContent=a===0?'0 (Babys)':a+' Jahre';s.appendChild(o)}
+  s.value=f.alter===null?'':String(f.alter);
+  s.addEventListener('change',e=>{f.alter=e.target.value===''?null:Number(e.target.value);speichern();zeichnen()})})();
 function setzeDatum(d){f.zeit='datum';f.datum=d;document.querySelectorAll('#zeitraum .chip').forEach(c=>c.setAttribute('aria-pressed','false'));zeichnen();window.scrollTo({top:document.getElementById('liste').offsetTop-80,behavior:'smooth'})}
 document.getElementById('datum').addEventListener('change',e=>{if(e.target.value)setzeDatum(e.target.value)});
 document.getElementById('vor').addEventListener('click',()=>setzeDatum(plus(f.zeit==='datum'&&f.datum?f.datum:heute, f.zeit==='datum'?1:0)));
@@ -229,8 +274,7 @@ document.getElementById('liste').addEventListener('click',ev=>{const b=ev.target
   const k=b.dataset.id;merk.has(k)?merk.delete(k):merk.add(k);try{localStorage.setItem('kk_merk',JSON.stringify([...merk]))}catch(e){};zeichnen()});
 fetch('termine.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
   daten=j.termine||[];
-  const s=ausIso(j.stand);document.getElementById('stand').textContent='Stand: '+lang(j.stand).replace(/^(Heute|Morgen), /,'')+' '+s.getFullYear()+' · '+daten.length+' Einträge · Zusammengestellt von Chrisi mit Claude.';
-  const da=new Set(daten.map(e=>e.k)); document.querySelectorAll('#sparten .chip').forEach(c=>{const w=SPARTEN.find(x=>c.id==='sparten-'+x.replace(/\W/g,'')); if(w&&!da.has(w)) c.hidden=true});
+  const s=ausIso(j.stand);document.getElementById('stand').textContent='Stand: '+lang(j.stand).replace(/^(Heute|Morgen), /,'')+' '+s.getFullYear()+' · '+daten.filter(e=>e.region!=='wien').length+' Einträge · Zusammengestellt von Chrisi mit Claude.';
   zeichnen();
 }).catch(()=>{document.getElementById('zahl').textContent='Die Termine konnten nicht geladen werden. Bitte die Seite neu laden.'});
 })();
