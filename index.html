@@ -79,7 +79,7 @@ footer a{color:var(--bg)}
 <header><div class="spalte">
   <div class="kicker" id="kicker">Alle Termine · Graz und eine Stunde rundum</div>
   <h1>Chrisi's Kulturradar<span>.</span></h1>
-  <div class="unter">Bühne, Musik, Worte – Graz und eine Stunde rundum.</div>
+  <div class="unter" id="untertitel">Bühne, Musik, Worte – Graz und eine Stunde rundum.</div>
   <div class="kopflink">✉ <a href="abo.html">Kulturradar als Newsletter bekommen</a> – du wählst Region, Sparten und Häufigkeit selbst.</div>
   <div class="hinweis">Jeder Titel ist ein Link – antippen für Details und Karten <b>›</b> · 📅 in den eigenen Kalender · ☆ merken</div>
 </div></header>
@@ -125,20 +125,20 @@ footer a{color:var(--bg)}
 (function(){
 const SPARTEN=['Theater & Oper','Konzerte','Kabarett & Kleinkunst','Lesungen & Vorträge','Philosophie','Festivals','Tanzen','Feste & Partys','Ausstellungen','Ballett','Musical & Operette','Volksmusik & Schlager','Kinder','Film','Partys','Bälle','Kurse & Workshops'];
 const ZEITRAUM=[['heute','Heute'],['morgen','Morgen'],['wochenende','Wochenende'],['7','7 Tage'],['28','4 Wochen'],['alle','Alles']];
-const REGION=[['alle','Graz + Umland'],['graz','Graz'],['umland','Graz-Umland'],['wien','Wien']];
+const REGION=[['graz','Graz'],['umland','Graz-Umland'],['wien','Wien']];
 const REGION_WERTE=REGION.map(r=>r[0]);
 const BEZIRKE=[['alle','Alle'],['innen','Innere Bezirke (1–9)']].concat(Array.from({length:23},(_,i)=>[String(i+1),String(i+1)+'.']));
 const INNEN=['1','2','3','4','5','6','7','8','9'];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
 const MONATE=['Jänner','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), region:'alle', bez:new Set(), alter:null, q:'', ohneAus:false, nurMerk:false, nurNeu:false};
+let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), regs:new Set(['graz','umland']), bez:new Set(), alter:null, q:'', ohneAus:false, nurMerk:false, nurNeu:false};
 let merk=new Set();
 try{merk=new Set(JSON.parse(localStorage.getItem('kk_merk')||'[]'))}catch(e){}
-try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; f.region=REGION_WERTE.includes(s.region)?s.region:f.region; f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));
+try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; if(Array.isArray(s.regs)){const r=s.regs.filter(x=>REGION_WERTE.includes(x)); if(r.length) f.regs=new Set(r.includes('wien')?['wien']:r)} else if(s.region){f.regs=s.region==='alle'?new Set(['graz','umland']):REGION_WERTE.includes(s.region)?new Set([s.region]):f.regs} f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));
   f.bez=new Set((s.bez||[]).map(String).filter(x=>/^\d+$/.test(x))); f.alter=(s.alter===0||s.alter>0)?Number(s.alter):null;}}catch(e){}
 if(f.zeit==='datum')f.zeit='7';
-if(/^#wien$/i.test(location.hash)) f.region='wien';
-const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,region:f.region,sparten:[...f.sparten],bez:[...f.bez],alter:f.alter}))}catch(e){}};
+if(/^#wien$/i.test(location.hash)) f.regs=new Set(['wien']);
+const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,regs:[...f.regs],sparten:[...f.sparten],bez:[...f.bez],alter:f.alter}))}catch(e){}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const ausIso=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const plus=(s,n)=>{const d=ausIso(s);d.setDate(d.getDate()+n);return iso(d)};
@@ -173,19 +173,27 @@ function kalender(e,tag){
   const p=new URLSearchParams({action:'TEMPLATE',text:e.ti,dates:dates,ctz:'Europe/Vienna',location:e.o||'',details:e.u||''});
   return 'https://calendar.google.com/calendar/render?'+p.toString();
 }
-// Region: "Graz + Umland" (Standard) enthält nie Wien
+// Region: Graz und Graz-Umland einzeln und kombinierbar; Wien nur für sich (enthält nie Graz)
+const istWien=()=>f.regs.has('wien');
 function regionOk(e){
   const wien=e.region==='wien';
-  if(f.region==='wien') return wien;
+  if(istWien()) return wien;
   if(wien) return false;
-  if(f.region==='graz') return !e.um;
-  if(f.region==='umland') return !!e.um;
-  return true;
+  return e.um?f.regs.has('umland'):f.regs.has('graz');
 }
+function regionKlick(w){
+  if(w==='wien'){f.regs=new Set(['wien']);return}
+  if(istWien()){f.regs=new Set([w]);return}
+  if(f.regs.has(w)){ if(f.regs.size>1) f.regs.delete(w) } else f.regs.add(w);
+}
+const KOPF={both:['Alle Termine · Graz und eine Stunde rundum','Bühne, Musik, Worte – Graz und eine Stunde rundum.'],
+  graz:['Alle Termine · Graz','Bühne, Musik, Worte – in Graz.'],
+  umland:['Alle Termine · Graz-Umland (bis eine Stunde rund um Graz)','Bühne, Musik, Worte – im Umland von Graz, bis eine Stunde rundum.'],
+  wien:['Alle Termine · Wien','Bühne, Musik, Worte – in Wien.']};
 function passt(e){
   if(!regionOk(e)) return false;
   if(f.sparten.size && !f.sparten.has(e.k)) return false;
-  if(f.region==='wien'&&f.bez.size&&!f.bez.has(String(e.bezirk))) return false;
+  if(istWien()&&f.bez.size&&!f.bez.has(String(e.bezirk))) return false;
   if(f.alter!==null&&e.k==='Kinder'&&e.alter!=null&&e.alter>f.alter) return false;
   if(f.ohneAus&&(e.m||[]).includes('AUSVERKAUFT')) return false;
   if(f.nurNeu&&!(e.m||[]).includes('NEU')) return false;
@@ -215,10 +223,11 @@ function zeileHtml(e,tag,mitDatum){
 }
 // Bedienelemente je nach Region/Sparte ein- und ausblenden
 function oberflaeche(){
-  const wien=f.region==='wien';
+  const wien=istWien();
   document.getElementById('bezirke').hidden=!wien;
   document.getElementById('alterbox').hidden=!f.sparten.has('Kinder');
-  document.getElementById('kicker').textContent=wien?'Alle Termine · Wien':'Alle Termine · Graz und eine Stunde rundum';
+  const kk=KOPF[wien?'wien':f.regs.has('graz')&&f.regs.has('umland')?'both':f.regs.has('graz')?'graz':'umland'];
+  document.getElementById('kicker').textContent=kk[0]; document.getElementById('untertitel').textContent=kk[1];
   if(daten.length){
     const da=new Set(daten.filter(regionOk).map(e=>e.k));
     [...f.sparten].forEach(s=>{if(!da.has(s))f.sparten.delete(s)});
@@ -260,7 +269,7 @@ function chips(boxId,liste,aktiv,klick){
 const bezAktiv=w=>w==='alle'?f.bez.size===0:w==='innen'?(f.bez.size===INNEN.length&&INNEN.every(x=>f.bez.has(x))):f.bez.has(w);
 chips('zeitraum',ZEITRAUM,w=>f.zeit===w,w=>f.zeit=w);
 document.getElementById('datum').min=heute;
-chips('region',REGION,w=>f.region===w,w=>{f.region=w});
+chips('region',REGION,w=>f.regs.has(w),regionKlick);
 chips('bezirke',BEZIRKE,bezAktiv,w=>{if(w==='alle')f.bez.clear();else if(w==='innen'){f.bez=new Set(INNEN)}else f.bez.has(w)?f.bez.delete(w):f.bez.add(w)});
 chips('sparten',[['alle','Alle']].concat(SPARTEN.map(s=>[s,s==='Philosophie'?'🤔 Philosophie':s])),w=>w==='alle'?f.sparten.size===0:f.sparten.has(w),
   w=>{if(w==='alle')f.sparten.clear();else f.sparten.has(w)?f.sparten.delete(w):f.sparten.add(w)});
