@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Kulturradar – Newsletter einrichten</title>
+<style>
+:root{--bg:#faf6ef;--kopf:#f1e9dc;--ink:#1a1a1a;--leise:#6a5f52;--rest:#5d554b;--rot:#b5262e;--linie:rgba(0,0,0,.12);--chip:#fff;--tipp:#fff3d6;
+ --serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;--mono:'Courier New',monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a17;--kopf:#27231f;--ink:#efe7da;--leise:#a99d8c;--rest:#bcb2a3;--rot:#e2646a;--linie:rgba(255,255,255,.14);--chip:#2c2824;--tipp:#3a3220;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:16px;line-height:1.5}
+.spalte{max-width:760px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+header{background:var(--kopf);border-top:8px solid var(--ink)}
+header .spalte{padding-block:18px 14px}
+.kicker{font-family:var(--sans);font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--leise)}
+h1{font-size:clamp(30px,7vw,40px);line-height:1.05;letter-spacing:-1px;margin:4px 0 2px}
+h1 span{color:var(--rot)}
+.unter{font-style:italic;color:var(--leise)}
+h2{font-size:22px;margin:26px 0 8px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+h3{font-family:var(--sans);font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--leise);margin:16px 0 6px}
+p.hilfe,.hilfe{font-family:var(--sans);font-size:13px;color:var(--rest);margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips label{font-family:var(--sans);font-size:13px;padding:5px 10px;border:1px solid var(--linie);background:var(--chip);cursor:pointer;display:flex;gap:6px;align-items:center;user-select:none}
+.chips input{accent-color:var(--rot)}
+.chips label:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gruppe{font-family:var(--sans);font-size:11px;color:var(--leise);width:100%;margin-top:6px;letter-spacing:1px;text-transform:uppercase}
+input[type=text],input[type=email],input[type=number],input[type=date],select{font-family:var(--sans);font-size:16px;padding:7px 9px;border:1px solid var(--linie);background:var(--chip);color:var(--ink);max-width:100%}
+input[type=text].breit,input[type=email]{width:100%}
+.karte{background:var(--chip);border:1px solid var(--linie);border-left:4px solid var(--rot);padding:12px 14px;margin:14px 0}
+.karte-kopf{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.karte-kopf input{font-weight:bold;font-family:var(--serif);font-size:18px;border:0;border-bottom:1px solid var(--linie);background:transparent;padding:2px 0;flex:1;min-width:180px}
+button{font-family:var(--sans);font-size:14px;cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}
+.knopf{padding:9px 16px;border:2px solid var(--ink);background:var(--chip);color:var(--ink);font-weight:bold}
+.knopf.rot{background:var(--rot);border-color:var(--rot);color:#fff}
+.klein{padding:4px 10px;border:1px solid var(--linie);background:transparent;color:var(--rest);font-size:12px}
+.vorlagen{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin:8px 0}
+.vorlagen button{text-align:left;padding:10px 12px;border:1px solid var(--linie);background:var(--tipp);color:var(--ink)}
+.vorlagen b{display:block;font-family:var(--serif);font-size:16px}
+.vorlagen span{font-size:12px;color:var(--rest)}
+.zeile{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0;font-family:var(--sans);font-size:14px}
+.zusammen{background:var(--tipp);padding:12px 14px;margin:14px 0;font-family:var(--sans);font-size:14px}
+.zusammen li{margin:3px 0}
+details summary{cursor:pointer;font-family:var(--sans);font-size:13px;color:var(--rest);margin-top:10px}
+footer{margin-top:32px;background:var(--ink);color:var(--bg)}
+footer .spalte{padding-block:18px 24px;font-family:var(--sans);font-size:12px}
+footer a{color:var(--bg)}
+:focus-visible{outline:2px solid var(--rot);outline-offset:2px}
+[hidden]{display:none!important}
+.einw{border:2px solid var(--ink);background:var(--chip);padding:12px 14px;margin:14px 0;font-family:var(--sans);font-size:14px}
+.einw label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.einw input{accent-color:var(--rot);width:20px;height:20px;flex:none;margin-top:2px}
+.bestand{background:var(--tipp);border-left:4px solid var(--rot);padding:12px 14px;margin:16px 0 0;font-family:var(--sans);font-size:14px}
+main a{color:var(--rot)}
+.karte[data-typ=karten_alarm] .nur-normal{display:none}
+.alarm-hinweis{display:none}.karte[data-typ=karten_alarm] .alarm-hinweis{display:block}
+</style>
+</head>
+<body>
+<header><div class="spalte">
+  <div class="kicker">Newsletter einrichten oder ändern</div>
+  <h1>Kulturradar<span>.</span></h1>
+  <div class="unter">Stell dir zusammen, was du wann bekommst – Region, Sparten, Zeitraum, Häufigkeit.</div>
+</div></header>
+
+<main class="spalte">
+  <div class="bestand" id="bestand" hidden><b>Das sind deine aktuellen Einstellungen.</b> Bitte schau sie kurz durch: Passt alles, setz unten das Häkchen und klick auf „Einstellungen bestätigen“. Möchtest du etwas ändern, ändere es einfach hier – der Knopf schickt dann deine Änderungen. Ohne Bestätigung können wir dir den Kulturradar leider nicht weiter schicken.</div>
+  <h2>1 · Über dich</h2>
+  <div class="zeile"><label for="name">Name</label><input id="name" type="text" class="breit" autocomplete="name" placeholder="Vor- und Nachname"></div>
+  <p class="hilfe">Die Mailadresse brauchst du hier nicht einzugeben: Dein Abo kommt per Mail von deiner Adresse – genau an diese Adresse schicken wir den Newsletter.</p>
+
+  <h2>2 · Deine Ausgaben</h2>
+  <p class="hilfe">Du kannst eine oder mehrere Ausgaben haben – z. B. jeden Mo/Mi/Fr die nächsten 3 Tage und zusätzlich einmal im Monat eine Vorschau. Am schnellsten geht es mit einer Vorlage:</p>
+  <div class="vorlagen" id="vorlagen"></div>
+  <div id="ausgaben"></div>
+  <button class="knopf" type="button" id="neu">+ Meine individuelle Auswahl zusammenstellen</button>
+
+  <h2>3 · Folgen <small class="hilfe">(optional)</small></h2>
+  <p class="hilfe">Was du hier einträgst, steht immer ganz oben im Kasten „Für dich“ – auch wenn die Sparte nicht angehakt ist. Mehrere Einträge mit Komma trennen.</p>
+  <div class="zeile"><label for="f_orte" style="min-width:120px">Spielstätten</label><input id="f_orte" type="text" class="breit" placeholder="z. B. tube's, Theatercafé, Greith-Haus"></div>
+  <div class="zeile"><label for="f_namen" style="min-width:120px">Künstler:innen</label><input id="f_namen" type="text" class="breit" placeholder="z. B. Eddie Luis, Josef Hader"></div>
+  <div class="zeile"><label for="f_wort" style="min-width:120px">Stichwörter</label><input id="f_wort" type="text" class="breit" placeholder="z. B. Swing, Nietzsche, Flamenco"></div>
+
+  <h2>4 · Pause <small class="hilfe">(optional)</small></h2>
+  <div class="zeile"><label><input type="checkbox" id="pause"> Abo pausieren bis</label><input type="date" id="pause_bis"></div>
+
+  <h2>5 · Zusammenfassung</h2>
+  <div class="zusammen" id="zusammen"></div>
+  <div class="einw"><label><input type="checkbox" id="einw"><span>Ja, ich möchte den Kulturradar mit den oben gewählten Ausgaben per Mail bekommen. Mir ist bewusst, dass der Newsletter künftig auch deutlich als „Anzeige“ gekennzeichnete Hinweise von Partnern (z. B. Veranstaltern) enthalten kann – meine Daten werden dafür nie weitergegeben. Ich bin mindestens 14 Jahre alt. Meine Einwilligung kann ich jederzeit widerrufen – über den Abmelde-Link in jedem Newsletter oder eine Mail mit Betreff ABMELDEN. Die <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a> habe ich gelesen.</span></label></div>
+  <div class="zeile">
+    <button class="knopf rot" type="button" id="senden">✉ Abo per Mail senden</button>
+    <button class="klein" type="button" id="kopieren">Text kopieren (falls sich keine Mail öffnet)</button>
+  </div>
+  <p class="hilfe" id="einw-fehlt" style="color:var(--rot)">Bitte zuerst das Häkchen bei der Einwilligung setzen.</p>
+  <p class="hilfe" id="kopiert" role="status"></p>
+  <p class="hilfe">Ein Klick öffnet eine fertige Mail an <b>info@kulturradar.at</b> – nur noch auf „Senden“ drücken. Öffnet sich keine Mail, kopiere den Text mit dem Knopf daneben und schick ihn an diese Adresse. <b>Bei einer neuen Anmeldung</b> bekommst du danach eine kurze Mail mit einem Bestätigungs-Knopf; erst wenn du darauf antwortest, startet der Versand (so kann niemand fremde Adressen eintragen). Ändern kannst du dein Abo jederzeit über den Link „Abo ändern“ unten in jedem Newsletter – er öffnet diese Seite mit deinen Einstellungen.</p>
+  <details><summary>Datenschutz in Kürze</summary>
+    <p class="hilfe">Gespeichert werden nur deine Mailadresse, dein Name, deine Einstellungen und der Nachweis deiner Einwilligung – ausschließlich für den Versand des Kulturradar. Keine Weitergabe an Dritte, kein Verkauf, kein Tracking. Sollte der Newsletter künftig Hinweise von Partnern enthalten, sind sie immer als „Anzeige“ gekennzeichnet. Abmelden geht jederzeit über den Link in jedem Newsletter oder eine Mail mit Betreff ABMELDEN; dann werden deine Daten innerhalb von 2 Tagen gelöscht. Alles Weitere: <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>.</p>
+  </details>
+</main>
+
+<footer><div class="spalte">
+  <p>Kulturradar · <a href="https://kulturradar.at">Alle Termine ansehen</a> · <a href="mailto:info@kulturradar.at?subject=ABMELDEN&amp;body=Bitte%20meine%20Adresse%20aus%20dem%20Kulturradar%20austragen.">Abmelden</a> (Mail an info@kulturradar.at, Betreff ABMELDEN)</p>
+  <p><a href="impressum.html">Impressum &amp; Offenlegung</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  <p>Medieninhaber: Christoph Kauer, Prangelgasse 1, 8020 Graz · Private, nicht-kommerzielle Kulturtipps, zusammengestellt mit Unterstützung der KI Claude.</p>
+</div></footer>
+
+<template id="t-ausgabe">
+<div class="karte">
+  <div class="karte-kopf"><input class="a-name" type="text" aria-label="Name der Ausgabe" value="Meine Ausgabe"><button class="klein a-weg" type="button">Entfernen</button></div>
+  <h3>Region</h3><div class="chips a-region"></div>
+  <h3>Sparten</h3><div class="chips a-kat"></div>
+  <div class="zeile"><button class="klein a-alle" type="button">alle</button><button class="klein a-keine" type="button">keine</button></div>
+  <p class="hilfe alarm-hinweis">Der Karten-Alarm prüft täglich und schickt nur dann eine Mail, wenn bei Terminen deiner Sparten in den nächsten 6 Monaten Karten knapp werden, etwas ausverkauft ist oder der Vorverkauf startet.</p>
+  <div class="nur-normal"><h3>Extras</h3><div class="chips a-extras"></div>
+  <h3>Zeitraum je Ausgabe</h3>
+  <div class="zeile"><select class="a-zeitraum">
+    <option value="1">1 Tag</option><option value="2">2 Tage</option><option value="3" selected>3 Tage</option><option value="7">1 Woche</option>
+    <option value="30">1 Monat</option><option value="91">3 Monate</option><option value="182">6 Monate</option></select></div>
+  <h3>Wann kommt die Mail?</h3>
+  <div class="zeile"><select class="a-art">
+    <option value="woche">an bestimmten Wochentagen</option><option value="tage">alle paar Tage</option><option value="monat">einmal im Monat</option></select></div>
+  <div class="chips a-wtage"></div>
+  <div class="zeile a-tage-box" hidden>alle <input class="a-alle-n" type="number" min="2" max="14" value="2" style="width:70px"> Tage</div>
+  <div class="zeile a-monat-box" hidden>am ersten <select class="a-monat-wt"></select> im Monat</div>
+  </div><div class="nur-normal"><h3>Menge</h3>
+  <div class="zeile"><select class="a-umfang"><option value="kompakt">kompakt – nur das Wichtigste (max. 6 je Sparte)</option><option value="normal" selected>normal (max. 25 je Sparte)</option><option value="vollstaendig">vollständig</option></select></div>
+  </div>
+  <details><summary>Feinfilter</summary>
+    <div class="chips" style="margin-top:8px">
+      <label><input type="checkbox" class="a-abend"> nur Abendtermine (ab 17 Uhr)</label>
+      <label><input type="checkbox" class="a-we"> nur Wochenende (Fr ab 17 Uhr, Sa, So)</label>
+      <label><input type="checkbox" class="a-vormittag"> auch Vormittags-/Schulvorstellungen</label>
+      <label><input type="checkbox" class="a-leer" checked> keine Mail, wenn nichts drin ist</label>
+    </div>
+    <div class="zeile">Höchstpreis <input class="a-preis" type="number" min="0" step="5" placeholder="egal" style="width:90px"> €</div>
+    <div class="zeile">Kinder: bis Alter <input class="a-kind" type="number" min="0" max="18" placeholder="egal" style="width:80px"></div>
+    <div class="zeile a-bez-box" hidden>Wiener Bezirke (leer = alle) <input class="a-bez" type="text" placeholder="z. B. 1, 4, 7" style="width:160px"></div>
+  </details>
+</div>
+</template>
+
+<script>
+(function(){
+const MAIL='info@kulturradar.at';
+const REGIONEN=[['graz','Graz'],['graz-umland','Graz-Umland'],['wien','Wien']];
+const KAT=[['Bühne',[['theater','Theater & Oper'],['ballett','Ballett'],['musical','Musical & Operette'],['kabarett','Kabarett & Kleinkunst']]],
+ ['Musik',[['konzert','Konzerte (Klassik, Jazz, Pop …)'],['volksmusik','Volksmusik & Schlager']]],
+ ['Worte & Denken',[['lesung','Lesungen & Vorträge'],['philosophie','🤔 Philosophie']]],
+ ['Feiern & Mitmachen',[['tanzen','Tanzen zum Mittanzen'],['feste','Feste, Märkte & 80er/90er'],['party','Partys (Club, DJ)'],['baelle','Bälle'],['kurse','Kurse & Workshops']]],
+ ['Weiteres',[['festival','🎪 Festivals'],['ausstellung','Ausstellungen'],['film','Film'],['kinder','🧸 Kinder']]]];
+const EXTRAS=[['auf_einen_blick','⭐ Auf einen Blick'],['tipps','Tipps des Tages'],['kino','🎬 Kino-Tipps'],['laeuft_gerade','🖼 Läuft gerade'],['karten_radar','🎟 Karten-Radar'],['demnaechst','📌 Demnächst beachten'],['mehr_davon','👍 „Mehr davon“-Knöpfe']];
+const WT=['Mo','Di','Mi','Do','Fr','Sa','So'];
+const VORLAGEN={
+ wochenende:{name:'Wochenend-Tipp',info:'Freitags · Fr–So · kompakt',zeitraum_tage:3,haeufigkeit:{art:'woche',wochentage:[4]},umfang:'kompakt',nur_wochenende:true,kategorien:['festival','theater','konzert','kabarett','tanzen','feste','ausstellung'],extras:['auf_einen_blick','tipps','kino']},
+ abend3:{name:'Abendprogramm 3 Tage',info:'Mo/Mi/Fr · nur Abende',zeitraum_tage:3,haeufigkeit:{art:'woche',wochentage:[0,2,4]},umfang:'normal',uhrzeit:'abend',kategorien:['theater','konzert','kabarett','lesung','philosophie','tanzen'],extras:['tipps','demnaechst']},
+ monat:{name:'Monats-Highlights',info:'1. Sonntag · 30 Tage · Highlights',zeitraum_tage:30,haeufigkeit:{art:'monat',wochentag:6},umfang:'kompakt',kategorien:['festival','theater','konzert','kabarett','lesung','philosophie'],extras:['auf_einen_blick','karten_radar']},
+ karten_alarm:{name:'Karten-Alarm',info:'nur wenn Karten knapp werden',typ:'karten_alarm',zeitraum_tage:182,haeufigkeit:{art:'woche',wochentage:[0,1,2,3,4,5,6]},kategorien:['festival','theater','konzert','kabarett','lesung','philosophie','tanzen'],extras:[]}
+};
+const $=s=>document.querySelector(s); const box=$('#ausgaben');
+function chip(name,wert,text,an){const l=document.createElement('label');l.innerHTML='<input type="checkbox" name="'+name+'" value="'+wert+'"'+(an?' checked':'')+'> '+text;return l}
+function neueAusgabe(v){
+  v=v||{}; const k=document.getElementById('t-ausgabe').content.firstElementChild.cloneNode(true);
+  k.dataset.vorlage=v.vorlage||''; if(v.typ) k.dataset.typ=v.typ;
+  k.querySelector('.a-name').value=v.name||'Meine Ausgabe';
+  const reg=v.regionen||['graz','graz-umland']; REGIONEN.forEach(([w,t])=>k.querySelector('.a-region').appendChild(chip('r',w,t,reg.includes(w))));
+  const kats=v.kategorien||[]; const kb=k.querySelector('.a-kat');
+  KAT.forEach(([g,l])=>{const s=document.createElement('div');s.className='gruppe';s.textContent=g;kb.appendChild(s);l.forEach(([w,t])=>kb.appendChild(chip('k',w,t,kats.includes(w))))});
+  const ex=v.extras||[]; EXTRAS.forEach(([w,t])=>k.querySelector('.a-extras').appendChild(chip('e',w,t,ex.includes(w))));
+  if(v.zeitraum_tage) k.querySelector('.a-zeitraum').value=String(v.zeitraum_tage);
+  const h=v.haeufigkeit||{art:'woche',wochentage:[0,2,4]}; k.querySelector('.a-art').value=h.art;
+  WT.forEach((t,i)=>k.querySelector('.a-wtage').appendChild(chip('w',i,t,(h.wochentage||[]).includes(i))));
+  const mw=k.querySelector('.a-monat-wt'); ['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'].forEach((t,i)=>{const o=new Option(t,i);mw.add(o)}); mw.value=String(h.wochentag??6);
+  if(h.alle) k.querySelector('.a-alle-n').value=h.alle;
+  k.querySelector('.a-umfang').value=v.umfang||'normal';
+  k.querySelector('.a-abend').checked=v.uhrzeit==='abend'; k.querySelector('.a-we').checked=!!v.nur_wochenende; k.querySelector('.a-vormittag').checked=!!v.vormittag;
+  k.querySelector('.a-leer').checked=v.leer_nicht_senden!==false;
+  if(v.preis_max!=null) k.querySelector('.a-preis').value=v.preis_max; if(v.kinder_alter_max!=null) k.querySelector('.a-kind').value=v.kinder_alter_max;
+  if(v.bezirke) k.querySelector('.a-bez').value=v.bezirke.join(', ');
+  k.querySelector('.a-weg').onclick=()=>{k.remove();aktual()};
+  k.querySelector('.a-alle').onclick=()=>{k.querySelectorAll('.a-kat input').forEach(i=>i.checked=true);aktual()};
+  k.querySelector('.a-keine').onclick=()=>{k.querySelectorAll('.a-kat input').forEach(i=>i.checked=false);aktual()};
+  k.addEventListener('input',aktual); k.addEventListener('change',aktual);
+  box.appendChild(k); aktual(); return k;
+}
+function liesAusgabe(k,i){
+  const an=sel=>[...k.querySelectorAll(sel+' input:checked')].map(x=>x.value);
+  const art=k.querySelector('.a-art').value;
+  const h={art}; if(art==='woche') h.wochentage=an('.a-wtage').map(Number); if(art==='tage') h.alle=+k.querySelector('.a-alle-n').value||2; if(art==='monat') h.wochentag=+k.querySelector('.a-monat-wt').value;
+  const a={id:'a'+(i+1),name:k.querySelector('.a-name').value.trim()||('Ausgabe '+(i+1)),regionen:an('.a-region'),kategorien:an('.a-kat'),extras:an('.a-extras'),
+    zeitraum_tage:+k.querySelector('.a-zeitraum').value,haeufigkeit:h,umfang:k.querySelector('.a-umfang').value};
+  if(k.dataset.vorlage) a.vorlage=k.dataset.vorlage; if(k.dataset.typ) a.typ=k.dataset.typ;
+  if(k.querySelector('.a-abend').checked) a.uhrzeit='abend'; if(k.querySelector('.a-we').checked) a.nur_wochenende=true; if(k.querySelector('.a-vormittag').checked) a.vormittag=true;
+  if(!k.querySelector('.a-leer').checked) a.leer_nicht_senden=false;
+  const p=k.querySelector('.a-preis').value; if(p!=='') a.preis_max=+p; const kd=k.querySelector('.a-kind').value; if(kd!=='') a.kinder_alter_max=+kd;
+  const bz=k.querySelector('.a-bez').value.split(/[ ,;]+/).filter(Boolean).map(Number).filter(n=>n>=1&&n<=23); if(bz.length) a.bezirke=bz;
+  return a;
+}
+const liste=s=>s.split(',').map(x=>x.trim()).filter(Boolean);
+function abo(){
+  const o={v:1,name:$('#name').value.trim(),ausgaben:[...box.children].map(liesAusgabe)};
+  const f={orte:liste($('#f_orte').value),namen:liste($('#f_namen').value),stichwoerter:liste($('#f_wort').value)}; if(f.orte.length||f.namen.length||f.stichwoerter.length) o.folgen=f;
+  if($('#pause').checked&&$('#pause_bis').value){o.status='pausiert';o.pause_bis=$('#pause_bis').value}
+  return o;
+}
+const b64=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const unb64=s=>decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/'))));
+const RNAME=Object.fromEntries(REGIONEN), KNAME=Object.fromEntries(KAT.flatMap(g=>g[1])), ENAME=Object.fromEntries(EXTRAS);
+function wann(h){ if(h.art==='woche') return (h.wochentage||[]).length===7?'täglich':(h.wochentage||[]).length?'jeden '+h.wochentage.map(i=>WT[i]).join(', '):'– bitte Wochentag wählen –';
+  if(h.art==='tage') return 'alle '+h.alle+' Tage'; return 'am ersten '+['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'][h.wochentag]+' im Monat'}
+function zr(n){return {1:'1 Tag',2:'2 Tage',3:'3 Tage',7:'1 Woche',30:'1 Monat',91:'3 Monate',182:'6 Monate'}[n]||n+' Tage'}
+function mailsProWoche(a){const h=a.haeufigkeit; if(h.art==='woche') return (h.wochentage||[]).length; if(h.art==='tage') return 7/h.alle; return 12/52}
+function text(o){
+  let t='Name: '+(o.name||'–')+'\n';
+  o.ausgaben.forEach(a=>{ t+='\n• '+a.name+(a.typ==='karten_alarm'&&!/alarm/i.test(a.name)?' (Karten-Alarm)':'')+'\n  Region: '+(a.regionen.map(r=>RNAME[r]).join(', ')||'–')+
+    '\n  Sparten: '+(a.kategorien.map(k=>KNAME[k].replace(/ \(.*\)/,'').replace(/^\S+ (?=[A-ZÄÖÜ])/u,m=>/[A-Za-zÄÖÜäöü]/.test(m[0])?m:'')).join(', ')||'–')+(a.extras.length?'\n  Extras: '+a.extras.map(e=>ENAME[e].replace(/^\S+ (?=\S)/u,m=>/[A-Za-zÄÖÜäöü„]/.test(m[0])?m:'')).join(', '):'')+
+    '\n  Zeitraum: '+zr(a.zeitraum_tage)+' · Mail: '+wann(a.haeufigkeit)+' · Umfang: '+a.umfang+
+    (a.uhrzeit?' · nur Abend':'')+(a.nur_wochenende?' · nur Wochenende':'')+(a.vormittag?' · mit Vormittag':'')+(a.preis_max!=null?' · bis '+a.preis_max+' €':'')+(a.kinder_alter_max!=null?' · Kinder bis '+a.kinder_alter_max:'')+(a.bezirke?' · Bezirke '+a.bezirke.join(','):'')+'\n'});
+  if(o.folgen) t+='\nFolgen: '+[...o.folgen.orte,...o.folgen.namen,...o.folgen.stichwoerter].join(', ')+'\n';
+  if(o.status==='pausiert') t+='\nPause bis '+o.pause_bis+'\n';
+  return t;
+}
+function aktual(){
+  [...box.children].forEach(k=>{const art=k.querySelector('.a-art').value;k.querySelector('.a-wtage').hidden=art!=='woche';k.querySelector('.a-tage-box').hidden=art!=='tage';k.querySelector('.a-monat-box').hidden=art!=='monat';
+    k.querySelector('.a-bez-box').hidden=!k.querySelector('.a-region input[value="wien"]').checked});
+  const o=abo(); const w=o.ausgaben.reduce((s,a)=>s+(a.typ==='karten_alarm'?0:mailsProWoche(a)),0);
+  const fehler=o.ausgaben.filter(a=>!a.regionen.length||(!a.kategorien.length)||(a.haeufigkeit.art==='woche'&&!(a.haeufigkeit.wochentage||[]).length)).map(a=>a.name);
+  $('#zusammen').innerHTML=(o.ausgaben.length?'<b>Du bekommst etwa '+(Math.round(w*10)/10).toString().replace('.',',')+' Mail(s) pro Woche'+(o.ausgaben.some(a=>a.typ==='karten_alarm')?' plus Karten-Alarme bei Bedarf':'')+'.</b>':'<b>Noch keine Ausgabe gewählt – nimm eine Vorlage oder füge eine Ausgabe hinzu.</b>')+
+    '<ul>'+o.ausgaben.map(a=>'<li><b>'+esc(a.name)+'</b>: '+zr(a.zeitraum_tage)+', '+wann(a.haeufigkeit)+' – '+(a.kategorien.length+' Sparten')+(a.regionen.length?', '+a.regionen.map(r=>RNAME[r]).join('/'):'')+'</li>').join('')+'</ul>'+
+    (fehler.length?'<p style="color:var(--rot)">Bitte prüfen: '+fehler.map(esc).join(', ')+' – Region, Sparte und Wochentag wählen.</p>':'');
+  const geaendert=START!==null&&JSON.stringify(kompakt(o))!==START;
+  if(START!==null) $('#senden').textContent=geaendert?'✉ Änderungen senden':'✉ Einstellungen bestätigen';
+  $('#senden').disabled=!o.ausgaben.length||fehler.length>0||!$('#einw').checked;
+  $('#einw-fehlt').hidden=$('#einw').checked||!o.ausgaben.length||fehler.length>0;
+}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function kompakt(o){const c=JSON.parse(JSON.stringify(o));c.ausgaben.forEach(a=>{if(a.vorlage){const v=VORLAGEN[a.vorlage];for(const k of ['name','typ'])if(a[k]===v[k])delete a[k]} if(a.umfang==='normal')delete a.umfang});return c}
+function art(){if(START===null)return 'NEU';return JSON.stringify(kompakt(abo()))===START?'BESTÄTIGT':'GEÄNDERT'}
+function mailText(){const o=abo();const a=art();return (a==='NEU'?'Bitte richte mein Kulturradar-Abo so ein:':a==='BESTÄTIGT'?'Ich bestätige mein Kulturradar-Abo unverändert:':'Bitte ändere mein Kulturradar-Abo so:')+'\n\n'+text(o)+'\nEinwilligung: Ja – Newsletter per Mail (künftig ggf. mit gekennzeichneten Partner-Hinweisen), mind. 14 Jahre, Datenschutzerklärung gelesen, jederzeit widerrufbar ('+new Date().toLocaleString('de-AT')+')\n---\nART: '+a+'\nABO-DATEN (bitte nicht ändern): '+b64(JSON.stringify(kompakt(o)))+'\n'}
+function betreff(){return 'ABO '+(art()==='NEU'?'':art()+' ')+($('#name').value.trim()||'')}
+$('#senden').onclick=()=>{if(!$('#einw').checked)return;location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(betreff())+'&body='+encodeURIComponent(mailText())};
+$('#kopieren').onclick=async()=>{if(!$('#einw').checked){$('#kopiert').textContent='Bitte zuerst das Häkchen bei der Einwilligung setzen.';return}try{await navigator.clipboard.writeText('An: '+MAIL+'\nBetreff: '+betreff()+'\n\n'+mailText());$('#kopiert').textContent='Kopiert – in eine neue Mail an '+MAIL+' einfügen und senden.'}catch(e){$('#kopiert').textContent='Kopieren nicht möglich – bitte den Knopf „Abo per Mail senden“ verwenden.'}};
+$('#neu').onclick=()=>neueAusgabe({name:'Meine Ausgabe',kategorien:[]}).scrollIntoView({behavior:'smooth'});
+Object.entries(VORLAGEN).forEach(([k,v])=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b>'+v.name+'</b><span>'+v.info+'</span>';b.onclick=()=>neueAusgabe({...JSON.parse(JSON.stringify(v)),vorlage:k}).scrollIntoView({behavior:'smooth'});$('#vorlagen').appendChild(b)});
+let START=null;
+['#name','#f_orte','#f_namen','#f_wort','#pause','#pause_bis','#einw'].forEach(s=>$(s).addEventListener('input',aktual));
+$('#einw').addEventListener('change',aktual);
+// „Abo ändern“: Einstellungen aus dem Link (#abo=…) vorausfüllen
+const m=location.hash.match(/abo=([A-Za-z0-9_-]+)/);
+if(m){try{const o=JSON.parse(unb64(m[1])); $('#name').value=o.name||''; (o.ausgaben||[]).forEach(a=>{const v=VORLAGEN[a.vorlage]||{};neueAusgabe({...a,name:a.name||v.name,typ:a.typ||v.typ})});
+  if(o.folgen){$('#f_orte').value=(o.folgen.orte||[]).join(', ');$('#f_namen').value=(o.folgen.namen||[]).join(', ');$('#f_wort').value=(o.folgen.stichwoerter||[]).join(', ')}
+  if(o.status==='pausiert'){$('#pause').checked=true;$('#pause_bis').value=o.pause_bis||''}
+  document.querySelector('.kicker').textContent=/bestaetigen/.test(location.hash)?'Dein Abo bestätigen oder ändern':'Dein Abo ändern';
+  if(/bestaetigen/.test(location.hash)) $('#bestand').hidden=false;
+  START=JSON.stringify(kompakt(abo()));}catch(e){}}
+aktual();
+window.__kr={abo,mailText,b64,unb64};
+})();
+</script>
+</body>
+</html>
