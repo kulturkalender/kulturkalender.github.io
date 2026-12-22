@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex">
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <title>Chrisi's Kulturradar</title>
+<meta name="claude:search" content="Vorschau der Seite Chrisi's Kulturradar mit neuer Kino-Ansicht: Veranstaltungskalender für Graz, Umland und Wien, filterbar nach Zeitraum, Region und Sparte. Der Knopf Kino zeigt drei bis fünf Filmtipps und eine Liste aller Filme der Stadt, zum Aufklappen mit Kinos und Spielzeiten.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: Zeitungsspalte wie die Mail – Kopf, Filterleiste, Tage mit Eintragszeilen, darunter "Läuft gerade" */
@@ -72,7 +73,31 @@ footer a{color:var(--bg)}
 .kopflink{font-family:var(--sans);font-size:13px;margin-top:8px}
 .kopflink a{color:var(--rot);font-weight:bold}
 .ausverkauft .titel{color:var(--leise)}
-@media (max-width:480px){.zeile{grid-template-columns:44px minmax(0,1fr) auto}.label{min-width:100%}}
+.kino-tipps{background:var(--tipp);border-left:3px solid var(--rot);padding:10px 14px;margin:16px 0}
+.kino-tipps h3{font-family:var(--sans);font-size:11px;letter-spacing:2px;color:var(--rot);margin:0 0 6px}
+.film{border-bottom:1px solid var(--linie)}
+.film>summary{list-style:none;cursor:pointer;padding:8px 0}
+.film>summary::-webkit-details-marker{display:none}
+.film>summary .titel::before{content:'▸ ';color:var(--rot);font-weight:normal}
+.film[open]>summary .titel::before{content:'▾ '}
+.film .dauer{float:right;font-family:var(--sans);font-size:12px;color:var(--leise);white-space:nowrap;margin-left:8px}
+.film .meta{font-size:13px;color:var(--rest);margin-top:1px}
+.film .blurb{font-size:14px;margin:3px 0 2px}
+.film .ft{display:inline-block;font-family:var(--sans);font-size:10.5px;font-weight:bold;color:var(--rot);border:1px solid var(--rot);padding:0 4px;margin-left:4px;border-radius:2px;white-space:nowrap}
+.film .detail{padding:0 0 10px 14px}
+.kino-tipps .film{border-bottom:1px solid var(--linie)}
+.kv{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:2px 10px;font-size:13px;margin-top:4px}
+.kv .kn{font-family:var(--sans);font-size:12px;font-weight:bold}
+.kv .kn a{color:var(--ink);text-decoration:none}
+.kv .kn a:hover{text-decoration:underline}
+.kv .kz{font-family:var(--mono);font-size:13px}
+.kv .kz small{font-family:var(--sans);font-size:10px;font-weight:bold;color:var(--rot);margin:0 2px 0 1px}
+.kv .kt{font-family:var(--sans);font-size:11px;color:var(--leise);margin-right:4px}
+.kinoopt{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:var(--sans);font-size:13px;color:var(--rest)}
+.kinoopt select{font-family:var(--sans);font-size:13px;padding:3px 5px;border:1px solid var(--linie);background:var(--chip);color:var(--ink)}
+.kinofuss{font-family:var(--sans);font-size:12px;color:var(--leise);margin-top:14px}
+.kinofuss a{color:var(--ink)}
+@media (max-width:480px){.kv{grid-template-columns:1fr}.zeile{grid-template-columns:44px minmax(0,1fr) auto}.label{min-width:100%}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
 
@@ -87,6 +112,7 @@ footer a{color:var(--bg)}
 <main class="spalte">
   <section class="filter" aria-label="Filter">
     <input id="suche" type="search" placeholder="Suchen: Künstler, Titel, Ort …" aria-label="Suchen">
+    <div class="reihe" id="ansicht"><span class="label">Ansicht</span></div>
     <div class="reihe" id="zeitraum"><span class="label">Wann</span></div>
     <div class="reihe"><span class="label">Datum</span>
       <div class="datumwahl" id="datumwahl">
@@ -104,7 +130,11 @@ footer a{color:var(--bg)}
       <select id="alter" class="altersel" aria-label="Kinder bis Alter"><option value="">egal</option></select>
       <span class="hilfe">zeigt Angebote für dieses Alter und jüngere – ohne Altersangabe immer</span>
     </div>
-    <div class="haken">
+    <div class="kinoopt" id="kinoopt" hidden>
+      <label><input type="checkbox" id="nurOV"> Nur Originalfassung (OV/OmU)</label>
+      <label>Sortierung <select id="kinoSort"><option value="pop">meiste Vorstellungen zuerst</option><option value="az">A–Z</option></select></label>
+    </div>
+    <div class="haken" id="haken">
       <label><input type="checkbox" id="ohneAus"> Ausverkaufte ausblenden</label>
       <label><input type="checkbox" id="nurMerk"> Nur meine Merkliste</label>
       <label><input type="checkbox" id="nurNeu"> Nur Neues</label>
@@ -131,12 +161,13 @@ const BEZIRKE=[['alle','Alle'],['innen','Innere Bezirke (1–9)']].concat(Array.
 const INNEN=['1','2','3','4','5','6','7','8','9'];
 const TAGE=['So','Mo','Di','Mi','Do','Fr','Sa'];
 const MONATE=['Jänner','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
-let daten=[], f={datum:null, dauer:1, zeit:'7', sparten:new Set(), regs:new Set(['graz','umland']), bez:new Set(), alter:null, q:'', ohneAus:false, nurMerk:false, nurNeu:false};
+let daten=[], kinoDaten=null, f={ansicht:'termine', nurOV:false, kinoSort:'pop', datum:null, dauer:1, zeit:'7', sparten:new Set(), regs:new Set(['graz','umland']), bez:new Set(), alter:null, q:'', ohneAus:false, nurMerk:false, nurNeu:false};
 let merk=new Set();
 try{merk=new Set(JSON.parse(localStorage.getItem('kk_merk')||'[]'))}catch(e){}
 try{const s=JSON.parse(localStorage.getItem('kk_filter')||'null'); if(s){f.zeit=s.zeit||f.zeit; if(Array.isArray(s.regs)){const r=s.regs.filter(x=>REGION_WERTE.includes(x)); if(r.length) f.regs=new Set(r.includes('wien')?['wien']:r)} else if(s.region){f.regs=s.region==='alle'?new Set(['graz','umland']):REGION_WERTE.includes(s.region)?new Set([s.region]):f.regs} f.sparten=new Set((s.sparten||[]).filter(x=>SPARTEN.includes(x)));
   f.bez=new Set((s.bez||[]).map(String).filter(x=>/^\d+$/.test(x))); f.alter=(s.alter===0||s.alter>0)?Number(s.alter):null;}}catch(e){}
 if(f.zeit==='datum')f.zeit='7';
+if(/^#kino$/i.test(location.hash)) f.ansicht='kino';
 if(/^#wien$/i.test(location.hash)) f.regs=new Set(['wien']);
 const speichern=()=>{try{localStorage.setItem('kk_filter',JSON.stringify({zeit:f.zeit,regs:[...f.regs],sparten:[...f.sparten],bez:[...f.bez],alter:f.alter}))}catch(e){}};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -223,7 +254,14 @@ function zeileHtml(e,tag,mitDatum){
 }
 // Bedienelemente je nach Region/Sparte ein- und ausblenden
 function oberflaeche(){
-  const wien=istWien();
+  const wien=istWien(), kino=f.ansicht==='kino';
+  ['sparten','haken'].forEach(i=>document.getElementById(i).hidden=kino);
+  document.getElementById('kinoopt').hidden=!kino;
+  document.querySelector('.hinweis').hidden=kino;
+  document.getElementById('suche').placeholder=kino?'Film, Kino, Genre suchen …':'Suchen: Künstler, Titel, Ort …';
+  if(kino){document.getElementById('bezirke').hidden=true;document.getElementById('alterbox').hidden=true;
+    document.getElementById('kicker').textContent='Kino · '+(wien?'Wien':'Graz und Umland');
+    document.getElementById('untertitel').textContent='Jeder Film einmal – mit allen Kinos und Spielzeiten.';return}
   document.getElementById('bezirke').hidden=!wien;
   document.getElementById('alterbox').hidden=!f.sparten.has('Kinder');
   const kk=KOPF[wien?'wien':f.regs.has('graz')&&f.regs.has('umland')?'both':f.regs.has('graz')?'graz':'umland'];
@@ -238,6 +276,7 @@ function oberflaeche(){
 }
 function zeichnen(){
   oberflaeche();
+  if(f.ansicht==='kino'){zeichneKino();return}
   const [von,bis]=bereich();
   const tage={}; const laufend=[]; let n=0;
   for(const e of daten){ if(!passt(e)) continue;
@@ -261,12 +300,101 @@ function zeichnen(){
   document.getElementById('zahl').textContent=n+' Veranstaltungen'+(f.zeit==='alle'?' insgesamt':f.zeit==='datum'?' am '+kurz(von)+(bis!==von?' bis '+kurz(bis):''):' im gewählten Zeitraum');
   const dw=document.getElementById('datumwahl'); dw.dataset.aktiv=f.zeit==='datum'; document.getElementById('datum').value=f.zeit==='datum'?f.datum:'';
 }
+
+// ---------- Kino-Ansicht (je Stadt: Graz, Wien) ----------
+const OV_RE=/OV|OmU|OmeU/;
+const stadtKey=()=>istWien()?'wien':'graz';
+function kinoZeiten(txt){
+  return txt.split(',').map(z=>{const m=z.match(/^(\d\d:\d\d)(?:\[(.*)\])?$/);if(!m)return esc(z);
+    return m[1]+(m[2]?'<small>'+esc(m[2])+'</small>':'')}).join(', ');
+}
+function tageKompakt(map,von,bis){
+  const ks=Object.keys(map).filter(d=>d>=von&&d<=bis).sort(); const out=[];
+  for(const d of ks){const l=out[out.length-1];
+    if(l&&l.txt===map[d]&&plus(l.bis,1)===d)l.bis=d; else out.push({von:d,bis:d,txt:map[d]})}
+  return out.map(o=>[o.von===o.bis?kurz(o.von):kurz(o.von)+' – '+kurz(o.bis),o.txt]);
+}
+function filmDaten(S,fl,von,bis){
+  const res=[];
+  for(const ki of Object.keys(fl.v)){const k=S.kinos[ki];
+    if(istWien()?false:(k.um?!f.regs.has('umland'):!f.regs.has('graz'))) continue;
+    const m={};
+    for(const d of Object.keys(fl.v[ki])){ if(d<von||d>bis) continue;
+      let t=fl.v[ki][d]; if(f.nurOV){t=t.split(',').filter(z=>OV_RE.test(z)).join(',')}
+      if(t) m[d]=t }
+    if(Object.keys(m).length) res.push({k,m,n:Object.values(m).reduce((a,t)=>a+t.split(',').length,0)});
+  }
+  return res;
+}
+function fassungen(fd){ // Fassungs-/Format-Hinweise über alle Vorstellungen
+  let de=false,ov=false,omu=false,d3=false,imax=false;
+  for(const e of fd) for(const t of Object.values(e.m)) for(const z of t.split(',')){
+    const m=z.match(/\[(.*)\]/); const tag=m?m[1]:'';
+    if(/OmU|OmeU/.test(tag)) omu=true; else if(/OV/.test(tag)) ov=true; else de=true;
+    if(/3D/.test(tag)) d3=true; if(/IMAX|MX4D/.test(tag)) imax=true; }
+  const r=[]; if(de)r.push('deutsch'); if(ov)r.push('Originalfassung'); if(omu)r.push('Original mit Untertiteln'); if(d3)r.push('3D'); if(imax)r.push('IMAX/MX4D');
+  return r;
+}
+function filmHtml(S,fl,fd,von,bis,mitText){
+  const einTag=von===bis;
+  let marker='';
+  if(fl.st&&fl.st>=plus(heute,-14)&&fl.st<=heute) marker='<span class="mk">NEU</span>';
+  else if(fl.st&&fl.st>heute) marker='<span class="mk">AB '+kurz(fl.st).split(' ')[1]+'</span>';
+  const w=fl.w?'<span class="mk">'+esc(fl.w)+'</span>':'';
+  const regie=fl.reg?'von '+fl.reg.split(',')[0].trim()+(fl.reg.includes(',')?' u. a.':''):'';
+  const cast=fl.c?'mit '+fl.c.split(',').slice(0,2).map(x=>x.trim()).join(', '):'';
+  const kurzbesch=[fl.g,[fl.l,fl.j].filter(Boolean).join(' '),regie,cast].filter(Boolean).map(esc).join(' · ');
+  const fas=fassungen(fd).map(x=>'<span class="ft">'+esc(x)+'</span>').join('');
+  fd.sort((a,b)=>(a.k.um?1:0)-(b.k.um?1:0)||a.k.n.localeCompare(b.k.n));
+  let kv='';
+  for(const e of fd){
+    const zeilen=tageKompakt(e.m,von,bis);
+    kv+='<div class="kn"><a href="https://www.uncut.at'+esc(e.k.u)+'" target="_blank" rel="noopener">'+esc(e.k.n)+(e.k.um?' (Umland)':'')+'</a></div><div class="kz">'+
+      zeilen.map(([l,t])=>(einTag?'':'<span class="kt">'+esc(l)+'</span>')+kinoZeiten(t)).join(einTag?'':'<br>')+'</div>';
+  }
+  const info=/^\d+$/.test(fl.id)?'<a class="titel" href="https://www.uncut.at/movies/film.php?movie_id='+fl.id+'" target="_blank" rel="noopener">Filminfo und Trailer auf uncut.at<span class="pf"> ›</span></a>':'';
+  const lang=fl.c?'<div class="meta">Besetzung: '+esc(fl.c)+(fl.reg?' · Regie: '+esc(fl.reg):'')+'</div>':'';
+  return '<details class="film"'+''+'><summary><span class="titel">'+esc(fl.ti)+'</span>'+marker+w+
+    '<span class="dauer">'+(fl.min?esc(fl.min)+' min · ':'')+fd.length+(fd.length===1?' Kino':' Kinos')+'</span>'+
+    (mitText&&fl.txt?'<div class="blurb">'+esc(fl.txt)+'</div>':'')+
+    '<div class="meta">'+kurzbesch+(fas?' '+fas:'')+'</div></summary>'+
+    '<div class="detail">'+lang+'<div class="kv">'+kv+'</div><div class="meta">'+info+'</div></div></details>';
+}
+function zeichneKino(){
+  const [von,bis]=bereich(); const K=kinoDaten; let h='';
+  const zahl=document.getElementById('zahl'); const liste=document.getElementById('liste');
+  const dw=document.getElementById('datumwahl'); dw.dataset.aktiv=f.zeit==='datum'; document.getElementById('datum').value=f.zeit==='datum'?f.datum:'';
+  const st=stadtKey(); const S=K&&K.staedte&&K.staedte[st];
+  const stadtName=st==='wien'?'Wien':'Graz';
+  if(!S){liste.innerHTML='<p class="leer">Das Kinoprogramm für '+stadtName+' folgt. <a href="https://www.uncut.at/'+st+'/kinoprogramm/" target="_blank" rel="noopener">Kinoprogramm '+stadtName+' auf uncut.at ›</a></p>';zahl.textContent='';return}
+  if(von>K.bis){liste.innerHTML='<p class="leer">Für diesen Zeitraum liegt das Kinoprogramm noch nicht vor (Stand bis '+kurz(K.bis)+'). <a href="https://www.uncut.at/'+st+'/kinoprogramm/" target="_blank" rel="noopener">Kinoprogramm '+stadtName+' auf uncut.at ›</a></p>';zahl.textContent='0 Filme';return}
+  const bisK=bis>K.bis?K.bis:bis;
+  const q=f.q?f.q.split(/\s+/):[];
+  const treffer=[];
+  for(const fl of S.filme){
+    const fd=filmDaten(S,fl,von,bisK); if(!fd.length) continue;
+    if(q.length){const hay=(fl.ti+' '+(fl.g||'')+' '+(fl.reg||'')+' '+(fl.c||'')+' '+(fl.l||'')+' '+fd.map(e=>e.k.n).join(' ')).toLowerCase(); if(!q.every(w=>hay.includes(w))) continue}
+    treffer.push({fl,fd,n:fd.reduce((a,e)=>a+e.n,0)});
+  }
+  const tipps=((K.tipps&&K.tipps[st])||[]).map(t=>{const x=treffer.find(y=>y.fl.id===t.id);return x&&{fl:Object.assign({},x.fl,{txt:t.txt,w:t.w||''}),fd:x.fd}}).filter(Boolean).slice(0,5);
+  if(tipps.length&&!q.length) h+='<div class="kino-tipps"><h3>🎬 KINO-TIPPS</h3>'+tipps.map(x=>filmHtml(S,x.fl,x.fd,von,bisK,true)).join('')+'</div>';
+  treffer.sort(f.kinoSort==='az'?(a,b)=>a.fl.ti.localeCompare(b.fl.ti,'de'):(a,b)=>(b.fd.length-a.fd.length)||(b.n-a.n)||a.fl.ti.localeCompare(b.fl.ti,'de'));
+  h+='<h2>Alle Filme in '+stadtName+'<small>'+treffer.length+' Filme'+(von===bisK?' am '+kurz(von):' · '+kurz(von)+' – '+kurz(bisK))+'</small></h2>';
+  h+='<p class="hilfe">Auf den Titel tippen: Kinos und Spielzeiten.</p>';
+  h+=treffer.length?treffer.map(x=>filmHtml(S,x.fl,x.fd,von,bisK,false)).join(''):'<p class="leer">Keine Filme für diese Auswahl.</p>';
+  if(bis>K.bis) h+='<p class="hilfe">Das Kinoprogramm liegt bis '+kurz(K.bis)+' vor.</p>';
+  h+='<div class="kinofuss">Quelle: <a href="https://www.uncut.at/'+st+'/kinoprogramm/" target="_blank" rel="noopener">uncut.at</a> · Stand '+kurz(K.stand)+' · Zeiten ohne Gewähr, bitte beim Kino prüfen. Ohne Zusatz laufen die Vorstellungen in deutscher Fassung; OV = Originalfassung, OmU = mit Untertiteln.</div>';
+  liste.innerHTML=h;
+  zahl.textContent=treffer.length+' Filme in '+stadtName+(f.nurOV?' in Originalfassung':'')+(f.zeit==='alle'?' im vorliegenden Programm':f.zeit==='datum'?' am '+kurz(von)+(bis!==von?' bis '+kurz(bis):''):' im gewählten Zeitraum');
+}
 function chips(boxId,liste,aktiv,klick){
   const box=document.getElementById(boxId);
   liste.forEach(([wert,text])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=text;b.id=boxId+'-'+wert.replace(/\W/g,'');
     b.setAttribute('aria-pressed',aktiv(wert));b.onclick=()=>{klick(wert);box.querySelectorAll('.chip').forEach((c,i)=>c.setAttribute('aria-pressed',aktiv(liste[i][0])));speichern();zeichnen()};box.appendChild(b)});
 }
 const bezAktiv=w=>w==='alle'?f.bez.size===0:w==='innen'?(f.bez.size===INNEN.length&&INNEN.every(x=>f.bez.has(x))):f.bez.has(w);
+chips('ansicht',[['termine','Veranstaltungen'],['kino','🎬 Kino']],w=>f.ansicht===w,w=>{f.ansicht=w;try{history.replaceState(null,'',w==='kino'?'#kino':location.pathname+location.search)}catch(e){}});
+document.getElementById('ansicht-kino').hidden=true;
 chips('zeitraum',ZEITRAUM,w=>f.zeit===w,w=>f.zeit=w);
 document.getElementById('datum').min=heute;
 chips('region',REGION,w=>f.regs.has(w),regionKlick);
@@ -283,13 +411,17 @@ document.getElementById('zurueck').addEventListener('click',()=>{const b=f.zeit=
 document.getElementById('dauer').addEventListener('change',e=>{f.dauer=Number(e.target.value)||1; if(f.zeit!=='datum')f.datum=heute; f.zeit='datum'; setzeDatum(f.datum)});
 document.addEventListener('keydown',e=>{if(f.zeit!=='datum'||/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return; if(e.key==='ArrowRight')document.getElementById('vor').click(); if(e.key==='ArrowLeft')document.getElementById('zurueck').click()});
 document.getElementById('suche').addEventListener('input',e=>{f.q=e.target.value.trim().toLowerCase();zeichnen()});
+document.getElementById('nurOV').addEventListener('change',e=>{f.nurOV=e.target.checked;zeichnen()});
+document.getElementById('kinoSort').addEventListener('change',e=>{f.kinoSort=e.target.value;zeichnen()});
 ['ohneAus','nurMerk','nurNeu'].forEach(k=>document.getElementById(k).addEventListener('change',e=>{f[k]=e.target.checked;zeichnen()}));
 document.getElementById('liste').addEventListener('click',ev=>{const b=ev.target.closest('.stern');if(!b)return;
   const k=b.dataset.id;merk.has(k)?merk.delete(k):merk.add(k);try{localStorage.setItem('kk_merk',JSON.stringify([...merk]))}catch(e){};zeichnen()});
 fetch('termine.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
-  daten=j.termine||[];
+  daten=j.termine||[]; kinoDaten=j.kino||null;
+  if(kinoDaten){document.getElementById('ansicht-kino').hidden=false}else if(f.ansicht==='kino'){f.ansicht='termine';document.querySelectorAll('#ansicht .chip').forEach((c,i)=>c.setAttribute('aria-pressed',i===0))}
   const s=ausIso(j.stand);document.getElementById('stand').textContent='Stand: '+lang(j.stand).replace(/^(Heute|Morgen), /,'')+' '+s.getFullYear()+' · '+daten.filter(e=>e.region!=='wien').length+' Einträge · Zusammengestellt von Chrisi mit Claude.';
   zeichnen();
+  window.addEventListener('hashchange',()=>{f.ansicht=/^#kino$/i.test(location.hash)&&kinoDaten?'kino':'termine';document.querySelectorAll('#ansicht .chip').forEach((c,i)=>c.setAttribute('aria-pressed',(i===1)===(f.ansicht==='kino')));zeichnen()});
 }).catch(()=>{document.getElementById('zahl').textContent='Die Termine konnten nicht geladen werden. Bitte die Seite neu laden.'});
 })();
 </script>
